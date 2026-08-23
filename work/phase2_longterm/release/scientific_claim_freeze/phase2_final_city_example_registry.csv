@@ -1,0 +1,8 @@
+city_id,city_name,country,case_type,dimensions,publication_safe_dimensions,headline_safe_dimensions,minimum_loo_sign_agreement,maximum_hac_q_value,safe_all_three_dimensions,headline_safe_all_three_dimensions,usage_status
+269,Oulu,Finland,fastest_utci_warming | largest_utci_t2m_gap,3,3,2,100.0,0.19090905271202965,True,False,PUBLICATION_SAFE_DIRECTIONALLY
+4670,Lleida,Spain,fastest_night_warming,3,3,3,100.0,9.47249463689247e-05,True,True,HEADLINE_SAFE_ALL_THREE
+5277,Gera,Germany,most_balanced_significant_warming,3,3,3,100.0,0.015617229910777249,True,True,HEADLINE_SAFE_ALL_THREE
+5920,Cherkessk,Russia,fastest_t2m_warming,3,3,3,100.0,0.00029268803200191944,True,True,HEADLINE_SAFE_ALL_THREE
+6139,Mineralnye Vody,Russia,strongest_all_dimensions,3,3,3,100.0,0.00015966055694179612,True,True,HEADLINE_SAFE_ALL_THREE
+6763,Buzuluk,Russia,largest_t2m_night_gap | most_daytime_dominant,3,2,2,97.14285714285714,0.7672476787920512,False,False,ILLUSTRATIVE_ONLY
+854,Athens,Greece,most_nighttime_dominant,3,2,2,100.0,0.09717595927750029,False,False,ILLUSTRATIVE_ONLY

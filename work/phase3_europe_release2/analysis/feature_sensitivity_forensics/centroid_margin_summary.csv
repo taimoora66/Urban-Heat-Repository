@@ -1,0 +1,5 @@
+metric,value,p_value
+spearman_margin_vs_construct_preserving_stability,0.025796106267388482,0.39270088730343056
+median_relative_margin_stable_core,0.4779449575793857,
+median_relative_margin_boundary_sensitive,0.07417138695708551,
+mann_whitney_stable_margin_gt_boundary_margin,14834.0,3.719592325966469e-23

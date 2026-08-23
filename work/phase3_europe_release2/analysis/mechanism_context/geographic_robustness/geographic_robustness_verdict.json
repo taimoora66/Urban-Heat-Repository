@@ -1,0 +1,68 @@
+{
+  "release": "Europe Release 2",
+  "step": "09C6",
+  "created_utc": "2026-08-23T03:02:51.308007+00:00",
+  "status": "PASS",
+  "primary_model_unchanged": true,
+  "strict_sample": {
+    "n": 87,
+    "night": 68,
+    "day": 19,
+    "represented_subregions": [
+      "Eastern Europe",
+      "Southern Europe",
+      "Study exception",
+      "Western Europe"
+    ],
+    "represented_countries_count": 18
+  },
+  "coast_distance": {
+    "primary_beta": -1.0460888906679997,
+    "primary_or": 0.3513090738597638,
+    "leave_subregion_out": {
+      "beta_range": [
+        -1.5612189614422225,
+        -0.4990730188647403
+      ],
+      "or_range": [
+        0.20988007948606321,
+        0.6070931628667702
+      ],
+      "same_direction_all": true,
+      "ci_excludes_one_count": 3,
+      "models": 4,
+      "largest_relative_beta_change_fraction": 0.5229152863423988,
+      "most_influential_excluded_subregion": "Southern Europe"
+    },
+    "leave_country_out": {
+      "beta_range": [
+        -1.5688745227063061,
+        -0.9156797558535913
+      ],
+      "or_range": [
+        0.2082794643005992,
+        0.4002444650817722
+      ],
+      "same_direction_all": true,
+      "ci_excludes_one_count": 18,
+      "models": 18,
+      "largest_relative_beta_change_fraction": 0.4997525895762757,
+      "most_influential_excluded_country": "Russia"
+    },
+    "verdict": "ROBUST_DIRECTION_WITH_SOME_INTERVAL_OR_CONVERGENCE_SENSITIVITY"
+  },
+  "elevation": {
+    "primary_beta": -0.7098148618245746,
+    "primary_or": 0.4917352279969951,
+    "leave_subregion_out_same_direction_all": true,
+    "leave_country_out_same_direction_all": true,
+    "verdict": "ELEVATION_DIRECTION_PRESERVED_BUT_INTERVAL_SUPPORT_VARIES_GEOGRAPHICALLY"
+  },
+  "interpretation_guardrails": [
+    "The full 87-city model remains primary.",
+    "Leave-one-region and leave-one-country analyses are robustness diagnostics only.",
+    "Geographic robustness does not establish causal transportability beyond the study sample.",
+    "Small geographic groups can produce large coefficient changes simply because the strict sample contains only 19 DAY-dominant cities.",
+    "Coefficient magnitude stability and direction/interval stability are reported separately."
+  ]
+}

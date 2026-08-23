@@ -1,0 +1,1 @@
+Longitudinal mobility of European city heat classifications. Rank variability and rank ranges show that relative city positions are not temporally invariant. Alternative-window sensitivity further demonstrates that exact extreme rankings depend partly on the temporal period used to estimate change.

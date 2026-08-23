@@ -1,0 +1,9 @@
+level,statement
+CAN_STATE,Persistent NIGHT-dominant metric disagreement is strongly associated with proximity to the ocean coastline in the strict-profile sample.
+CAN_STATE,"The coast-distance association survives individual-city, country, functional-form, broad climate-family, and linear spatial sensitivity tests."
+CAN_STATE_WITH_QUALIFICATION,"The association is geographically stable in direction, but Southern-Europe exclusion weakens precision and magnitude."
+CONTEXTUAL_ONLY,Major inland-water proximity may help explain apparent non-ocean exceptions.
+UNCERTAIN,"Elevation may matter, but its independent association is not robust enough to place at the same evidential level as coast distance."
+DO_NOT_STATE,Coastal proximity causes NIGHT-dominant disagreement.
+DO_NOT_STATE,"Sea-breeze circulation, humidity, thermal inertia, or reduced nocturnal cooling has been demonstrated as the mechanism."
+DO_NOT_STATE,The 87 strict-profile cities are representative of all European cities.

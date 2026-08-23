@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-08-22T09:02:41.473775+00:00",
+  "step": "59A",
+  "figure": "Figure 4",
+  "scientific_role": "Longitudinal rank mobility and temporal-window sensitivity",
+  "primary_claim": "C06",
+  "secondary_claims": [
+    "C07",
+    "C14"
+  ],
+  "new_inferential_analysis": false,
+  "rendering_policy": {
+    "figure_level_title": false,
+    "methodological_footer": false,
+    "internal_project_labels": false,
+    "mean_annotations_inside_boxplots": false,
+    "median_annotations_inside_boxplots": false,
+    "top20_overlap_annotations": true
+  },
+  "annual_rank_definition": "Annual descending rank among 1,100 cities for each thermal dimension. Rank 1 represents the highest annual value.",
+  "selected_exemplar": {
+    "city_id": "6823",
+    "city_name": "Belebei",
+    "country": "Russia",
+    "selection_rule": "Highest mean Step-46 rank standard deviation across UTCI, T2M and Night; mean rank range used as secondary sort."
+  },
+  "sources": {
+    "rank_mobility": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\rank_mobility\\phase2_city_metric_rank_mobility.parquet",
+    "annual_panel": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\processed\\multimetric\\phase2_full_multimetric_city_year_1991_2025.parquet",
+    "window_rank": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\visual_products\\step54_55_city_results\\robustness\\phase2_window_rank_correlations.parquet",
+    "top20_overlap": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\visual_products\\step54_55_city_results\\robustness\\phase2_top20_window_overlap.parquet"
+  },
+  "figure_outputs": {
+    "png": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure04_rank_mobility\\Figure_04_rank_mobility.png",
+    "pdf": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure04_rank_mobility\\Figure_04_rank_mobility.pdf",
+    "svg": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure04_rank_mobility\\Figure_04_rank_mobility.svg"
+  },
+  "caption": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure04_rank_mobility\\Figure_04_caption.txt",
+  "qa": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure04_rank_mobility\\Figure_04_QA.parquet"
+}

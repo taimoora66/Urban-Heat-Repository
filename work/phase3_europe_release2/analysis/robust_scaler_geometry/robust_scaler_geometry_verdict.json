@@ -1,0 +1,22 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2E3",
+  "created_utc": "2026-08-23T10:57:04.385170+00:00",
+  "status": "PASS",
+  "robust_scaler_diagnostic_status": "ROBUST_SCALER_GEOMETRY_DISTORTED_BY_LOW_IQR_COUNT_FEATURES",
+  "standard_ari_vs_authoritative": 1.0,
+  "robust_ari_vs_authoritative": 0.20997885926493823,
+  "robust_small_cluster_n": 23,
+  "pairwise_distance_correlation_standard_vs_robust": 0.7478115635047139,
+  "top_decile_max_range_to_iqr": Infinity,
+  "top_decile_max_abs_robust_scaled": 35.0,
+  "top_decile_distance_share_standard": 0.14298255773646748,
+  "top_decile_distance_share_robust": 0.45469938931866516,
+  "top_decile_distance_share_ratio": 3.1801038988036985,
+  "top_decile_amplified": true,
+  "small_cluster_extreme": true,
+  "geometry_distorted": true,
+  "scientific_interpretation": "RobustScaler strongly amplifies one or more bounded/count-derived top-decile persistence variables because their IQR is small relative to their full range. These variables then occupy a much larger share of squared Euclidean distance, and K-means isolates a small set of extreme-persistence cities. The low RobustScaler ARI should therefore be interpreted as a preprocessing-geometry sensitivity, not as evidence that the underlying data lack structure.",
+  "important_boundary": "A preprocessing method can be statistically valid in general but poorly matched to a particular mixture of continuous and bounded count-derived variables under Euclidean K-means.",
+  "prohibited_claim": "RobustScaler was discarded because it produced an inconvenient result."
+}

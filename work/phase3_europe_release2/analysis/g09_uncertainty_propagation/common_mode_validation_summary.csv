@@ -1,0 +1,4 @@
+metric,common_mode_offset_degC,max_abs_percentile_difference,mean_abs_percentile_difference,changed_city_year_percentiles,changed_strict_disagreement_city_years_global,changed_descriptive_disagreement_city_years_global,changed_strict_city_memberships_global,max_abs_metric_range_difference_global
+UTCI,2.5,0.09090909090909349,9.445100354191162e-06,4,0,0,0,0.09090909090909349
+T2M,1.0,0.0,0.0,0,0,0,0,0.09090909090909349
+NIGHT,1.0,0.0,0.0,0,0,0,0,0.09090909090909349

@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-08-22T08:22:45.641788+00:00",
+  "step": 56,
+  "status": "FROZEN",
+  "cities": 1100,
+  "years": "1991-2025",
+  "thermal_dimensions": [
+    "UTCI P95",
+    "T2M P95",
+    "Nighttime Tmean P95"
+  ],
+  "minimum_alternative_window_rank_rho": 0.4989446412498132,
+  "minimum_top20_overlap_percent": 40.0,
+  "headline_safe_selected_cities": 4,
+  "publication_safe_selected_cities": 5,
+  "outputs": {
+    "claim_registry": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\scientific_claim_freeze\\phase2_final_scientific_claim_registry.parquet",
+    "city_example_registry": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\scientific_claim_freeze\\phase2_final_city_example_registry.parquet",
+    "dimension_summary": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\scientific_claim_freeze\\phase2_final_dimension_summary.parquet",
+    "paper_definition": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\scientific_claim_freeze\\phase2_final_paper_definition.json"
+  }
+}

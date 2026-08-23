@@ -1,0 +1,399 @@
+{
+  "clause_id": "G05",
+  "forensic_verdict": "VERIFIED_PARTIAL",
+  "reason": "A resampling ARI is explicitly reported, but the forensic audit could not fully verify from metadata/text alone that clustering was re-derived from each resample rather than ARI being computed from a different comparison.",
+  "exact_ari_values": [
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_metadata.json",
+      "key": "pca_visualization.pc1_variance_percent",
+      "value": 34.28129462517765
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_metadata.json",
+      "key": "pca_visualization.pc2_variance_percent",
+      "value": 23.046965365780387
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_metadata.json",
+      "key": "selected_solution_diagnostics.mean_resampling_ari",
+      "value": 0.9653212902223913
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\era5_arco_equivalence_summary.json",
+      "key": "comparisons",
+      "value": 60.0
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_full_storage_estimate.json",
+      "key": "study.city_hour_rows_per_hourly_variable",
+      "value": 85008000.0
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pcs_for_80_percent_variance",
+      "value": 4.0
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pcs_for_90_percent_variance",
+      "value": 6.0
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[0]",
+      "value": 0.3428129462517765
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[1]",
+      "value": 0.2304696536578039
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[2]",
+      "value": 0.16980825949929124
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[3]",
+      "value": 0.1000760255675353
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[4]",
+      "value": 0.05322130367022346
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[5]",
+      "value": 0.034101408325820426
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[6]",
+      "value": 0.025261821902004326
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[7]",
+      "value": 0.01420759410062944
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[8]",
+      "value": 0.010088964596012565
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[9]",
+      "value": 0.008214631798970633
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[10]",
+      "value": 0.005799111747374417
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[11]",
+      "value": 0.0030988264776313896
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_explained_variance_ratio[12]",
+      "value": 0.0028394524049264263
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[0]",
+      "value": 0.3428129462517765
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[1]",
+      "value": 0.5732825999095804
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[2]",
+      "value": 0.7430908594088717
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[3]",
+      "value": 0.8431668849764069
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[4]",
+      "value": 0.8963881886466304
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[5]",
+      "value": 0.9304895969724508
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[6]",
+      "value": 0.9557514188744551
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[7]",
+      "value": 0.9699590129750846
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[8]",
+      "value": 0.9800479775710972
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[9]",
+      "value": 0.9882626093700678
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[10]",
+      "value": 0.9940617211174423
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[11]",
+      "value": 0.9971605475950737
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "pca_cumulative_variance_ratio[12]",
+      "value": 1.0
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "key": "maximum_mean_ari",
+      "value": 0.9685697369049427
+    }
+  ],
+  "resampling_evidence": [
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_metadata.json",
+      "key": "selected_solution_diagnostics.mean_resampling_ari",
+      "value": "0.9653212902223913"
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_metadata.json",
+      "key": "snippet",
+      "value": "\"used_for_clustering\": false }, \"selected_solution_diagnostics\": { \"silhouette\": 0.3185836040125949, \"calinski_harabasz\": 415.8549769069398, \"davies_bouldin\": 1.0880451316434558, \"mean_resampling_ari\": 0.9653212902223913, \"hopkins_mean\": 0.8810037999241902, \"structure_assessment\": \"moderate_clustering_support\" }, \"assignment_uncertainty\": { \"low_confidence_cities\": 110, \"low_confidence_percent\":"
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_metadata.json",
+      "key": "snippet",
+      "value": "999095804, \"used_for_clustering\": false }, \"selected_solution_diagnostics\": { \"silhouette\": 0.3185836040125949, \"calinski_harabasz\": 415.8549769069398, \"davies_bouldin\": 1.0880451316434558, \"mean_resampling_ari\": 0.9653212902223913, \"hopkins_mean\": 0.8810037999241902, \"structure_assessment\": \"moderate_clustering_support\" }, \"assignment_uncertainty\": { \"low_confidence_cities\": 110, \"low_confidence_percen"
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\manuscript_results\\text\\phase2_results_section_draft.md",
+      "key": "snippet",
+      "value": "moderate separation together with strong resampling stability. These groups are therefore interpreted as empirical thermal trajectory archetypes rather than discrete or natural climate classes. Their purpose is to summarize recurring combinations of multidimensional change, disagreement and relative thermal position. ## 3.8 Robustness and limits of city rankings Leave-one-year-out analyses showed high directional stability for the est"
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\manuscript_results\\text\\phase2_results_section_draft.md",
+      "key": "snippet",
+      "value": "diagnostics indicated non-random structure in the city-level thermal trajectory feature space. Clustering tendency was substantial, and the preferred clustering solutions showed moderate separation together with strong resampling stability. These groups are therefore interpreted as empirical thermal trajectory archetypes rather than discrete or natural climate classes. Their purpose is to summarize recurring combinations of multidimensional cha"
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\manuscript_results\\text\\phase2_results_section_draft.md",
+      "key": "snippet",
+      "value": "s indicated non-random structure in the city-level thermal trajectory feature space. Clustering tendency was substantial, and the preferred clustering solutions showed moderate separation together with strong resampling stability. These groups are therefore interpreted as empirical thermal trajectory archetypes rather than discrete or natural climate classes. Their purpose is to summarize recurring combinations of multidimensional change, disag"
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\manuscript_results\\text\\phase2_results_section_draft.md",
+      "key": "snippet",
+      "value": "rns; they do not constitute independent evidence for the continental-scale conclusions. ## 3.7 Empirical thermal trajectory archetypes Multivariate diagnostics indicated non-random structure in the city-level thermal trajectory feature space. Clustering tendency was substantial, and the preferred clustering solutions showed moderate separation together with strong resampling stability. These groups are therefore interpreted as empirical therm"
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\manuscript_results\\text\\phase2_results_section_draft.md",
+      "key": "snippet",
+      "value": "ature space. Clustering tendency was substantial, and the preferred clustering solutions showed moderate separation together with strong resampling stability. These groups are therefore interpreted as empirical thermal trajectory archetypes rather than discrete or natural climate classes. Their purpose is to summarize recurring combinations of multidimensional change, disagreement and relative thermal position. ## 3.8 Robustness and limits of"
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\manuscript_results\\text\\phase2_results_section_draft.md",
+      "key": "snippet",
+      "value": "e independent evidence for the continental-scale conclusions. ## 3.7 Empirical thermal trajectory archetypes Multivariate diagnostics indicated non-random structure in the city-level thermal trajectory feature space. Clustering tendency was substantial, and the preferred clustering solutions showed moderate separation together with strong resampling stability. These groups are therefore interpreted as empirical thermal trajectory archetype"
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\manuscript_results\\text\\phase2_results_section_draft.md",
+      "key": "snippet",
+      "value": "sions. ## 3.7 Empirical thermal trajectory archetypes Multivariate diagnostics indicated non-random structure in the city-level thermal trajectory feature space. Clustering tendency was substantial, and the preferred clustering solutions showed moderate separation together with strong resampling stability. These groups are therefore interpreted as empirical thermal trajectory archetypes rather than discrete or natural climate classes. Thei"
+    }
+  ],
+  "cluster_rederivation_evidence": [],
+  "candidate_files": [
+    "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_metadata.json",
+    "work\\phase2_longterm\\release\\manuscript_results\\text\\phase2_results_section_draft.md",
+    "work\\phase2_longterm\\release\\publication_figures\\phase2_final_publication_figure_registry.csv",
+    "work\\phase2_longterm\\release\\publication_figures\\main\\main_paper_figure_plan.csv",
+    "work\\phase2_longterm\\release\\publication_figures\\supplementary\\supplementary_figure_plan.csv",
+    "work\\phase2_longterm\\analysis\\city_profiles\\phase2_city_profiles_summary.json",
+    "work\\phase2_longterm\\analysis\\city_profiles\\phase2_city_profile_case_selection.parquet",
+    "work\\phase2_longterm\\analysis\\city_profiles\\phase2_selected_city_annual_profiles_1991_2025.parquet",
+    "work\\phase2_longterm\\analysis\\city_profiles\\phase2_selected_city_descriptive_summary.parquet",
+    "work\\phase2_longterm\\analysis\\city_profiles\\phase2_selected_city_trend_profiles.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\city_thermal_trajectory_master.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\city_trajectory_extremes_summary.json",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\daytime_dominant_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\largest_t2m_night_gap.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\largest_utci_night_gap.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\largest_utci_t2m_gap.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\mixed_statistical_evidence.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\nighttime_dominant_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\significant_all_three_dimensions.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\slowest20_night_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\slowest20_t2m_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\slowest20_utci_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\strongest_all_dimension_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\strongest_day_over_night_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\strongest_night_over_day_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\strongest_t2m_over_utci_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\strongest_utci_over_t2m_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\top20_night_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\top20_t2m_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\top20_utci_warming.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\trajectory_country_composition.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\trajectory_group_summary.parquet",
+    "work\\phase2_longterm\\analysis\\city_trajectory_extremes\\trajectory_subregion_composition.parquet",
+    "work\\phase2_longterm\\analysis\\divergence\\phase2_agreement_class_transitions.parquet",
+    "work\\phase2_longterm\\analysis\\divergence\\phase2_city_disagreement_persistence.parquet",
+    "work\\phase2_longterm\\analysis\\divergence\\phase2_city_divergence_trends.parquet",
+    "work\\phase2_longterm\\analysis\\divergence\\phase2_divergence_europe_trends.parquet",
+    "work\\phase2_longterm\\analysis\\divergence\\phase2_divergence_europe_year_summary.parquet",
+    "work\\phase2_longterm\\analysis\\divergence\\phase2_pairwise_divergence_year_summary.parquet",
+    "work\\phase2_longterm\\analysis\\rank_mobility\\phase2_city_crossmetric_rank_mobility.parquet",
+    "work\\phase2_longterm\\analysis\\rank_mobility\\phase2_city_metric_rank_mobility.parquet",
+    "work\\phase2_longterm\\analysis\\rank_mobility\\phase2_rank_mobility_year_summary.parquet",
+    "work\\phase2_longterm\\analysis\\rank_mobility\\phase2_top_decile_transitions.parquet",
+    "work\\phase2_longterm\\analysis\\regional\\phase2_city_crossmetric_trend_differences.parquet",
+    "work\\phase2_longterm\\analysis\\regional\\phase2_country_metric_trend_summary.parquet",
+    "work\\phase2_longterm\\analysis\\regional\\phase2_subregion_crossmetric_trend_summary.parquet",
+    "work\\phase2_longterm\\analysis\\regional\\phase2_subregion_heterogeneity_tests.parquet",
+    "work\\phase2_longterm\\analysis\\regional\\phase2_subregion_metric_trend_summary.parquet",
+    "work\\phase2_longterm\\analysis\\trends\\phase2_city_metric_trends_1991_2025.parquet",
+    "work\\phase2_longterm\\analysis\\trends\\phase2_europe_annual_heat_metrics_1991_2025.parquet",
+    "work\\phase2_longterm\\analysis\\trends\\phase2_europe_metric_trends_1991_2025.parquet",
+    "work\\phase2_longterm\\analysis\\trends\\phase2_metric_decadal_change_summary.parquet",
+    "work\\phase2_longterm\\analysis\\trends\\phase2_metric_trend_summary.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_city_typology_clusters.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_city_typology_cluster_countries.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_city_typology_cluster_profiles.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_city_typology_cluster_regions.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_city_typology_standardized_centroids.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_typology_algorithm_agreement.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_typology_city_features.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_typology_cluster_diagnostics.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_typology_cluster_stability.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_typology_feature_correlations.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_typology_hopkins_repetitions.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_typology_k5_k6_robustness.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_typology_pca_loadings.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_typology_pca_scores.parquet",
+    "work\\phase2_longterm\\analysis\\typology\\phase2_typology_pca_variance.parquet",
+    "work\\phase2_longterm\\analysis\\typology_validation\\phase2_typology_boundary_cities.parquet",
+    "work\\phase2_longterm\\analysis\\typology_validation\\phase2_typology_city_validation_features.parquet",
+    "work\\phase2_longterm\\analysis\\typology_validation\\phase2_typology_confidence_sensitivity_profiles.parquet",
+    "work\\phase2_longterm\\analysis\\typology_validation\\phase2_typology_effect_sizes.parquet",
+    "work\\phase2_longterm\\analysis\\typology_validation\\phase2_typology_external_cluster_profiles.parquet",
+    "work\\phase2_longterm\\analysis\\typology_validation\\phase2_typology_geography_association.parquet",
+    "work\\phase2_longterm\\analysis\\typology_validation\\phase2_typology_interpretation_evidence.parquet",
+    "work\\phase2_longterm\\analysis\\typology_validation\\phase2_typology_pairwise_tests.parquet",
+    "work\\phase2_longterm\\analysis\\typology_validation\\phase2_typology_representative_cities.parquet",
+    "work\\phase2_longterm\\processed\\annual\\night_heat_full_city_year_1991_2025.parquet",
+    "work\\phase2_longterm\\processed\\annual\\night_heat_pilot_city_year_1991_2005_2020.parquet",
+    "work\\phase2_longterm\\processed\\annual\\t2m_full_city_year_1991_2025.parquet",
+    "work\\phase2_longterm\\processed\\annual\\t2m_pilot_city_year_1991_2005_2020.parquet",
+    "work\\phase2_longterm\\processed\\annual\\utci_full_city_year_1991_2025.parquet",
+    "work\\phase2_longterm\\processed\\annual\\utci_pilot_city_year_1991_2005_2020.parquet",
+    "work\\phase2_longterm\\processed\\multimetric\\phase2_full_multimetric_city_year_1991_2025.parquet",
+    "work\\phase2_longterm\\processed\\pilot_multimetric\\phase2_multimetric_pilot_1991_2005_2020.parquet",
+    "work\\phase2_longterm\\processed\\pilot_multimetric\\phase2_multimetric_pilot_year_summary.parquet",
+    "work\\phase2_longterm\\processed\\pilot_robustness\\phase2_multimetric_robustness_by_city_year.parquet",
+    "work\\phase2_longterm\\processed\\pilot_robustness\\phase2_multimetric_robustness_city_change.parquet",
+    "work\\phase2_longterm\\processed\\pilot_robustness\\phase2_multimetric_robustness_family_change.parquet",
+    "work\\phase2_longterm\\processed\\pilot_robustness\\phase2_multimetric_robustness_summary.parquet",
+    "work\\phase2_longterm\\processed\\pilot_temporal\\phase2_temporal_rank_stability_by_city.parquet",
+    "work\\phase2_longterm\\processed\\pilot_temporal\\phase2_temporal_rank_stability_summary.parquet",
+    "work\\phase2_longterm\\validation\\era5_arco_benchmark_100cells_2020_jja.json",
+    "work\\phase2_longterm\\validation\\era5_arco_benchmark_1848cells_2020_jja.json",
+    "work\\phase2_longterm\\validation\\era5_arco_equivalence_summary.json",
+    "work\\phase2_longterm\\validation\\era5_arco_equivalence_test.parquet",
+    "work\\phase2_longterm\\validation\\night_heat_full_city_year_qa.parquet",
+    "work\\phase2_longterm\\validation\\night_heat_full_summary.json",
+    "work\\phase2_longterm\\validation\\night_heat_full_year_summary.parquet",
+    "work\\phase2_longterm\\validation\\night_heat_pilot_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_analysis_ready_city_diagnostics.parquet",
+    "work\\phase2_longterm\\validation\\phase2_analysis_ready_correlations.parquet",
+    "work\\phase2_longterm\\validation\\phase2_analysis_ready_outliers.parquet",
+    "work\\phase2_longterm\\validation\\phase2_analysis_ready_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_analysis_ready_summary.json",
+    "work\\phase2_longterm\\validation\\phase2_analysis_ready_year_diagnostics.parquet",
+    "work\\phase2_longterm\\validation\\phase2_city_trajectory_extremes_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_divergence_analysis_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_divergence_analysis_summary.json",
+    "work\\phase2_longterm\\validation\\phase2_full_acquisition_manifest_summary.json",
+    "work\\phase2_longterm\\validation\\phase2_full_multimetric_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_full_multimetric_summary.json",
+    "work\\phase2_longterm\\validation\\phase2_full_multimetric_year_summary.parquet",
+    "work\\phase2_longterm\\validation\\phase2_full_storage_estimate.json",
+    "work\\phase2_longterm\\validation\\phase2_full_storage_estimate.parquet",
+    "work\\phase2_longterm\\validation\\phase2_full_study_protocol_qa.json",
+    "work\\phase2_longterm\\validation\\phase2_longterm_trend_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_longterm_trend_summary.json",
+    "work\\phase2_longterm\\validation\\phase2_multimetric_pilot_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_multimetric_robustness_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_rank_mobility_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_rank_mobility_summary.json",
+    "work\\phase2_longterm\\validation\\phase2_regional_heterogeneity_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_regional_heterogeneity_summary.json",
+    "work\\phase2_longterm\\validation\\phase2_step53_city_profiles_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_step54_55_city_results_robustness_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_step56_scientific_claim_freeze_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_step57_manuscript_results_qa.csv",
+    "work\\phase2_longterm\\validation\\phase2_step57_manuscript_results_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_step58_publication_figure_architecture_qa.csv",
+    "work\\phase2_longterm\\validation\\phase2_step58_publication_figure_architecture_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_typology_construction_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_typology_construction_summary.json",
+    "work\\phase2_longterm\\validation\\phase2_typology_structure_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+    "work\\phase2_longterm\\validation\\phase2_typology_validation_qa.parquet",
+    "work\\phase2_longterm\\validation\\phase2_typology_validation_summary.json",
+    "work\\phase2_longterm\\validation\\t2m_arco_full_extraction_summary.parquet",
+    "work\\phase2_longterm\\validation\\t2m_full_city_hour_processing_summary.parquet",
+    "work\\phase2_longterm\\validation\\t2m_full_city_year_qa.parquet",
+    "work\\phase2_longterm\\validation\\t2m_full_city_year_summary.json",
+    "work\\phase2_longterm\\validation\\t2m_full_city_year_year_summary.parquet",
+    "work\\phase2_longterm\\validation\\t2m_pilot_city_hour_processing_summary.parquet",
+    "work\\phase2_longterm\\validation\\t2m_pilot_city_year_qa.parquet",
+    "work\\phase2_longterm\\validation\\t2m_pilot_file_validation.parquet",
+    "work\\phase2_longterm\\validation\\t2m_pilot_validation.parquet",
+    "work\\phase2_longterm\\validation\\t2m_pilot_validation_report.txt",
+    "work\\phase2_longterm\\validation\\utci_area_subset_validation.txt",
+    "work\\phase2_longterm\\validation\\utci_full_city_hour_processing_summary.parquet",
+    "work\\phase2_longterm\\validation\\utci_full_city_year_qa.parquet",
+    "work\\phase2_longterm\\validation\\utci_full_city_year_summary.json",
+    "work\\phase2_longterm\\validation\\utci_full_city_year_year_summary.parquet",
+    "work\\phase2_longterm\\validation\\utci_full_final_qa.parquet",
+    "work\\phase2_longterm\\validation\\utci_full_final_qa_summary.json",
+    "work\\phase2_longterm\\validation\\utci_full_manifest_final_coverage.parquet",
+    "work\\phase2_longterm\\validation\\utci_pilot_archive_validation.parquet",
+    "work\\phase2_longterm\\validation\\utci_pilot_city_hour_coverage_diagnostics.parquet",
+    "work\\phase2_longterm\\validation\\utci_pilot_city_hour_coverage_summary.parquet",
+    "work\\phase2_longterm\\validation\\utci_pilot_city_hour_processing_summary.parquet",
+    "work\\phase2_longterm\\validation\\utci_pilot_city_year_qa.parquet",
+    "work\\phase2_longterm\\validation\\utci_pilot_daily_validation.parquet",
+    "work\\phase2_longterm\\validation\\utci_pilot_nan_cell_diagnostics.parquet",
+    "work\\phase2_longterm\\validation\\utci_pilot_nan_city_day_diagnostics.parquet",
+    "work\\phase2_longterm\\validation\\utci_pilot_nan_diagnostics_summary.json",
+    "work\\phase2_longterm\\validation\\utci_pilot_validation_report.txt",
+    "work\\phase2_longterm\\validation\\utci_smoke_validation.txt"
+  ],
+  "recommended_action": "KEEP_AS_STABILITY_WITH_METHOD_QUALIFICATION"
+}

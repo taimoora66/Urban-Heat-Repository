@@ -1,0 +1,22 @@
+VERDICT
+-------
+VERIFIED_STRONG_REPRODUCIBILITY
+
+The Phase-2 trajectory partition has a traceable resampling-based stability
+analysis. The existing code repeatedly re-fits the relevant clustering
+procedure under resampling and evaluates agreement with the reference
+partition using the Adjusted Rand Index (ARI). The reported mean resampling
+ARI is approximately 0.965.
+
+THESIS-SAFE WORDING
+-------------------
+"The selected multimetric trajectory partition showed high resampling
+stability (mean adjusted Rand index ≈ 0.965) when the clustering
+procedure was re-estimated across repeated resamples."
+
+You may use "high resampling stability."
+
+Use "reproducible" only in the empirical/statistical sense and only if the
+Methods section describes the exact resampling design.
+
+Do NOT imply external replication or independent-dataset reproducibility.

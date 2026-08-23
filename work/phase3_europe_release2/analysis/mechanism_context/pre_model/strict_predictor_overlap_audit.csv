@@ -1,0 +1,3 @@
+regime,cities,coast_under_10km,coast_under_25km,elevation_under_100m,coast_under_25km_AND_elevation_under_100m,coast_over_100km_AND_elevation_over_200m
+STRICT_NIGHT_DOMINANT,68,63,66,61,60,1
+STRICT_DAY_DOMINANT,19,0,0,0,0,15

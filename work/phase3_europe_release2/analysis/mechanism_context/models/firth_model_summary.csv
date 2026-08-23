@@ -1,0 +1,5 @@
+model,predictors,n_parameters,converged,iterations,penalized_loglik,min_fitted_probability,max_fitted_probability,n_prob_lt_001,n_prob_gt_099,step_halving_total
+M0,Intercept only,1,True,8,-44.31149198527539,0.778409090994367,0.778409090994367,0,0,3
+M1,log1p_coast_km,2,True,11,-8.742308451032763,0.03030265628737794,0.997232750854281,0,40,8
+M2,elevation_100m,2,True,12,-12.610611941343914,0.00014614091558798098,0.9871178012055957,10,0,8
+M3_PRIMARY,log1p_coast_km + elevation_100m,3,True,13,-5.497698774227176,0.009079014894264166,0.997185322073326,1,43,0

@@ -1,0 +1,35 @@
+09F2B — FORENSIC SUMMARY
+
+G05 — MULTIMETRIC TRAJECTORY REPRODUCIBILITY
+Verdict: VERIFIED_PARTIAL
+Reason: A resampling ARI is explicitly reported, but the forensic audit could not fully verify from metadata/text alone that clustering was re-derived from each resample rather than ARI being computed from a different comparison.
+Action: KEEP_AS_STABILITY_WITH_METHOD_QUALIFICATION
+
+G06 — SPATIAL DEPENDENCE
+Verdict: VERIFIED_PARTIAL
+Reason: Existing robustness work addresses geography, but the forensic audit did not verify a full spatial-dependence method such as Moran's I, spatial/block resampling, or spatial error/lag modelling.
+Action: NARROW_TO_GEOGRAPHIC_ROBUSTNESS
+
+G07 — FEATURE SPECIFICATION
+Verdict: VERIFIED_PARTIAL
+Reason: Some feature-related robustness evidence exists, but the 25-specification set itself was not verified as a feature-set sensitivity design.
+Action: NARROW_TO_TESTED_FEATURE_VARIANTS
+
+INTERPRETIVE RULE
+-----------------
+Only exact verified methods may appear in the thesis gap/contribution wording.
+
+If G05 is VERIFIED_SUPPORTED:
+    we may retain resampling/cluster-stability language,
+    but should name ARI and the exact resampling design.
+
+If G06 is VERIFIED_PARTIAL or NOT_VERIFIED:
+    replace "accounting for spatial dependence" with the narrower method
+    actually performed, such as geographic leave-out or coordinate robustness.
+
+If G07 is NOT_VERIFIED:
+    do not claim feature-specification robustness.
+    If the 25 specifications vary only persistence/dominance thresholds,
+    call them classification-rule/specification sensitivity instead.
+
+No new model was fitted in 09F2B.

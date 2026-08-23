@@ -1,0 +1,32 @@
+{
+  "city_year_rows": 38500,
+  "study_cities": 1100,
+  "study_years": 35,
+  "metric_sensitive_20pp_city_years": 8821,
+  "metric_sensitive_20pp_share": 0.2291168831168831,
+  "context_sensitive_20pp_city_years": 27480,
+  "context_sensitive_20pp_share": 0.7137662337662337,
+  "both_sensitive_20pp_city_years": 7273,
+  "both_sensitive_20pp_share": 0.18890909090909092,
+  "metric_sensitive_30pp_share": 0.10418181818181818,
+  "context_sensitive_30pp_share": 0.5109090909090909,
+  "strict_persistent_disagreement_cities": 88,
+  "strict_profile_model_cities": 87,
+  "strict_night_dominant": 68,
+  "strict_day_dominant": 19,
+  "primary_coast_or": 0.3513090738597638,
+  "primary_coast_ci": [
+    0.1763806884636037,
+    0.699725499720296
+  ],
+  "primary_elevation_or": 0.4917352279969951,
+  "primary_elevation_ci": [
+    0.2314096534206601,
+    1.044915503216724
+  ],
+  "lat_lon_adjusted_coast_or": 0.3745723412095256,
+  "lat_lon_adjusted_coast_ci": [
+    0.1605302427595638,
+    0.8740062706397821
+  ]
+}

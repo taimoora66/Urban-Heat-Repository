@@ -1,0 +1,28 @@
+{
+  "sample": [
+    "The inferential mechanism/context analysis uses 87 strict-profile cities: 68 NIGHT-dominant and 19 DAY-dominant.",
+    "Outcome prevalence is highly imbalanced.",
+    "Some countries and subregions show strong outcome clustering."
+  ],
+  "model": [
+    "Separation and near-separation are substantial; Firth bias-reduced logistic regression is therefore preferred.",
+    "Reported Firth confidence intervals are Wald-type approximations from the penalized information matrix.",
+    "The primary coast predictor is log1p ocean-coast distance; its odds ratio is not interpretable per kilometre."
+  ],
+  "geography": [
+    "Ocean-coast distance is not identical to generic proximity to any large water body.",
+    "The corrected inland-water diagnostic is contextual rather than causal.",
+    "Latitude and longitude provide only coarse linear spatial adjustment.",
+    "Leave-one-Southern-Europe-out analysis leaves a much smaller sample and weakens precision."
+  ],
+  "climate": [
+    "K\u00f6ppen family is a broad categorical climate control and does not capture local humidity, wind, sea-breeze dynamics, urban morphology, or synoptic conditions.",
+    "K\u00f6ppen-family cells are sparse and separated in parts of the strict sample.",
+    "The original 09C5 sensitivity QA failure is retained in the audit trail; 09C5A showed the problematic model was Firth-estimable under complete separation."
+  ],
+  "causality": [
+    "No causal identification strategy was implemented.",
+    "No intervention, natural experiment, instrumental variable, or longitudinal causal design is used in this mechanism/context stage.",
+    "Residual confounding remains possible."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "created_utc": "2026-08-23T13:28:18.711614+00:00",
+  "figure": "Figure 1",
+  "role": "Study design and spatial coverage",
+  "cities": 1100,
+  "period": {
+    "start_year": 1991,
+    "end_year": 2025,
+    "seasons": 35,
+    "season": "JJA"
+  },
+  "dimensions": [
+    {
+      "metric": "UTCI P95",
+      "meaning": "extreme human thermal stress"
+    },
+    {
+      "metric": "T2M P95",
+      "meaning": "extreme near-surface air temperature"
+    },
+    {
+      "metric": "Nighttime Tmean P95",
+      "meaning": "extreme nighttime heat"
+    }
+  ],
+  "boundary_layer_rendered": true,
+  "subregion_counts": {
+    "Eastern Europe": 412,
+    "Western Europe": 257,
+    "Southern Europe": 231,
+    "Northern Europe": 194,
+    "Study exception": 6
+  },
+  "new_inferential_analysis": false,
+  "source": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\trends\\phase2_city_metric_trends_1991_2025.parquet",
+  "outputs": {
+    "png": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure01_study_design\\Figure_01_study_design.png",
+    "pdf": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure01_study_design\\Figure_01_study_design.pdf",
+    "svg": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure01_study_design\\Figure_01_study_design.svg"
+  },
+  "caption": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure01_study_design\\Figure_01_caption.txt",
+  "qa": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure01_study_design\\Figure_01_QA.parquet"
+}

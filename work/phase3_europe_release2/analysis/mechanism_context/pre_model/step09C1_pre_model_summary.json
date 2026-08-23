@@ -1,0 +1,16 @@
+{
+  "release": "Europe Release 2",
+  "step": "09C1",
+  "created_utc": "2026-08-23T02:30:46.775871+00:00",
+  "status": "PASS",
+  "strict_sample_n": 87,
+  "night_n": 68,
+  "day_n": 19,
+  "coast_elevation_spearman_strict_sample": 0.7035740974795711,
+  "koppen_subclass_levels": 8,
+  "koppen_family_levels": 3,
+  "subclass_perfect_separation_present": true,
+  "family_perfect_separation_present": true,
+  "recommended_primary_model": "NIGHT vs DAY ~ log1p(distance_to_coast_km) + elevation_m_per_100m",
+  "interpretation": "This is a pre-model design audit. Geographic variables are contextual correlates; no causal mechanism has been established."
+}

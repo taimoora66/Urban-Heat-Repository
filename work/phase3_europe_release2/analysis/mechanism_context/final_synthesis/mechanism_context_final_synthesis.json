@@ -1,0 +1,48 @@
+{
+  "release": "Europe Release 2",
+  "step": "09D",
+  "created_utc": "2026-08-23T03:11:52.426566+00:00",
+  "status": "PASS",
+  "analysis_frozen": true,
+  "primary_result": {
+    "sample_n": 87,
+    "night_n": 68,
+    "day_n": 19,
+    "estimator": "Firth bias-reduced logistic regression",
+    "model": "NIGHT vs DAY ~ log1p(distance_to_ocean_coast_km) + elevation_m/100",
+    "coast": {
+      "beta": -1.0460888906679997,
+      "odds_ratio": 0.3513090738597638,
+      "ci_low_or": 0.1763806884636037,
+      "ci_high_or": 0.699725499720296
+    },
+    "elevation": {
+      "beta_per_100m": -0.7098148618245746,
+      "odds_ratio_per_100m": 0.4917352279969951,
+      "ci_low_or": 0.2314096534206601,
+      "ci_high_or": 1.044915503216724
+    }
+  },
+  "evidence_hierarchy": {
+    "highest_confidence": [
+      "Ocean-coast distance is strongly associated with strict NIGHT-dominant disagreement.",
+      "The association is robust to individual-city influence, all leave-one-country-out analyses, continuous functional-form changes, K\u00f6ppen-family adjustment, and linear latitude/longitude controls."
+    ],
+    "supported_with_qualification": [
+      "Regional robustness is directionally consistent, but removing Southern Europe attenuates the estimate and greatly reduces sample size.",
+      "Large-water-body proximity is a plausible broader geographic context, but remains descriptive."
+    ],
+    "secondary_or_uncertain": [
+      "Elevation shows a negative direction but is not independently robust across all sensitivity analyses.",
+      "K\u00f6ppen-family coefficients themselves are too sparse/separated for strong substantive interpretation."
+    ],
+    "not_supported": [
+      "Causal effect of coast proximity.",
+      "Demonstrated maritime physical mechanism.",
+      "Generalization from the 87 strict cities to all European cities without qualification."
+    ]
+  },
+  "recommended_main_result_sentence": "Among the 87 study cities with persistent strict day/night cross-metric disagreement profiles, NIGHT-dominant disagreement was strongly associated with proximity to the ocean coastline. This association remained directionally stable across extensive influence, geographic, climate, functional-form, and linear spatial sensitivity analyses, although regional portability was less certain when Southern Europe was excluded.",
+  "recommended_interpretive_sentence": "These findings identify a robust geographic association rather than a demonstrated causal mechanism; maritime or large-water-body thermal processes remain hypotheses for subsequent physical investigation.",
+  "stop_rule": "Do not add further explanatory covariates to the 87-city strict-profile model unless a new analysis addresses a specific pre-stated scientific alternative explanation. Proceed to broader project synthesis."
+}

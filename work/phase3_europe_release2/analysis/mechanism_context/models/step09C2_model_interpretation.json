@@ -1,0 +1,39 @@
+{
+  "release": "Europe Release 2",
+  "step": "09C2",
+  "created_utc": "2026-08-23T02:35:27.921848+00:00",
+  "status": "PASS",
+  "sample": {
+    "study_cities": 87,
+    "night_dominant": 68,
+    "day_dominant": 19
+  },
+  "primary_estimator": "Firth bias-reduced logistic regression",
+  "primary_model": "NIGHT vs DAY ~ log1p(distance_to_coast_km) + elevation_m/100",
+  "m3_coast": {
+    "beta": -1.0460888906679995,
+    "odds_ratio_per_one_unit_log1p_km": 0.3513090738597638,
+    "wald_95_ci_or": [
+      0.17638068846360372,
+      0.699725499720296
+    ],
+    "direction": "lower NIGHT odds with increasing coast distance",
+    "interpretive_note": "Because coast distance enters as log1p(km), this odds ratio is for a one-unit increase in log1p distance, not one km."
+  },
+  "m3_elevation": {
+    "beta_per_100m": -0.7098148618245746,
+    "odds_ratio_per_100m": 0.49173522799699515,
+    "wald_95_ci_or": [
+      0.23140965342066014,
+      1.044915503216724
+    ],
+    "direction": "lower NIGHT odds with increasing elevation"
+  },
+  "guardrails": [
+    "Associations are not causal effects.",
+    "The strict sample contains only 19 DAY-dominant cities.",
+    "Firth estimates are preferred because ordinary logistic regression is vulnerable to near-separation.",
+    "Wald intervals from the penalized information matrix are approximate; profile-likelihood intervals may be added as a later robustness step.",
+    "K\u00f6ppen climate adjustment is reserved for a separate penalized sensitivity analysis."
+  ]
+}

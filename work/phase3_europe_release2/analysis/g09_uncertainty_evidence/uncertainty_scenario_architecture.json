@@ -1,0 +1,79 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2F2",
+  "created_utc": "2026-08-23T12:01:35.822942+00:00",
+  "scientific_name": "validation-informed reanalysis and spatial-representativeness uncertainty sensitivity",
+  "prohibited_name": "true observational-error model",
+  "base_equation": "X_star(i,t,m) = X(i,t,m) + B(i,m) + R(g(i),t,m) + E(i,t,m)",
+  "components": {
+    "B": {
+      "name": "persistent_city_grid_component",
+      "meaning": "Persistent city/grid representativeness or systematic local offset."
+    },
+    "R": {
+      "name": "regional_shared_component",
+      "meaning": "Spatially coherent regional/reanalysis component."
+    },
+    "E": {
+      "name": "year_specific_residual_component",
+      "meaning": "Residual temporal component varying by city/year/metric."
+    }
+  },
+  "scenario_families": {
+    "S0_BASELINE": {
+      "active_components": [],
+      "purpose": "Reference; no perturbation."
+    },
+    "S1_COMMON_MODE": {
+      "active_components": [
+        "common_metric_year_shift"
+      ],
+      "purpose": "Sanity check: demonstrate invariance/sensitivity of annual relative rankings to shared shifts."
+    },
+    "S2_PERSISTENT_SPATIAL": {
+      "active_components": [
+        "B"
+      ],
+      "purpose": "Test persistent city/grid representativeness differences."
+    },
+    "S3_SPATIOTEMPORAL": {
+      "active_components": [
+        "R",
+        "E"
+      ],
+      "purpose": "Test regional/shared plus year-specific residual uncertainty."
+    },
+    "S4_COMBINED_STRESS": {
+      "active_components": [
+        "B",
+        "R",
+        "E"
+      ],
+      "purpose": "Combined upper sensitivity scenario."
+    }
+  },
+  "amplitude_levels": [
+    "LOW",
+    "CENTRAL",
+    "STRESS"
+  ],
+  "cross_metric_dependence": {
+    "status": "NOT_EMPIRICALLY_IDENTIFIED",
+    "rule": "Do not claim exact correlations. 09F2F3 should compare explicit dependence structures, including positively correlated T2M/night and UTCI/T2M perturbations, as sensitivity cases."
+  },
+  "temporal_dependence": {
+    "status": "SCENARIO_BASED",
+    "rule": "Persistent component B is constant across years within a draw; regional component may vary by year; residual E varies by year. Do not make all uncertainty iid across 35 years."
+  },
+  "primary_endpoints": [
+    "annual_percentile_rank_displacement",
+    "same_annual_disagreement_classification",
+    "persistent_disagreement_retention",
+    "strict_persistent_set_size",
+    "strict_persistent_prevalence",
+    "strict_set_jaccard_vs_baseline",
+    "city_scenario_persistence_frequency"
+  ],
+  "secondary_endpoint": "K=5 typology sensitivity only, with explicit G07 feature-specification caveat.",
+  "reporting_rule": "Report full continuous sensitivity distributions and scenario-specific results; do not reduce G09 to a single pass/fail statistic."
+}

@@ -1,0 +1,1 @@
+Empirical thermal trajectory archetypes derived from longitudinal city features. The preferred solution identifies reproducible multivariate trajectory groups, although cluster separation is moderate. These groups are interpreted as empirical archetypes rather than discrete natural climate classes.

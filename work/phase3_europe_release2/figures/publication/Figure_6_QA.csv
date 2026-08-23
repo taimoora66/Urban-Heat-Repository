@@ -1,0 +1,7 @@
+test,observed,expected,pass
+strict_sample_n,87.0,87.0,True
+night_n,68.0,68.0,True
+day_n,19.0,19.0,True
+coast_complete,87.0,87.0,True
+elevation_complete,87.0,87.0,True
+coast_or,0.3513090738597638,0.3513090738597638,True

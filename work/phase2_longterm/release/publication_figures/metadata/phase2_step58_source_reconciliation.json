@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-08-22T08:38:30.147452+00:00",
+  "rank_source": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\rank_mobility\\phase2_city_metric_rank_mobility.parquet",
+  "typology_assignment_source": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\typology\\phase2_city_typology_clusters.parquet",
+  "rank_directory_inventory": [
+    "phase2_city_crossmetric_rank_mobility.parquet",
+    "phase2_city_metric_rank_mobility.parquet",
+    "phase2_rank_mobility_year_summary.parquet",
+    "phase2_top_decile_transitions.parquet"
+  ],
+  "typology_directory_inventory": [
+    "phase2_city_typology_cluster_countries.parquet",
+    "phase2_city_typology_cluster_profiles.parquet",
+    "phase2_city_typology_cluster_regions.parquet",
+    "phase2_city_typology_clusters.parquet",
+    "phase2_city_typology_standardized_centroids.parquet",
+    "phase2_typology_algorithm_agreement.parquet",
+    "phase2_typology_city_features.parquet",
+    "phase2_typology_cluster_diagnostics.parquet",
+    "phase2_typology_cluster_stability.parquet",
+    "phase2_typology_feature_correlations.parquet",
+    "phase2_typology_hopkins_repetitions.parquet",
+    "phase2_typology_k5_k6_robustness.parquet",
+    "phase2_typology_pca_loadings.parquet",
+    "phase2_typology_pca_scores.parquet",
+    "phase2_typology_pca_variance.parquet"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "release": "Europe Release 2",
+  "step": "09C7",
+  "created_utc": "2026-08-23T03:07:13.014859+00:00",
+  "status": "PASS",
+  "primary_model_unchanged": true,
+  "spatial_controls_tested": [
+    "standardized latitude",
+    "standardized longitude",
+    "standardized latitude + longitude"
+  ],
+  "full_lat_lon_model": {
+    "coast_or": 0.3745723412095256,
+    "coast_95ci": [
+      0.1605302427595638,
+      0.8740062706397821
+    ],
+    "coast_relative_beta_change_fraction": 0.061293608993811,
+    "elevation_or": 0.5281769476158187,
+    "elevation_95ci": [
+      0.255714317699483,
+      1.0909474702179622
+    ],
+    "elevation_relative_beta_change_fraction": 0.10071772558034263
+  },
+  "coast": {
+    "all_spatial_models_direction_preserved": true,
+    "all_spatial_models_ci_excludes_1": true,
+    "maximum_relative_beta_change_fraction": 0.07152361787917566,
+    "verdict": "COAST_ASSOCIATION_REMAINS_DIRECTIONALLY_AND_INTERVAL_ROBUST_AFTER_LINEAR_LATITUDE_LONGITUDE_CONTROL"
+  },
+  "elevation": {
+    "all_spatial_models_direction_preserved": true,
+    "all_spatial_models_ci_excludes_1": false,
+    "maximum_relative_beta_change_fraction": 0.10071772558034263,
+    "verdict": "ELEVATION_DIRECTION_PRESERVED_BUT_INTERVAL_SUPPORT_VARIES_AFTER_SPATIAL_CONTROL"
+  },
+  "interpretation_guardrails": [
+    "Latitude and longitude are coarse controls for broad spatial structure, not complete spatial-confounding adjustment.",
+    "The 87-city strict sample contains only 19 DAY-dominant cities, so higher-order spatial surfaces were deliberately avoided.",
+    "Persistence after linear coordinate adjustment does not establish causality.",
+    "The primary 09C2 model remains the inferential reference; 09C7 is sensitivity analysis only.",
+    "Spatial-coordinate coefficients themselves are not treated as physical mechanisms."
+  ]
+}

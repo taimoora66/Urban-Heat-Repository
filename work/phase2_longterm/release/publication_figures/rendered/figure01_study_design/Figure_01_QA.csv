@@ -1,0 +1,9 @@
+test,observed,expected,pass
+city_count,1100,1100,True
+unique_city_ids,1100,1100,True
+study_years,35,35,True
+missing_coordinates,0,0,True
+country_boundary_layer,True,optional,True
+figure_png_created,True,True,True
+figure_pdf_created,True,True,True
+figure_svg_created,True,True,True

@@ -1,0 +1,14 @@
+{
+  "dataset": "Natural Earth 1:10m Coastline",
+  "source_url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_coastline.zip",
+  "archive_sha256": "bfa04cdbcbef07ef90dfca1dabb48062eca29900a113df0f389303e255484017",
+  "source_semantic": "Natural Earth documentation states that the coastline theme includes the Caspian Sea although it is technically a lake.",
+  "caspian_extraction_domain": {
+    "west": 46.0,
+    "south": 36.0,
+    "east": 55.5,
+    "north": 48.0
+  },
+  "source_modified": false,
+  "derived_operation": "Global coastline clipped to predefined Caspian geographic domain for shoreline-distance semantic correction."
+}

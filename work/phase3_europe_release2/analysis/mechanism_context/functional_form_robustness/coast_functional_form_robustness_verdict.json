@@ -1,0 +1,29 @@
+{
+  "release": "Europe Release 2",
+  "step": "09C4",
+  "created_utc": "2026-08-23T02:43:04.971766+00:00",
+  "status": "PASS",
+  "primary_model_unchanged": true,
+  "primary_coast_form": "log1p(distance_to_coast_km)",
+  "tested_forms": [
+    "raw coast distance per 100 km",
+    "log1p coast distance",
+    "square-root coast distance",
+    "predeclared four-level coast-distance categories"
+  ],
+  "continuous_forms_all_negative": true,
+  "continuous_forms_all_ci_below_or_1": true,
+  "categorical_near_categories_all_positive_vs_gt150km": false,
+  "categorical_near_categories_all_ci_above_or_1": false,
+  "prediction_patterns_nonincreasing_with_distance": false,
+  "coast_direction_verdict": "FUNCTIONAL_FORM_DIRECTIONAL_INSTABILITY_PRESENT",
+  "interval_support_verdict": "INTERVAL_SUPPORT_VARIES_BY_FUNCTIONAL_FORM",
+  "elevation_direction_consistent_across_coast_forms": true,
+  "guardrails": [
+    "The log1p specification remains the primary 09C2 model.",
+    "Alternative functional forms are robustness tests, not candidates selected by fit.",
+    "Categorical distance bands are descriptive sensitivity parameters and should not replace the continuous primary model.",
+    "Different functional forms have differently scaled coefficients and odds ratios; coefficient magnitudes are not compared directly across transformations.",
+    "Associations are not causal effects."
+  ]
+}

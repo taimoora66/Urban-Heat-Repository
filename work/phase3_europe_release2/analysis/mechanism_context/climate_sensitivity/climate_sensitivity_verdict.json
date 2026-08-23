@@ -1,0 +1,40 @@
+{
+  "release": "Europe Release 2",
+  "step": "09C5",
+  "created_utc": "2026-08-23T02:56:06.718597+00:00",
+  "status": "PASS",
+  "primary_model_unchanged": true,
+  "primary_model": "NIGHT vs DAY ~ log1p(distance_to_ocean_coast_km) + elevation_m/100",
+  "climate_sensitivity_model": "Firth logistic: primary geographic predictors + categorical K\u00f6ppen family",
+  "reference_family_rule": "most_common_family",
+  "full_sample_coast": {
+    "m3_or": 0.3513090739400124,
+    "m4_climate_adjusted_or": 0.23817450794530465,
+    "m4_95ci": [
+      0.08789506706641102,
+      0.6453956760978018
+    ],
+    "relative_beta_change_fraction": 0.37153893941667704,
+    "verdict": "COAST_ASSOCIATION_REMAINS_DIRECTIONALLY_AND_INTERVAL_ROBUST_AFTER_KOPPEN_FAMILY_ADJUSTMENT"
+  },
+  "full_sample_elevation": {
+    "m3_or": 0.49173522789751095,
+    "m4_climate_adjusted_or": 0.8448494441540816,
+    "m4_95ci": [
+      0.36932603813182424,
+      1.9326300059913273
+    ],
+    "relative_beta_change_fraction": 0.7624777260694775,
+    "verdict": "ELEVATION_DIRECTION_PRESERVED_BUT_INTERVAL_SUPPORT_VARIES"
+  },
+  "all_scenarios_coast_direction_preserved": true,
+  "all_scenarios_elevation_direction_preserved": true,
+  "guardrails": [
+    "K\u00f6ppen family adjustment is a sensitivity analysis, not the primary model.",
+    "Climate-family coefficients are not interpreted as causal effects.",
+    "Sparse family cells and the 19-city DAY group limit precise climate-family inference.",
+    "The 42 audited city-land K\u00f6ppen assignments are explicitly stress-tested.",
+    "No unrestricted subclass model is promoted to primary analysis.",
+    "No automated predictor selection is used."
+  ]
+}

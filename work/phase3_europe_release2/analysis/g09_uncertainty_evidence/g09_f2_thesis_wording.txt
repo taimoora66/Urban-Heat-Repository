@@ -1,0 +1,23 @@
+G09 — UNCERTAINTY DESIGN FROZEN
+
+Available validation studies demonstrate non-negligible and spatially
+heterogeneous ERA5/ERA5-HEAT discrepancies, but do not provide a direct
+Europe-wide probability distribution for annual JJA P95 UTCI, daytime T2M and
+nighttime Tmean errors at the 1,100-city scale.
+
+Accordingly, uncertainty is evaluated using validation-informed sensitivity
+envelopes rather than interpreted as a fully probabilistic measurement-error
+model. Perturbations distinguish persistent city/grid representativeness,
+regional/shared and year-specific residual components, after which annual
+relative ranks and downstream disagreement/persistence classifications are
+recomputed.
+
+THESIS-SAFE CLAIM
+-----------------
+"We evaluated the sensitivity of relative heat classifications to
+validation-informed, spatially and temporally structured reanalysis and
+representativeness uncertainty."
+
+DO NOT CLAIM
+------------
+"We quantified the true observational error of ERA5/ERA5-HEAT for each city."

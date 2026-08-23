@@ -1,0 +1,4 @@
+clause_id,forensic_verdict,recommended_action,reason
+G05,VERIFIED_PARTIAL,KEEP_AS_STABILITY_WITH_METHOD_QUALIFICATION,"A resampling ARI is explicitly reported, but the forensic audit could not fully verify from metadata/text alone that clustering was re-derived from each resample rather than ARI being computed from a different comparison."
+G06,VERIFIED_PARTIAL,NARROW_TO_GEOGRAPHIC_ROBUSTNESS,"Existing robustness work addresses geography, but the forensic audit did not verify a full spatial-dependence method such as Moran's I, spatial/block resampling, or spatial error/lag modelling."
+G07,VERIFIED_PARTIAL,NARROW_TO_TESTED_FEATURE_VARIANTS,"Some feature-related robustness evidence exists, but the 25-specification set itself was not verified as a feature-set sensitivity design."

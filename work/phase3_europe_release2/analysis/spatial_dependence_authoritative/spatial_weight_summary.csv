@@ -1,0 +1,6 @@
+weights,cities,cities_with_zero_neighbors,mean_neighbors,median_neighbors,max_neighbors,rows_sum_to_one_when_nonisolated
+KNN4,1100,0,5.081818181818182,5.0,9,True
+KNN8,1100,0,9.814545454545454,9.0,18,True
+RADIUS_100KM,1100,79,9.181818181818182,5.0,45,True
+RADIUS_200KM,1100,10,27.64181818181818,18.0,111,True
+INVERSE_DISTANCE_500KM,1100,3,115.41818181818182,91.0,276,True

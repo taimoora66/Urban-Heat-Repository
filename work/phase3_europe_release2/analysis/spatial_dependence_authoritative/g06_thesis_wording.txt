@@ -1,0 +1,16 @@
+G06 — SUPPORTED WITH QUALIFICATION
+
+The primary disagreement-persistence measure (disagreement_share_ge_20pp) exhibited
+spatial autocorrelation across multiple pre-specified spatial-weight
+definitions. However, spatial block resampling at approximately 200, 300 and
+400 km produced only small changes in the headline prevalence of strict
+persistent disagreement and in the mean persistence outcome.
+
+THESIS-SAFE WORDING
+-------------------
+"Cross-metric disagreement persistence was spatially structured, but the
+headline persistence results remained robust under alternative spatial-weight
+definitions and spatial block resampling."
+
+Do not write:
+"Spatial dependence was controlled away" or "cities were spatially independent."

@@ -1,0 +1,2 @@
+baseline_strict_n,reconstructed_strict_n,intersection_n,union_n,jaccard,missing_from_reconstruction_n,extra_in_reconstruction_n,strict_magnitude_threshold_pp,strict_persistent_share_threshold,strict_minimum_years
+88,88,88,88,1.0,0,0,30.0,0.5,18

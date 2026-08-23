@@ -1,0 +1,8 @@
+attack_id,attack,severity,surviving_response,claim_restriction
+H01,"No true observations for all 1,100 cities.",HIGH,"Frame analysis as validation-informed sensitivity, not estimation of city-specific true error.",Cannot claim quantified true observational uncertainty.
+H02,Published RMSE values do not directly represent annual JJA P95 error.,CRITICAL,Use amplitudes only as scenario envelopes and label transferability explicitly.,Cannot call envelope values empirical standard deviations.
+H03,Station-grid mismatch mixes reanalysis error with representativeness error.,HIGH,Use combined term reanalysis/spatial-representativeness uncertainty.,Avoid measurement-error terminology.
+H04,"UTCI, daytime T2M and nighttime Tmean errors are not independent.",HIGH,Test explicit positive cross-metric dependence structures in propagation; do not assume independence only.,No claim of empirically estimated covariance matrix.
+H05,Spatial and temporal independence would be unrealistic.,CRITICAL,"Separate persistent, regional/shared, and year-specific components.",No iid city-year perturbation as primary model.
+H06,Common biases may not affect rankings at all.,LOW,Retain common-mode scenario as a sanity/invariance check rather than primary evidence.,Do not interpret common-mode insensitivity as proof of overall uncertainty robustness.
+H07,K=5 clustering already showed feature-conditional membership sensitivity.,MODERATE,Keep K=5 propagation secondary; prioritize rankings/disagreement/persistence.,Do not make clustering the central G09 endpoint.

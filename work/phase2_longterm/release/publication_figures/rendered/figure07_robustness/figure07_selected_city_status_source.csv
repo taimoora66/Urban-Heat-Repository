@@ -1,0 +1,8 @@
+city_name,usage_status,case_type,status_group
+Oulu,PUBLICATION_SAFE_DIRECTIONALLY,fastest_utci_warming | largest_utci_t2m_gap,Publication-safe
+Lleida,HEADLINE_SAFE_ALL_THREE,fastest_night_warming,Headline-safe
+Gera,HEADLINE_SAFE_ALL_THREE,most_balanced_significant_warming,Headline-safe
+Cherkessk,HEADLINE_SAFE_ALL_THREE,fastest_t2m_warming,Headline-safe
+Mineralnye Vody,HEADLINE_SAFE_ALL_THREE,strongest_all_dimensions,Headline-safe
+Buzuluk,ILLUSTRATIVE_ONLY,largest_t2m_night_gap | most_daytime_dominant,Illustrative only
+Athens,ILLUSTRATIVE_ONLY,most_nighttime_dominant,Illustrative only

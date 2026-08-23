@@ -1,0 +1,230 @@
+{
+  "verdict": "VERIFIED_STRONG_REPRODUCIBILITY",
+  "interpretation": "The existing Phase-2 code explicitly performs repeated resampling, re-fits clustering within the resampling procedure, computes Adjusted Rand Index between reference and resampled assignments, and also re-fits at least part of the preprocessing pipeline. The reported mean resampling ARI therefore supports a strong empirical stability claim for the selected trajectory partition.",
+  "exact_ari_metadata": [
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_metadata.json",
+      "json_key": "selected_solution_diagnostics.mean_resampling_ari",
+      "value": 0.9653212902223913,
+      "is_target_mean_resampling_ari": true
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "maximum_mean_ari",
+      "value": 0.9685697369049427,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[0]",
+      "value": 0.3428129462517765,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[10]",
+      "value": 0.9940617211174423,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[11]",
+      "value": 0.9971605475950737,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[12]",
+      "value": 1.0,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[1]",
+      "value": 0.5732825999095804,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[2]",
+      "value": 0.7430908594088717,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[3]",
+      "value": 0.8431668849764069,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[4]",
+      "value": 0.8963881886466304,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[5]",
+      "value": 0.9304895969724508,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[6]",
+      "value": 0.9557514188744551,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[7]",
+      "value": 0.9699590129750846,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[8]",
+      "value": 0.9800479775710972,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_cumulative_variance_ratio[9]",
+      "value": 0.9882626093700678,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[0]",
+      "value": 0.3428129462517765,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[10]",
+      "value": 0.005799111747374417,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[11]",
+      "value": 0.0030988264776313896,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[12]",
+      "value": 0.0028394524049264263,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[1]",
+      "value": 0.2304696536578039,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[2]",
+      "value": 0.16980825949929124,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[3]",
+      "value": 0.1000760255675353,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[4]",
+      "value": 0.05322130367022346,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[5]",
+      "value": 0.034101408325820426,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[6]",
+      "value": 0.025261821902004326,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[7]",
+      "value": 0.01420759410062944,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[8]",
+      "value": 0.010088964596012565,
+      "is_target_mean_resampling_ari": false
+    },
+    {
+      "path": "work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+      "json_key": "pca_explained_variance_ratio[9]",
+      "value": 0.008214631798970633,
+      "is_target_mean_resampling_ari": false
+    }
+  ],
+  "target_mean_resampling_ari_expected": 0.9653212902223913,
+  "target_mean_resampling_ari_verified": true,
+  "python_files_with_relevant_functions": [
+    "scripts\\phase2\\47_analyze_regional_heterogeneity.py",
+    "scripts\\phase2\\48A_diagnose_city_typology_structure.py",
+    "scripts\\phase2\\48B_construct_robust_city_typology.py",
+    "scripts\\phase3\\europe_release2\\08D_two_regime_robustness.py",
+    "scripts\\phase3\\europe_release2\\09B1B_test_copernicus_dem_access.py",
+    "scripts\\phase3\\europe_release2\\09B2E_coast_distance_scientific_qa.py",
+    "scripts\\phase3\\europe_release2\\09F1_forensic_verify_gap_evidence.py",
+    "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+    "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+    "scripts\\phase3\\europe_release2\\09F2B_forensic_phase2_repro_spatial_feature_audit.py",
+    "scripts\\phase3\\europe_release2\\09F2C1_correct_ari_value_extraction.py",
+    "scripts\\phase3\\europe_release2\\09F2C_trace_phase2_resampling_ari_provenance.py",
+    "scripts\\phase3\\europe_release2\\09F_gap_to_evidence_audit.py",
+    "scripts\\phase2\\publication\\51C_build_figure03.py"
+  ],
+  "detected_parameters": {
+    "n_resamples": [
+      "1000",
+      "1000"
+    ],
+    "sample_fraction": [
+      "0.80",
+      "0.035",
+      "0.046",
+      "0.046",
+      "0.046"
+    ],
+    "random_state": [
+      "20260823",
+      "20260823",
+      "20260823",
+      "20260823"
+    ]
+  },
+  "method_flags": {
+    "adjusted_rand_score_used": true,
+    "kmeans_present": true,
+    "resampling_loop_detected": true,
+    "kmeans_refit_inside_relevant_function": true,
+    "ari_computed_inside_relevant_function": true,
+    "scaler_refit_inside_relevant_function": true,
+    "pca_refit_inside_relevant_function": true,
+    "sampling_with_replacement_detected": true,
+    "sampling_without_replacement_detected": true,
+    "label_alignment_detected": true,
+    "ari_is_label_permutation_invariant": true,
+    "mean_ari_aggregation_detected": true
+  },
+  "function_extract_file": "work\\phase3_europe_release2\\analysis\\phase2_ari_provenance\\ari_function_extracts.txt",
+  "release": "Europe Release 2",
+  "step": "09F2C",
+  "created_utc": "2026-08-23T09:18:52.381675+00:00",
+  "status": "PASS"
+}

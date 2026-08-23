@@ -1,0 +1,7 @@
+supplement_id,content,purpose
+Figure S1,P90/P95/P99 threshold sensitivity,Test dependence on the selected extreme-heat definition.
+Figure S2,Temporal-window sensitivity,"Compare 1991–2025, 1995–2025 and 2000–2025."
+Figure S3,OLS vs Theil-Sen vs Mann-Kendall,Show estimator-direction agreement.
+Figure S4,Selected city trajectories,"Illustrate headline-safe, qualified and illustrative city examples."
+Figure S5,Typology diagnostics,"Show Hopkins statistic, PCA, K selection and clustering stability."
+Figure S6,City-level QA and completeness,Document data completeness and processing integrity.

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ORBIDENSE - European Urban Heat Observatory">
+<title>ORBIDENSE - European Urban Heat Observatory</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+<header class="topbar">
+  <button class="brand" data-route="overview">
+    <span class="brand-mark">◇</span>
+    <span><strong>ORBIDENSE</strong><small>EUROPEAN URBAN HEAT OBSERVATORY</small></span>
+  </button>
+  <nav class="topnav">
+    <button class="active" data-route="overview">Overview</button>
+    <button data-route="europe">Europe</button>
+    <button data-route="city">City Explorer</button>
+    <button data-route="typologies">Typologies</button>
+    <button data-route="rankings">Rankings</button>
+    <button data-route="evidence">Evidence</button>
+    <button data-route="methods">Methods</button>
+    <button data-route="data">Data</button>
+    <button data-route="about">About</button>
+  </nav>
+  <div class="top-actions">
+    <span class="release-pill"><i></i> Release v1.0</span>
+    <button id="contrast" class="icon-btn">◐</button>
+    <button id="download" class="primary">⇩ Data</button>
+  </div>
+</header>
+
+<main>
+<section id="overview" class="page active">
+  <div class="hero panel">
+    <div class="hero-copy">
+      <span class="eyebrow">EUROPEAN URBAN HEAT · 1991-2025</span>
+      <h1>Heat rankings depend on what we measure.</h1>
+      <p>ORBIDENSE follows 1,100 European urban centres across 35 summer seasons using UTCI, near-surface air temperature and nighttime heat. It asks where warming is occurring and when city rankings remain stable across metric, time and geographic context.</p>
+      <div class="buttons"><button class="primary" data-route="europe">Explore Europe →</button><button class="secondary" data-route="evidence">Research evidence</button></div>
+      <div class="metric-key"><span><i class="u"></i>UTCI P95</span><span><i class="t"></i>T2M P95</span><span><i class="n"></i>Night P95</span></div>
+    </div>
+    <div id="overview-map" class="map hero-map"></div>
+  </div>
+
+  <div class="stats">
+    <article><span>URBAN CENTRES</span><strong>1,100</strong><small>across Europe</small></article>
+    <article><span>TIME</span><strong>35</strong><small>JJA seasons</small></article>
+    <article><span>HEAT DIMENSIONS</span><strong>3</strong><small>UTCI · T2M · Night</small></article>
+    <article><span>CITY-YEARS</span><strong>38,500</strong><small>analysed</small></article>
+    <article><span>STRICT PROFILES</span><strong>87</strong><small>68 NIGHT · 19 DAY</small></article>
+    <article><span>FIGURE QA</span><strong>57/57</strong><small>0 warn · 0 fail</small></article>
+  </div>
+
+  <div class="section-title"><div><span class="eyebrow">EVIDENCE CHAIN</span><h2>Seven analytical steps, one research story.</h2></div><p>Publication figures remain available, but the observatory exposes the evidence as research modules.</p></div>
+  <div class="chain">
+    <button data-route="europe"><span>01</span><strong>Study design</strong><small>Scope, coverage, dimensions</small></button>
+    <button data-route="europe"><span>02</span><strong>Long-term trends</strong><small>Widespread, heterogeneous</small></button>
+    <button data-route="europe"><span>03</span><strong>Regional heterogeneity</strong><small>Ordering differs by metric</small></button>
+    <button data-route="evidence"><span>04</span><strong>Metric & context</strong><small>Distinct sensitivities</small></button>
+    <button data-route="evidence"><span>05</span><strong>Threshold robustness</strong><small>Prevalence changes</small></button>
+    <button data-route="evidence"><span>06</span><strong>Geographic context</strong><small>Strict profiles differ</small></button>
+    <button data-route="rankings"><span>07</span><strong>Robustness</strong><small>Direction ≠ membership</small></button>
+  </div>
+
+  <div class="overview-status">
+    <article class="panel"><span class="state released">RELEASED</span><h3>Historical multi-metric evidence</h3><p>Frozen upstream outputs power the site. The browser does not recompute historical science.</p></article>
+    <article class="panel"><span class="state pending">PENDING</span><h3>Independent station validation</h3><p>Not part of the current release and therefore not shown as completed evidence.</p></article>
+    <article class="panel"><span class="state locked">LOCKED</span><h3>Neighbourhood and intervention layers</h3><p>LST, cooling equity and causal intervention modules remain future evidence layers.</p></article>
+  </div>
+</section>
+
+<section id="europe" class="page">
+  <div class="page-title"><div><span class="eyebrow">EXPLORE EUROPE</span><h2>Continental heat evidence</h2><p>Explore locations, thermal dimensions and strict disagreement profiles without compressing them into a single score.</p></div><div class="toolbar"><select id="europe-metric"><option value="UTCI">UTCI trend</option><option value="T2M">T2M trend</option><option value="NIGHT">Night trend</option></select><select id="europe-layer"><option value="cities">All urban centres</option><option value="strict">Strict disagreement profiles</option></select></div></div>
+  <div class="explorer-grid">
+    <div class="panel map-card"><div class="card-head"><strong id="europe-map-title">1,100 urban centres</strong><span class="state released">RELEASED</span></div><div id="europe-map" class="map europe-map"></div><div class="map-note"><span><i class="lc"></i>city</span><span><i class="ln"></i>NIGHT</span><span><i class="ld"></i>DAY</span><small>Basemap is geographic context only; scientific values come from frozen ORBIDENSE outputs.</small></div></div>
+    <aside class="panel sidebar"><h3>FILTERS & CONTEXT</h3><label>Find city<input id="city-search" placeholder="e.g. Milan"></label><div id="search-result" class="search-result">1,100 cities in current view</div><dl><div><dt>Study period</dt><dd>1991-2025 (JJA)</dd></div><div><dt>Heat dimensions</dt><dd>UTCI · T2M · Night</dd></div><div><dt>Spatial unit</dt><dd>European urban centres</dd></div></dl><p>Rankings are conditional on metric, time and comparison context.</p><button class="secondary full" data-route="methods">How to interpret</button></aside>
+  </div>
+</section>
+
+<section id="city" class="page">
+  <div class="page-title city-title"><div><span class="eyebrow">CITY EXPLORER</span><h2 id="city-name">Select a city</h2><p id="city-meta">Frozen identity and metric evidence.</p></div><select id="city-select"></select></div>
+  <div class="city-metrics">
+    <article class="metric utci"><span>UTCI TREND</span><strong id="m-utci">—</strong><small id="s-utci">Current release</small></article>
+    <article class="metric t2m"><span>T2M TREND</span><strong id="m-t2m">—</strong><small id="s-t2m">Current release</small></article>
+    <article class="metric night"><span>NIGHT TREND</span><strong id="m-night">—</strong><small id="s-night">Current release</small></article>
+    <article class="metric type"><span>TYPOLOGY</span><strong id="m-type">—</strong><small id="s-type">Descriptive profile</small></article>
+  </div>
+  <div class="city-grid">
+    <div class="panel"><div class="card-head"><strong id="city-map-title">CITY IN EUROPE</strong><span class="state released">IDENTITY</span></div><div id="city-map" class="map city-map"></div></div>
+    <aside class="panel city-facts"><h3>KEY CITY FACTS</h3><dl><div><dt>Country</dt><dd id="f-country">—</dd></div><div><dt>Region</dt><dd id="f-region">—</dd></div><div><dt>Latitude</dt><dd id="f-lat">—</dd></div><div><dt>Longitude</dt><dd id="f-lon">—</dd></div><div><dt>Study period</dt><dd>1991-2025 (JJA)</dd></div></dl><p>City metrics are shown only when present in the frozen metric-evidence table. Missing values are not estimated in the browser.</p></aside>
+    <div class="panel"><div class="card-head"><strong>MULTI-METRIC PROFILE</strong><span class="state released">DATA-BOUND</span></div><div id="city-profile" class="profile"></div></div>
+    <div class="panel"><div class="card-head"><strong>RANKING INTERPRETATION</strong><button class="link" data-route="rankings">Open full analysis →</button></div><p class="body-copy">Exact extreme-city membership is less stable than broader ordering. The interface therefore avoids presenting one rank as an intrinsic city property.</p></div>
+  </div>
+</section>
+
+<section id="typologies" class="page">
+  <div class="page-title"><div><span class="eyebrow">HEAT TYPOLOGIES</span><h2>Recurring multidimensional trajectories</h2><p>Empirical clusters are descriptive structures. Boundary cities are not treated as archetypes.</p></div></div>
+  <div id="typology-summary" class="typology-summary"></div>
+  <div class="two-col">
+    <div class="panel"><div class="card-head"><strong>TYPOLOGY DISTRIBUTION</strong><span class="state released">PHASE 2</span></div><div id="typology-bars" class="bars"></div></div>
+    <aside class="panel guidance"><h3>HOW TO READ THESE CLUSTERS</h3><p>Clusters summarize recurring joint trajectories across the thermal dimensions. They are not fixed physical categories.</p><dl><div><dt>Representative city</dt><dd>Near cluster centre</dd></div><div><dt>Boundary city</dt><dd>Ambiguous membership</dd></div><div><dt>Primary use</dt><dd>Descriptive comparison</dd></div></dl></aside>
+  </div>
+  <div class="context-links"><button class="secondary" data-figure="1">Study design figure</button><button class="secondary" data-figure="3">Regional context figure</button><span>Typology content above comes from the typology evidence table; publication figures provide context only.</span></div>
+</section>
+
+<section id="rankings" class="page">
+  <div class="page-title"><div><span class="eyebrow">RANKINGS</span><h2>Stable direction does not mean stable membership.</h2><p>Alternative windows preserve much of the relative ordering, while exact top-city membership remains more sensitive.</p></div></div>
+  <div class="two-col"><div class="panel"><div class="card-head"><strong>RANK STABILITY ACROSS WINDOWS</strong><span class="state released">FIGURE 7</span></div><div id="rank-chart" class="bars"></div></div><div class="panel"><div class="card-head"><strong>EXACT TOP-20 MEMBERSHIP</strong><span class="state released">FIGURE 7</span></div><div id="top20-chart" class="bars"></div></div></div>
+  <div class="two-col lower"><div class="panel"><div class="card-head"><strong>ALTERNATIVE ADJUSTMENTS</strong></div><div id="adjustment-list" class="list"></div></div><div class="panel"><div class="card-head"><strong>INFLUENCE / GEOGRAPHIC PERTURBATION</strong></div><div id="perturb-list" class="list"></div></div></div>
+  <div class="callout"><strong>Interpretation:</strong> rankings are useful summaries, but a city's exact position is not an intrinsic physical property.</div>
+</section>
+
+<section id="evidence" class="page">
+  <div class="page-title"><div><span class="eyebrow">PHASE 3 EVIDENCE</span><h2>Stress-test the conclusions, not just the graphics.</h2><p>Metric sensitivity, context sensitivity, threshold choice and geographic association are explicit evidence layers.</p></div></div>
+  <div class="evidence-grid">
+    <article class="panel ev"><span>04</span><h3>Metric & context sensitivity</h3><strong>22.9% metric-sensitive</strong><strong>71.4% context-sensitive</strong><p>Weak association between dimensions (ρ ≈ 0.118).</p><button class="link" data-figure="4">Open publication figure →</button></article>
+    <article class="panel ev"><span>05</span><h3>Threshold robustness</h3><p>Stricter thresholds reduce prevalence, while metric/context overlap remains partial.</p><button class="link" data-figure="5">Open publication figure →</button></article>
+    <article class="panel ev"><span>06</span><h3>Geographic context</h3><strong>87 strict profiles</strong><strong>68 NIGHT · 19 DAY</strong><p>Ocean-coast distance remains associated after elevation adjustment. Observational, not causal.</p><button class="link" data-figure="6">Open publication figure →</button></article>
+    <article class="panel ev"><span>07</span><h3>Multi-layer robustness</h3><p>Directional conclusions survive stress tests better than exact magnitude or membership.</p><button class="link" data-figure="7">Open publication figure →</button></article>
+  </div>
+  <div class="panel maturity-panel"><div class="card-head"><strong>EVIDENCE MATURITY</strong><small>Unlocked only when supported by the current release</small></div><div id="maturity" class="maturity"></div></div>
+</section>
+
+<section id="methods" class="page">
+  <div class="page-title"><div><span class="eyebrow">METHODS & PROVENANCE</span><h2>Research pipeline first, interface second.</h2><p>The website exposes frozen results from the analytical workflow. It does not manufacture historical evidence in JavaScript.</p></div></div>
+  <div class="methods-grid">
+    <article class="panel method"><span>01</span><h3>Scope</h3><p>1,100 European urban centres · JJA · 1991-2025.</p></article>
+    <article class="panel method"><span>02</span><h3>Thermal dimensions</h3><p>UTCI P95, T2M P95 and nighttime heat remain complementary.</p></article>
+    <article class="panel method"><span>03</span><h3>Long-term change</h3><p>Trend estimation, uncertainty and multiple-testing control are generated upstream.</p></article>
+    <article class="panel method"><span>04</span><h3>Rank/context sensitivity</h3><p>Alternative metrics, windows and comparison contexts test analytical dependence.</p></article>
+    <article class="panel method"><span>05</span><h3>Typology</h3><p>Empirical trajectories are summarized without treating clusters as immutable physical classes.</p></article>
+    <article class="panel method"><span>06</span><h3>Robustness</h3><p>Threshold, adjustment, climate, spatial and influence checks remain visible.</p></article>
+  </div>
+  <div class="panel guardrail"><span class="state pending">SCIENTIFIC BOUNDARY</span><h3>What the current release does not establish</h3><p>This is continental/city-scale reanalysis screening. It does not establish neighbourhood-scale exposure, mortality effects, adaptation effectiveness, or causal urbanisation mechanisms. Geographic associations are observational.</p></div>
+</section>
+
+<section id="data" class="page">
+  <div class="page-title"><div><span class="eyebrow">DATA & REPRODUCIBILITY</span><h2>Frozen releases, traceable evidence.</h2><p>The data page exposes provenance and release state rather than serving as a decorative download screen.</p></div></div>
+  <div class="data-grid">
+    <article class="panel data-card"><span>JSON</span><h3>Website evidence package</h3><p>City identities, metric evidence, typologies, strict profiles and robustness summaries.</p><a class="primary inline" href="assets/data/site_data.json" download>Download JSON</a></article>
+    <article class="panel data-card"><span>FIG</span><h3>Publication figures</h3><p>Seven frozen manuscript figures remain linked as publication evidence.</p><button class="secondary" data-figure="7">Open Figure 7</button></article>
+    <article class="panel data-card"><span>QA</span><h3>Figure release audit</h3><p>57 PASS · 0 WARN · 0 FAIL.</p><div class="pass">PASS</div></article>
+    <article class="panel data-card"><span>PROV</span><h3>Provenance</h3><p>Historical science is generated upstream; front-end values are read from release files.</p><button class="link" data-route="methods">Read methods →</button></article>
+  </div>
+  <div class="panel manifest"><div class="card-head"><strong>RELEASE MANIFEST</strong><small id="manifest-status">Loading…</small></div><div id="manifest-table"></div></div>
+</section>
+
+<section id="about" class="page">
+  <div class="about"><span class="eyebrow">ABOUT ORBIDENSE</span><h2>An urban heat observatory built around evidence maturity.</h2><p>ORBIDENSE makes multidimensional European urban heat evidence explorable without pretending that one metric, one rank or one visualization is the complete description of a city.</p><div><span>Evidence first</span><span>Multi-dimensional</span><span>Transparent</span><span>Reproducible</span><span>Progressive disclosure</span></div></div>
+</section>
+</main>
+
+<footer><div><strong>ORBIDENSE</strong><span>European Urban Heat Observatory</span></div><nav><button data-route="methods">Methods</button><button data-route="data">Data</button><button data-route="evidence">Evidence</button><button data-route="about">About</button></nav><span>Research release v1.0</span></footer>
+</div>
+
+<div id="modal" class="modal"><button id="modal-close">×</button><div class="modal-grid"><div class="modal-image"><img id="modal-img" alt=""></div><div class="modal-copy"><span class="eyebrow">PUBLICATION FIGURE</span><h2 id="modal-title">Figure</h2><p id="modal-text"></p></div></div></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

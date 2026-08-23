@@ -1,0 +1,5 @@
+G07 — FEATURE SPECIFICATION REMAINS A MATERIAL LIMITATION
+
+"The trajectory clustering was sensitive to plausible feature specifications. Accordingly,
+the K=5 solution is retained only as an exploratory descriptive representation, and feature
+specification is treated as a material limitation."

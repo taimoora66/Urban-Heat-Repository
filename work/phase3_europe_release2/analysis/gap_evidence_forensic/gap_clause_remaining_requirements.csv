@@ -1,0 +1,7 @@
+clause_id,short_name,forensic_verdict,remaining_requirement,recommended_action
+G04,shared_reanalysis_grid_uncertainty,VERIFIED_PARTIAL,"Quantify ranking/classification uncertainty under shared grid support, for example by grouping cities by unique ERA5 support/cell pattern and re-running sensitivity or by grid-cluster resampling.",RUN_TARGETED_SHARED_GRID_ANALYSIS
+G05,multimetric_trajectory_reproducibility,VERIFIED_SUPPORTED,"In the thesis, cite the exact robustness method and statistic rather than using generic 'reproducible' language.",KEEP_AFTER_METHOD_CITATION
+G06,spatial_dependence,VERIFIED_SUPPORTED,Verify that this method applies to the trajectory/classification result invoked in the final gap wording.,KEEP_WITH_SCOPE_QUALIFICATION
+G07,feature_specification,VERIFIED_PARTIAL,Manually verify whether alternative feature sets or definitions were actually tested.,MANUAL_VERIFY_FEATURE_ALTERNATIVES
+G08,geography,VERIFIED_SUPPORTED,Scope the claim to the strict-profile contextual model unless equivalent geographic robustness was also applied at the trajectory stage.,KEEP_WITH_SCOPE_QUALIFICATION
+G09,observational_error,VERIFIED_PARTIAL,"Explicitly perturb or propagate observational/reanalysis uncertainty through the classification/trajectory analysis, or remove the clause.",REMOVE_OR_RUN_OBSERVATIONAL_ERROR_TEST

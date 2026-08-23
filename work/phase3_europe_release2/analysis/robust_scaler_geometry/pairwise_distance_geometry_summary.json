@@ -1,0 +1,9 @@
+{
+  "sampled_pairs": 50000,
+  "pairwise_distance_correlation_standard_vs_robust": 0.7478115635047139,
+  "standard_distance_mean": 4.696146579850098,
+  "robust_distance_mean": 14.435223093778026,
+  "robust_to_standard_distance_ratio_median": 1.3097638198834913,
+  "robust_to_standard_distance_ratio_p95": 6.8468013456981405,
+  "robust_to_standard_distance_ratio_p99": 7.570864538579313
+}

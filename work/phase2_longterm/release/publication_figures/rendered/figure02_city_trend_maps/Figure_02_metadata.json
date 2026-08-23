@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-08-23T13:47:44.573065+00:00",
+  "figure": "Figure 2",
+  "role": "City trend maps",
+  "scientific_question": "Where and how strongly have the three thermal dimensions changed?",
+  "cities_per_dimension": 1100,
+  "dimensions": [
+    "UTCI",
+    "T2M",
+    "NIGHT"
+  ],
+  "trend_field": "slope_c_per_decade",
+  "significance_field": "hac_fdr_significant_05",
+  "trend_units": "degrees Celsius per decade",
+  "colour_scale": {
+    "type": "common zero-centred diverging scale",
+    "visual_lower": -1.1527854924776346,
+    "visual_upper": 1.1527854924776346,
+    "pooled_lower_quantile": -0.08841384588581287,
+    "pooled_upper_quantile": 1.1527854924776346,
+    "clipping": "visual only; numerical source values unchanged"
+  },
+  "boundary_source": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\data\\boundaries\\natural_earth\\ne_50m_admin_0_countries\\ne_50m_admin_0_countries.shp",
+  "new_inferential_analysis": false,
+  "summary": [
+    {
+      "dimension": "UTCI",
+      "cities": 1100,
+      "mean_trend_c_per_decade": 0.5676102675869726,
+      "median_trend_c_per_decade": 0.5812404107610958,
+      "minimum_trend_c_per_decade": -0.09817049753751028,
+      "maximum_trend_c_per_decade": 1.3643682998101618,
+      "positive_cities": 1097,
+      "hac_fdr_significant_cities": 694
+    },
+    {
+      "dimension": "T2M",
+      "cities": 1100,
+      "mean_trend_c_per_decade": 0.5904432510208221,
+      "median_trend_c_per_decade": 0.5761565607855721,
+      "minimum_trend_c_per_decade": -0.2179434833517363,
+      "maximum_trend_c_per_decade": 1.518418888551517,
+      "positive_cities": 1094,
+      "hac_fdr_significant_cities": 674
+    },
+    {
+      "dimension": "NIGHT",
+      "cities": 1100,
+      "mean_trend_c_per_decade": 0.36169546753564275,
+      "median_trend_c_per_decade": 0.35765584412079915,
+      "minimum_trend_c_per_decade": -0.2520825469468821,
+      "maximum_trend_c_per_decade": 1.0229989434986542,
+      "positive_cities": 1038,
+      "hac_fdr_significant_cities": 501
+    }
+  ],
+  "source": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\trends\\phase2_city_metric_trends_1991_2025.parquet",
+  "outputs": {
+    "png": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure02_city_trend_maps\\Figure_02_city_trend_maps.png",
+    "pdf": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure02_city_trend_maps\\Figure_02_city_trend_maps.pdf",
+    "svg": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure02_city_trend_maps\\Figure_02_city_trend_maps.svg"
+  },
+  "caption": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure02_city_trend_maps\\Figure_02_caption.txt",
+  "qa": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure02_city_trend_maps\\Figure_02_QA.parquet"
+}

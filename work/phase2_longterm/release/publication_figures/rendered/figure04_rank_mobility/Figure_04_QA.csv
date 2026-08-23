@@ -1,0 +1,11 @@
+test,observed,expected,pass
+rank_source_rows,3300,3300,True
+rank_source_cities,1100,1100,True
+rank_source_dimensions,3,3,True
+annual_rank_rows,115500,115500,True
+annual_rank_years,35,35,True
+window_rank_tests,6,6,True
+top20_overlap_tests,6,6,True
+figure_png_created,True,True,True
+figure_pdf_created,True,True,True
+figure_svg_created,True,True,True

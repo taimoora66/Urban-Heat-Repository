@@ -1,0 +1,4 @@
+koppen_family,day_cities,night_cities,total_cities,perfect_family_separation
+B,0.0,19.0,19,True
+C,17.0,46.0,63,False
+D,1.0,1.0,2,False

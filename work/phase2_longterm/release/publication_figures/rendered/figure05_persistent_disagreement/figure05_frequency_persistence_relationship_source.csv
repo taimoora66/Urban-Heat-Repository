@@ -1,0 +1,1101 @@
+city_id,city_name,country,un_m49_subregion,high_disagreement_years,high_disagreement_percent,longest_high_disagreement_run
+101,Shkoder,Albania,Southern Europe,0,0.0,0
+102,Riga,Latvia,Northern Europe,4,11.428571428571429,2
+103,Pejë,Kosovo,Study exception,30,85.71428571428571,11
+104,Arad,Romania,Eastern Europe,0,0.0,0
+105,Hrodna,Belarus,Eastern Europe,2,5.714285714285714,1
+1058,Porto,Portugal,Southern Europe,14,40.0,3
+1059,A Coruña,Spain,Southern Europe,5,14.285714285714285,1
+106,Uzhhorod,Ukraine,Eastern Europe,3,8.571428571428571,2
+1061,Blantyre,United Kingdom,Northern Europe,0,0.0,0
+1064,Bayonne,France,Western Europe,30,85.71428571428571,10
+1069,Antwerp,Belgium,Western Europe,3,8.571428571428571,2
+107,Gostivar,North Macedonia,Southern Europe,29,82.85714285714286,10
+1070,Hoofddorp,Netherlands,Western Europe,6,17.142857142857142,1
+1072,Dormagen,Germany,Western Europe,0,0.0,0
+1073,Basel,Switzerland,Western Europe,17,48.57142857142857,4
+1074,Genoa,Italy,Southern Europe,24,68.57142857142857,6
+1076,Tromsø,Norway,Northern Europe,0,0.0,0
+1078,Linköping,Sweden,Northern Europe,2,5.714285714285714,1
+1079,Hradec Králové,Czechia,Eastern Europe,8,22.857142857142858,2
+108,Ioannina,Greece,Southern Europe,6,17.142857142857142,3
+1080,Słupsk,Poland,Eastern Europe,7,20.0,2
+1081,Vienna,Austria,Western Europe,0,0.0,0
+1084,Szőlőhegy,Hungary,Eastern Europe,3,8.571428571428571,1
+1087,Novi Pazar,Serbia,Southern Europe,33,94.28571428571428,22
+1089,Kovel,Ukraine,Eastern Europe,2,5.714285714285714,2
+109,Sofia,Bulgaria,Eastern Europe,13,37.142857142857146,2
+1090,Târgu Jiu,Romania,Eastern Europe,5,14.285714285714285,1
+1091,Barysaw,Belarus,Eastern Europe,0,0.0,0
+1092,Veliky Novgorod,Russia,Eastern Europe,9,25.71428571428571,3
+1093,Heraklion,Greece,Southern Europe,0,0.0,0
+110,Bălți,Moldova,Eastern Europe,1,2.857142857142857,1
+1172,Braga,Portugal,Southern Europe,2,5.714285714285714,1
+1174,Ferrol,Spain,Southern Europe,24,68.57142857142857,4
+1176,Wishaw,United Kingdom,Northern Europe,0,0.0,0
+1179,La Rochelle,France,Western Europe,30,85.71428571428571,10
+1184,La Louvière,Belgium,Western Europe,1,2.857142857142857,1
+1185,Dordrecht,Netherlands,Western Europe,1,2.857142857142857,1
+1186,Cologne,Germany,Western Europe,1,2.857142857142857,1
+1188,Thun,Switzerland,Western Europe,26,74.28571428571429,7
+1189,Vigevano,Italy,Southern Europe,0,0.0,0
+1192,Norrköping,Sweden,Northern Europe,0,0.0,0
+1193,Pila,Poland,Eastern Europe,0,0.0,0
+1194,Brno,Czechia,Eastern Europe,1,2.857142857142857,1
+1197,Kecskemét,Hungary,Eastern Europe,3,8.571428571428571,1
+1199,Kraljevo,Serbia,Southern Europe,30,85.71428571428571,19
+1202,Lutsk,Ukraine,Eastern Europe,1,2.857142857142857,1
+1203,Bistrița,Romania,Eastern Europe,24,68.57142857142857,11
+1204,Velikiye Luki,Russia,Eastern Europe,3,8.571428571428571,2
+1205,Babruysk,Belarus,Eastern Europe,2,5.714285714285714,1
+1280,Ourense,Spain,Southern Europe,17,48.57142857142857,3
+1282,Coatbridge,United Kingdom,Northern Europe,0,0.0,0
+1285,Bordeaux,France,Western Europe,0,0.0,0
+1290,Brussels,Belgium,Western Europe,0,0.0,0
+1291,Alphen aan den Rijn,Netherlands,Western Europe,2,5.714285714285714,1
+1293,Wuppertal,Germany,Western Europe,3,8.571428571428571,1
+1294,Olten,Switzerland,Western Europe,4,11.428571428571429,3
+1295,Sassari,Italy,Southern Europe,35,100.0,35
+1298,Västerås,Sweden,Northern Europe,6,17.142857142857142,1
+1299,Leszno,Poland,Eastern Europe,2,5.714285714285714,1
+1300,Olomouc,Czechia,Eastern Europe,2,5.714285714285714,1
+1303,Szeged,Hungary,Eastern Europe,1,2.857142857142857,1
+1305,Kragujevac,Serbia,Southern Europe,6,17.142857142857142,3
+1308,Ivano-Frankivsk,Ukraine,Eastern Europe,7,20.0,2
+1309,Sibiu,Romania,Eastern Europe,6,17.142857142857142,2
+1310,Vitsebsk,Belarus,Eastern Europe,1,2.857142857142857,1
+1311,Petrozavodsk,Russia,Eastern Europe,0,0.0,0
+1383,Huelva,Spain,Southern Europe,0,0.0,0
+1385,Torquay,United Kingdom,Northern Europe,0,0.0,0
+1388,Angers,France,Western Europe,0,0.0,0
+1393,Charleroi,Belgium,Western Europe,1,2.857142857142857,1
+1394,Alkmaar,Netherlands,Western Europe,11,31.428571428571427,4
+1396,Bonn,Germany,Western Europe,1,2.857142857142857,1
+1397,Aarau,Switzerland,Western Europe,13,37.142857142857146,4
+1398,Como,Italy,Southern Europe,1,2.857142857142857,1
+1401,Eskilstuna,Sweden,Northern Europe,7,20.0,1
+1402,Poznan,Poland,Eastern Europe,1,2.857142857142857,1
+1404,Ostrava,Czechia,Eastern Europe,12,34.285714285714285,4
+1406,Miskolc,Hungary,Eastern Europe,4,11.428571428571429,1
+1408,Kruševac,Serbia,Southern Europe,24,68.57142857142857,8
+1409,Craiova,Romania,Eastern Europe,0,0.0,0
+1410,Ternopil,Ukraine,Eastern Europe,5,14.285714285714285,2
+1413,Orsha,Belarus,Eastern Europe,2,5.714285714285714,1
+1414,Smolensk,Russia,Eastern Europe,1,2.857142857142857,1
+143,Derbent,Russia,Eastern Europe,4,11.428571428571429,2
+1483,Badajoz,Spain,Southern Europe,0,0.0,0
+1485,Bridgend,United Kingdom,Northern Europe,1,2.857142857142857,1
+1488,Pau,France,Western Europe,1,2.857142857142857,1
+1493,Mechelen,Belgium,Western Europe,0,0.0,0
+1494,Gouda,Netherlands,Western Europe,1,2.857142857142857,1
+1495,Marl,Germany,Western Europe,0,0.0,0
+1497,Wettingen,Switzerland,Western Europe,6,17.142857142857142,4
+1498,Milan,Italy,Southern Europe,0,0.0,0
+1501,Uppsala,Sweden,Northern Europe,3,8.571428571428571,1
+1502,Świdnica,Poland,Eastern Europe,2,5.714285714285714,1
+1504,Havířov,Czechia,Eastern Europe,9,25.71428571428571,2
+1507,Nyíregyháza,Hungary,Eastern Europe,2,5.714285714285714,1
+1508,Niš,Serbia,Southern Europe,22,62.857142857142854,12
+1509,Târgu Mureș,Romania,Eastern Europe,5,14.285714285714285,1
+1511,Rivne,Ukraine,Eastern Europe,2,5.714285714285714,2
+1513,Mahilioŭ,Belarus,Eastern Europe,2,5.714285714285714,1
+1514,Severodvinsk,Russia,Eastern Europe,2,5.714285714285714,1
+1581,Cádiz,Spain,Southern Europe,33,94.28571428571428,13
+1582,Exeter,United Kingdom,Northern Europe,0,0.0,0
+1585,Caen,France,Western Europe,3,8.571428571428571,1
+1590,Amsterdam,Netherlands,Western Europe,2,5.714285714285714,1
+1591,Leuven,Belgium,Western Europe,0,0.0,0
+1592,Saarbruecken,Germany,Western Europe,0,0.0,0
+1594,Lucerne,Switzerland,Western Europe,23,65.71428571428571,4
+1595,Pavia,Italy,Southern Europe,0,0.0,0
+1598,Södertälje,Sweden,Northern Europe,0,0.0,0
+1599,Wrocław,Poland,Eastern Europe,3,8.571428571428571,1
+1603,Debrecen,Hungary,Eastern Europe,2,5.714285714285714,1
+1604,Leskovac,Serbia,Southern Europe,33,94.28571428571428,22
+1605,Râmnicu Vâlcea,Romania,Eastern Europe,3,8.571428571428571,1
+1607,Chernivtsi,Ukraine,Eastern Europe,1,2.857142857142857,1
+1609,Homel,Belarus,Eastern Europe,1,2.857142857142857,1
+1611,Arkhangelsk,Russia,Eastern Europe,3,8.571428571428571,1
+1676,El Puerto de Santa María,Spain,Southern Europe,33,94.28571428571428,13
+1677,Falkirk,United Kingdom,Northern Europe,0,0.0,0
+1681,Le Havre,France,Western Europe,9,25.71428571428571,3
+1685,Breda,Netherlands,Western Europe,3,8.571428571428571,2
+1686,Namur,Belgium,Western Europe,0,0.0,0
+1687,Remscheid,Germany,Western Europe,4,11.428571428571429,1
+1689,Zurich,Switzerland,Western Europe,9,25.71428571428571,4
+1690,Lecco,Italy,Southern Europe,9,25.71428571428571,2
+1693,Stockholm,Sweden,Northern Europe,1,2.857142857142857,1
+1694,Gniezno,Poland,Eastern Europe,2,5.714285714285714,1
+1698,Slatina,Romania,Eastern Europe,1,2.857142857142857,1
+1700,Kamianets-Podilskyi,Ukraine,Eastern Europe,1,2.857142857142857,1
+1701,Чапаева,Belarus,Eastern Europe,1,2.857142857142857,1
+1704,Tver,Russia,Eastern Europe,2,5.714285714285714,1
+1767,San Fernando,Spain,Southern Europe,33,94.28571428571428,13
+1769,Livingston,United Kingdom,Northern Europe,0,0.0,0
+1773,Angoulême,France,Western Europe,0,0.0,0
+1777,Purmerend,Netherlands,Western Europe,2,5.714285714285714,1
+1778,Liège,Belgium,Western Europe,0,0.0,0
+1779,Dortmund,Germany,Western Europe,0,0.0,0
+1781,Winterthur,Switzerland,Western Europe,13,37.142857142857146,4
+1782,Bergamo,Italy,Southern Europe,24,68.57142857142857,4
+1785,Ekerö,Sweden,Northern Europe,0,0.0,0
+1786,Wejherowo,Poland,Eastern Europe,0,0.0,0
+1790,Pitești,Romania,Eastern Europe,3,8.571428571428571,2
+1792,Khmelnytskyi,Ukraine,Eastern Europe,1,2.857142857142857,1
+1795,Новый городок,Russia,Eastern Europe,3,8.571428571428571,1
+1855,Jerez,Spain,Southern Europe,0,0.0,0
+1857,Barry,United Kingdom,Northern Europe,1,2.857142857142857,1
+1861,Le Mans,France,Western Europe,0,0.0,0
+1865,Hoorn,Netherlands,Western Europe,8,22.857142857142858,4
+1866,Verviers,Belgium,Western Europe,0,0.0,0
+1867,Hagen,Germany,Western Europe,1,2.857142857142857,1
+1869,Lugano,Switzerland,Western Europe,19,54.285714285714285,4
+1870,Cagliari,Italy,Southern Europe,0,0.0,0
+1873,Handen,Sweden,Northern Europe,4,11.428571428571429,1
+1874,Bydgoszcz,Poland,Eastern Europe,2,5.714285714285714,1
+1878,Brasov,Romania,Eastern Europe,10,28.57142857142857,3
+1879,Zhytomyr,Ukraine,Eastern Europe,6,17.142857142857142,2
+1883,Cherepovets,Russia,Eastern Europe,13,37.142857142857146,3
+1941,Mairena del Aljarafe,Spain,Southern Europe,0,0.0,0
+1943,Cardiff,United Kingdom,Northern Europe,1,2.857142857142857,1
+1947,Poitiers,France,Western Europe,0,0.0,0
+1951,Utrecht,Netherlands,Western Europe,1,2.857142857142857,1
+1952,Neuwied,Germany,Western Europe,2,5.714285714285714,1
+1954,St. Gallen,Switzerland,Western Europe,16,45.714285714285715,4
+1955,Piacenza,Italy,Southern Europe,0,0.0,0
+1958,Umeå,Sweden,Northern Europe,3,8.571428571428571,1
+1959,Rumia,Poland,Eastern Europe,3,8.571428571428571,1
+1963,Suceava,Romania,Eastern Europe,4,11.428571428571429,2
+1964,Berdychiv,Ukraine,Eastern Europe,4,11.428571428571429,1
+1968,Bryansk,Russia,Eastern Europe,2,5.714285714285714,1
+2024,Seville,Spain,Southern Europe,0,0.0,0
+2026,Dunfermline,United Kingdom,Northern Europe,0,0.0,0
+2030,Tours,France,Western Europe,0,0.0,0
+2033,Tilburg,Netherlands,Western Europe,1,2.857142857142857,1
+2034,Münster,Germany,Western Europe,0,0.0,0
+2036,La Spezia,Italy,Southern Europe,35,100.0,35
+2039,Gdynia,Poland,Eastern Europe,4,11.428571428571429,1
+2043,Târgoviște,Romania,Eastern Europe,1,2.857142857142857,1
+2044,Vinnytsia,Ukraine,Eastern Europe,2,5.714285714285714,1
+2048,Фосфоритный,Russia,Eastern Europe,2,5.714285714285714,1
+2104,Dos Hermanas,Spain,Southern Europe,0,0.0,0
+2106,Taunton,United Kingdom,Northern Europe,0,0.0,0
+2110,Rouen,France,Western Europe,0,0.0,0
+2113,Bussum,Netherlands,Western Europe,1,2.857142857142857,1
+2114,Unna,Germany,Western Europe,0,0.0,0
+2116,Cremona,Italy,Southern Europe,0,0.0,0
+2119,Ostrów Wielkopolski,Poland,Eastern Europe,1,2.857142857142857,1
+2123,Piatra Neamț,Romania,Eastern Europe,9,25.71428571428571,2
+2125,Kyiv,Ukraine,Eastern Europe,0,0.0,0
+2128,Фокинский район,Russia,Eastern Europe,2,5.714285714285714,1
+2184,Avilés,Spain,Southern Europe,13,37.142857142857146,3
+2186,Edinburgh,United Kingdom,Northern Europe,0,0.0,0
+2189,Limoges,France,Western Europe,1,2.857142857142857,1
+2192,Hilversum,Netherlands,Western Europe,1,2.857142857142857,1
+2193,Lüdenscheid,Germany,Western Europe,1,2.857142857142857,1
+2195,Brescia,Italy,Southern Europe,5,14.285714285714285,2
+2198,Gdansk,Poland,Eastern Europe,3,8.571428571428571,1
+2202,Botoșani,Romania,Eastern Europe,0,0.0,0
+2204,Bila Tserkva,Ukraine,Eastern Europe,3,8.571428571428571,2
+2207,Klin,Russia,Eastern Europe,2,5.714285714285714,1
+223,La Orotava,Spain,Southern Europe,35,100.0,35
+2263,Oviedo / Uviéu,Spain,Southern Europe,5,14.285714285714285,1
+2264,Liverpool,United Kingdom,Northern Europe,0,0.0,0
+2268,Toulouse,France,Western Europe,0,0.0,0
+2271,Houten,Netherlands,Western Europe,1,2.857142857142857,1
+2272,Iserlohn,Germany,Western Europe,1,2.857142857142857,1
+2274,Massa,Italy,Southern Europe,35,100.0,35
+2277,Inowrocław,Poland,Eastern Europe,2,5.714285714285714,1
+2281,Ploiești,Romania,Eastern Europe,2,5.714285714285714,2
+2282,Brovary,Ukraine,Eastern Europe,0,0.0,0
+2286,Kaluga,Russia,Eastern Europe,4,11.428571428571429,2
+231,Lisbon,Portugal,Southern Europe,29,82.85714285714286,7
+233,Cork,Ireland,Northern Europe,0,0.0,0
+2341,Algeciras,Spain,Southern Europe,20,57.14285714285714,8
+2342,Newport,United Kingdom,Northern Europe,1,2.857142857142857,1
+2345,Chartres,France,Western Europe,0,0.0,0
+2349,Almere,Netherlands,Western Europe,4,11.428571428571429,1
+235,Belfast,United Kingdom,Northern Europe,0,0.0,0
+2350,Koblenz,Germany,Western Europe,3,8.571428571428571,1
+2352,Parma,Italy,Southern Europe,0,0.0,0
+2355,Kalisz,Poland,Eastern Europe,3,8.571428571428571,2
+2359,Bucharest,Romania,Eastern Europe,0,0.0,0
+236,Lorient,France,Western Europe,18,51.42857142857142,7
+2360,Chernihiv,Ukraine,Eastern Europe,3,8.571428571428571,2
+2364,Obninsk,Russia,Eastern Europe,3,8.571428571428571,2
+2416,Salamanca,Spain,Southern Europe,0,0.0,0
+2417,Weston-super-Mare,United Kingdom,Northern Europe,2,5.714285714285714,1
+242,Roeselare,Belgium,Western Europe,3,8.571428571428571,1
+2420,Boulogne-sur-Mer,France,Western Europe,11,31.428571428571427,3
+2423,'s-Hertogenbosch,Netherlands,Western Europe,2,5.714285714285714,1
+2424,Hamm,Germany,Western Europe,0,0.0,0
+2426,Livorno,Italy,Southern Europe,35,100.0,35
+2429,Tczew,Poland,Eastern Europe,2,5.714285714285714,1
+2433,Bacău,Romania,Eastern Europe,1,2.857142857142857,1
+2434,Uman,Ukraine,Eastern Europe,3,8.571428571428571,1
+2438,Zelenograd,Russia,Eastern Europe,3,8.571428571428571,1
+244,Rotterdam [The Hague],Netherlands,Western Europe,6,17.142857142857142,1
+245,Lagunen,Norway,Northern Europe,1,2.857142857142857,1
+246,Mönchengladbach,Germany,Western Europe,1,2.857142857142857,1
+247,Lausanne,Switzerland,Western Europe,31,88.57142857142857,19
+248,Savona,Italy,Southern Europe,35,100.0,35
+2487,La Línea de la Concepción,Spain,Southern Europe,35,100.0,35
+2488,Blackpool,United Kingdom,Northern Europe,1,2.857142857142857,1
+249,Aarhus,Denmark,Northern Europe,1,2.857142857142857,1
+2491,Mantes-la-Ville,France,Western Europe,0,0.0,0
+2494,Amersfoort,Netherlands,Western Europe,2,5.714285714285714,1
+2495,Osnabrück,Germany,Western Europe,1,2.857142857142857,1
+2497,Pisa,Italy,Southern Europe,0,0.0,0
+2500,Opole,Poland,Eastern Europe,3,8.571428571428571,3
+2504,Buzău,Romania,Eastern Europe,0,0.0,0
+2506,Pervomaisk,Ukraine,Eastern Europe,0,0.0,0
+2509,Zheleznogorsk,Russia,Eastern Europe,1,2.857142857142857,1
+251,Borås,Sweden,Northern Europe,1,2.857142857142857,1
+252,Innsbruck,Austria,Western Europe,4,11.428571428571429,2
+2556,Gijón,Spain,Southern Europe,14,40.0,4
+2557,Southport,United Kingdom,Northern Europe,1,2.857142857142857,1
+256,Ústí nad Labem,Czechia,Eastern Europe,2,5.714285714285714,1
+2560,Calais,France,Western Europe,15,42.857142857142854,4
+2562,Lelystad,Netherlands,Western Europe,8,22.857142857142858,3
+2563,Kaiserslautern,Germany,Western Europe,4,11.428571428571429,2
+2565,Lucca,Italy,Southern Europe,0,0.0,0
+2567,Toruń,Poland,Eastern Europe,3,8.571428571428571,1
+257,Stargard,Poland,Eastern Europe,0,0.0,0
+2571,Iași,Romania,Eastern Europe,0,0.0,0
+2573,Odesa,Ukraine,Eastern Europe,3,8.571428571428571,2
+2576,Moscow,Russia,Eastern Europe,2,5.714285714285714,1
+260,Maribor,Slovenia,Southern Europe,4,11.428571428571429,1
+261,Zadar,Croatia,Southern Europe,3,8.571428571428571,1
+2621,Ceuta,Spain,Southern Europe,35,100.0,35
+2622,Ellesmere Port,United Kingdom,Northern Europe,0,0.0,0
+2625,Orléans,France,Western Europe,0,0.0,0
+2627,Eindhoven,Netherlands,Western Europe,1,2.857142857142857,1
+2628,Oldenburg,Germany,Western Europe,0,0.0,0
+263,Szombathely,Hungary,Eastern Europe,0,0.0,0
+2630,Reggio nell'Emilia,Italy,Southern Europe,0,0.0,0
+2632,Grudziądz,Poland,Eastern Europe,2,5.714285714285714,1
+2636,Focșani,Romania,Eastern Europe,0,0.0,0
+2638,Kryzhanivka,Ukraine,Eastern Europe,0,0.0,0
+2641,Lobnya,Russia,Eastern Europe,2,5.714285714285714,1
+265,Trnava,Slovakia,Eastern Europe,3,8.571428571428571,1
+267,Zenica,Bosnia and Herzegovina,Southern Europe,28,80.0,9
+2685,León,Spain,Southern Europe,1,2.857142857142857,1
+2686,Chester,United Kingdom,Northern Europe,0,0.0,0
+2688,Maurepas,France,Western Europe,0,0.0,0
+269,Oulu,Finland,Northern Europe,2,5.714285714285714,1
+2691,Oss,Netherlands,Western Europe,1,2.857142857142857,1
+2692,Siegen,Germany,Western Europe,1,2.857142857142857,1
+2694,Verona,Italy,Southern Europe,5,14.285714285714285,1
+2696,Elbląg,Poland,Eastern Europe,10,28.57142857142857,3
+2700,Galați,Romania,Eastern Europe,0,0.0,0
+2702,Smila,Ukraine,Eastern Europe,0,0.0,0
+2705,Odintsovo,Russia,Eastern Europe,2,5.714285714285714,1
+271,Novi Sad,Serbia,Southern Europe,1,2.857142857142857,1
+272,Podgorica,Montenegro,Southern Europe,0,0.0,0
+273,Durrës,Albania,Southern Europe,35,100.0,35
+2749,Marbella,Spain,Southern Europe,35,100.0,35
+275,Kaunas,Lithuania,Northern Europe,1,2.857142857142857,1
+2750,Carlisle,United Kingdom,Northern Europe,0,0.0,0
+2752,Cergy,France,Western Europe,0,0.0,0
+2755,Veenendaal,Netherlands,Western Europe,1,2.857142857142857,1
+2756,Freiburg im Breisgau,Germany,Western Europe,13,37.142857142857146,4
+2758,Carpi,Italy,Southern Europe,0,0.0,0
+276,Timișoara,Romania,Eastern Europe,0,0.0,0
+2760,Włocławek,Poland,Eastern Europe,3,8.571428571428571,1
+2764,Brăila,Romania,Eastern Europe,0,0.0,0
+2766,Cherkasy,Ukraine,Eastern Europe,0,0.0,0
+2769,Шелепино,Russia,Eastern Europe,4,11.428571428571429,2
+277,Gjakova,Kosovo,Study exception,26,74.28571428571429,8
+278,Murmansk,Russia,Eastern Europe,0,0.0,0
+279,Tetovo,North Macedonia,Southern Europe,27,77.14285714285715,16
+280,Brest,Belarus,Eastern Europe,1,2.857142857142857,1
+281,Mukachevo,Ukraine,Eastern Europe,9,25.71428571428571,2
+2812,Córdoba,Spain,Southern Europe,0,0.0,0
+2813,Dundee,United Kingdom,Northern Europe,0,0.0,0
+2815,Poissy,France,Western Europe,0,0.0,0
+2818,Ede,Netherlands,Western Europe,2,5.714285714285714,1
+2819,Bremerhaven,Germany,Western Europe,13,37.142857142857146,4
+282,Tartu,Estonia,Northern Europe,1,2.857142857142857,1
+2821,Modena,Italy,Southern Europe,0,0.0,0
+2823,Rybnik,Poland,Eastern Europe,7,20.0,4
+2827,Constanța,Romania,Eastern Europe,16,45.714285714285715,2
+2829,Shostka,Ukraine,Eastern Europe,1,2.857142857142857,1
+283,Daugavpils,Latvia,Northern Europe,1,2.857142857142857,1
+2832,Vologda,Russia,Eastern Europe,2,5.714285714285714,1
+284,Patras,Greece,Southern Europe,1,2.857142857142857,1
+285,Plovdiv,Bulgaria,Eastern Europe,0,0.0,0
+2875,Talavera de la Reina,Spain,Southern Europe,0,0.0,0
+2876,Lancaster,United Kingdom,Northern Europe,0,0.0,0
+2878,Paris,France,Western Europe,0,0.0,0
+288,Rybnitsa,Moldova,Eastern Europe,0,0.0,0
+2881,Helmond,Netherlands,Western Europe,1,2.857142857142857,1
+2882,Gütersloh,Germany,Western Europe,1,2.857142857142857,1
+2884,Trento,Italy,Southern Europe,14,40.0,5
+2886,Jastrzębie-Zdrój,Poland,Eastern Europe,7,20.0,4
+2891,Konotop,Ukraine,Eastern Europe,3,8.571428571428571,2
+2894,Oryol,Russia,Eastern Europe,2,5.714285714285714,1
+2937,Fuengirola,Spain,Southern Europe,35,100.0,35
+2938,Shrewsbury,United Kingdom,Northern Europe,0,0.0,0
+2940,Dunkirk,France,Western Europe,4,11.428571428571429,1
+2943,Leeuwarden,Netherlands,Western Europe,6,17.142857142857142,2
+2944,Wiesbaden,Germany,Western Europe,0,0.0,0
+2945,Bolzano - Bozen,Italy,Southern Europe,6,17.142857142857142,2
+2948,Gliwice,Poland,Eastern Europe,4,11.428571428571429,2
+2953,Kropyvnytskyi,Ukraine,Eastern Europe,1,2.857142857142857,1
+2956,Podolsk,Russia,Eastern Europe,3,8.571428571428571,2
+2997,Valladolid,Spain,Southern Europe,0,0.0,0
+2998,Hereford,United Kingdom,Northern Europe,0,0.0,0
+3000,Amiens,France,Western Europe,1,2.857142857142857,1
+3003,Nijmegen,Netherlands,Western Europe,0,0.0,0
+3004,Ritterhude,Germany,Western Europe,1,2.857142857142857,1
+3005,Florence,Italy,Southern Europe,0,0.0,0
+3008,Katowice,Poland,Eastern Europe,5,14.285714285714285,2
+3013,Mykolaiv,Ukraine,Eastern Europe,0,0.0,0
+3016,Sergiyev Posad,Russia,Eastern Europe,3,8.571428571428571,2
+3056,Torremolinos,Spain,Southern Europe,35,100.0,35
+3058,Bristol,United Kingdom,Northern Europe,0,0.0,0
+3060,Creil,France,Western Europe,0,0.0,0
+3063,Maastricht,Netherlands,Western Europe,0,0.0,0
+3064,Delmenhorst,Germany,Western Europe,0,0.0,0
+3065,Bologna,Italy,Southern Europe,0,0.0,0
+3068,Częstochowa,Poland,Eastern Europe,5,14.285714285714285,4
+3074,Oleksandriia,Ukraine,Eastern Europe,1,2.857142857142857,1
+3076,Ivanteyevka,Russia,Eastern Europe,3,8.571428571428571,1
+3115,Málaga,Spain,Southern Europe,0,0.0,0
+3117,Runcorn,United Kingdom,Northern Europe,0,0.0,0
+3119,Bourges,France,Western Europe,0,0.0,0
+3122,Arnhem,Netherlands,Western Europe,3,8.571428571428571,1
+3123,Bielefeld,Germany,Western Europe,0,0.0,0
+3124,Grosseto,Italy,Southern Europe,2,5.714285714285714,1
+3127,Pabianice,Poland,Eastern Europe,5,14.285714285714285,2
+3132,Kremenchuk,Ukraine,Eastern Europe,1,2.857142857142857,1
+3134,Serpukhov,Russia,Eastern Europe,4,11.428571428571429,1
+3172,Palencia,Spain,Southern Europe,0,0.0,0
+3174,Preston,United Kingdom,Northern Europe,0,0.0,0
+3176,Le Mée-sur-Seine,France,Western Europe,0,0.0,0
+3179,Geleen,Netherlands,Western Europe,0,0.0,0
+3180,Bremen,Germany,Western Europe,0,0.0,0
+3181,Vicenza,Italy,Southern Europe,2,5.714285714285714,1
+3183,Lodz,Poland,Eastern Europe,4,11.428571428571429,1
+3188,Розвилка,Ukraine,Eastern Europe,1,2.857142857142857,1
+3190,Fryazino,Russia,Eastern Europe,3,8.571428571428571,1
+3229,Collado Villalba,Spain,Southern Europe,0,0.0,0
+3230,Wigan,United Kingdom,Northern Europe,0,0.0,0
+3232,Lens,France,Western Europe,1,2.857142857142857,1
+3235,Apeldoorn,Netherlands,Western Europe,1,2.857142857142857,1
+3236,Rüsselsheim am Main,Germany,Western Europe,0,0.0,0
+3237,Ferrara,Italy,Southern Europe,0,0.0,0
+3239,Tychy,Poland,Eastern Europe,6,17.142857142857142,2
+3244,Kherson,Ukraine,Eastern Europe,0,0.0,0
+3246,Zhukovsky,Russia,Eastern Europe,3,8.571428571428571,2
+3283,Ciudad Real,Spain,Southern Europe,0,0.0,0
+3285,Warrington,United Kingdom,Northern Europe,0,0.0,0
+3287,Montévrain,France,Western Europe,0,0.0,0
+3290,Zwolle,Netherlands,Western Europe,2,5.714285714285714,1
+3291,Karlsruhe,Germany,Western Europe,0,0.0,0
+3292,Bassano del Grappa,Italy,Southern Europe,29,82.85714285714286,11
+3294,Sosnowiec,Poland,Eastern Europe,6,17.142857142857142,2
+3299,Kryvyi Rih,Ukraine,Eastern Europe,0,0.0,0
+3301,Alexandrov,Russia,Eastern Europe,2,5.714285714285714,1
+3338,Madrid,Spain,Southern Europe,0,0.0,0
+3340,Manchester,United Kingdom,Northern Europe,0,0.0,0
+3342,Arras,France,Western Europe,1,2.857142857142857,1
+3345,Heerlen,Netherlands,Western Europe,0,0.0,0
+3346,Mannheim,Germany,Western Europe,0,0.0,0
+3347,Padua,Italy,Southern Europe,0,0.0,0
+3349,Płock,Poland,Eastern Europe,0,0.0,0
+3354,Sumy,Ukraine,Eastern Europe,2,5.714285714285714,2
+3356,Ramenskoye,Russia,Eastern Europe,3,8.571428571428571,1
+3392,Jaén,Spain,Southern Europe,0,0.0,0
+3394,Telford,United Kingdom,Northern Europe,0,0.0,0
+3396,Meaux,France,Western Europe,0,0.0,0
+3399,Deventer,Netherlands,Western Europe,0,0.0,0
+3400,Frankfurt,Germany,Western Europe,0,0.0,0
+3401,Arezzo,Italy,Southern Europe,5,14.285714285714285,2
+3403,Bełchatów,Poland,Eastern Europe,6,17.142857142857142,4
+3408,Poltava,Ukraine,Eastern Europe,2,5.714285714285714,1
+3409,Noginsk,Russia,Eastern Europe,3,8.571428571428571,1
+3446,Granada,Spain,Southern Europe,0,0.0,0
+3447,Blackburn,United Kingdom,Northern Europe,0,0.0,0
+3449,Lille,France,Western Europe,1,2.857142857142857,1
+3452,Groningen,Netherlands,Western Europe,1,2.857142857142857,1
+3453,Paderborn,Germany,Western Europe,0,0.0,0
+3454,Mestre,Italy,Southern Europe,15,42.857142857142854,5
+3455,Bielsko-Biała,Poland,Eastern Europe,15,42.857142857142854,4
+3461,Kamianske,Ukraine,Eastern Europe,0,0.0,0
+3462,Кислино,Russia,Eastern Europe,0,0.0,0
+3498,Santander,Spain,Southern Europe,32,91.42857142857143,11
+3499,Crewe,United Kingdom,Northern Europe,0,0.0,0
+3501,Douai,France,Western Europe,0,0.0,0
+3504,Almelo,Netherlands,Western Europe,0,0.0,0
+3505,Gießen,Germany,Western Europe,0,0.0,0
+3506,Forlì,Italy,Southern Europe,0,0.0,0
+3507,Piotrków Trybunalski,Poland,Eastern Europe,5,14.285714285714285,2
+3513,Kursk,Russia,Eastern Europe,0,0.0,0
+3514,Yevpatoriya,Ukraine,Eastern Europe,6,17.142857142857142,2
+3550,Valdemoro,Spain,Southern Europe,0,0.0,0
+3551,Bath,United Kingdom,Northern Europe,0,0.0,0
+3553,Perpignan,France,Western Europe,0,0.0,0
+3556,Hengelo,Netherlands,Western Europe,0,0.0,0
+3557,Minden,Germany,Western Europe,0,0.0,0
+3558,Treviso,Italy,Southern Europe,0,0.0,0
+3559,Olsztyn,Poland,Eastern Europe,1,2.857142857142857,1
+3565,Elektrostal,Russia,Eastern Europe,4,11.428571428571429,2
+3566,Nikopol,Ukraine,Eastern Europe,1,2.857142857142857,1
+3602,Burgos,Spain,Southern Europe,15,42.857142857142854,2
+3603,Oswaldtwistle,United Kingdom,Northern Europe,0,0.0,0
+3605,Clermont-Ferrand,France,Western Europe,1,2.857142857142857,1
+3608,Enschede,Netherlands,Western Europe,0,0.0,0
+3609,Darmstadt,Germany,Western Europe,0,0.0,0
+3610,Venice,Italy,Southern Europe,15,42.857142857142854,5
+3611,Tomaszów Mazowiecki,Poland,Eastern Europe,6,17.142857142857142,4
+3617,Tula,Russia,Eastern Europe,2,5.714285714285714,1
+3618,Dnipro,Ukraine,Eastern Europe,0,0.0,0
+3654,Rivas-Vaciamadrid,Spain,Southern Europe,0,0.0,0
+3655,Gloucester,United Kingdom,Northern Europe,0,0.0,0
+3657,Valenciennes,France,Western Europe,0,0.0,0
+3660,Heidelberg,Germany,Western Europe,0,0.0,0
+3661,Ravenna,Italy,Southern Europe,2,5.714285714285714,1
+3662,Krakow,Poland,Eastern Europe,19,54.285714285714285,5
+3668,Yaroslavl,Russia,Eastern Europe,3,8.571428571428571,2
+3669,Sevastopol,Ukraine,Eastern Europe,35,100.0,35
+3704,Torrejón de Ardoz,Spain,Southern Europe,0,0.0,0
+3705,Kidderminster,United Kingdom,Northern Europe,0,0.0,0
+3707,Béziers,France,Western Europe,25,71.42857142857143,7
+3710,Flensburg,Germany,Western Europe,1,2.857142857142857,1
+3711,Pordenone,Italy,Southern Europe,2,5.714285714285714,2
+3712,Warsaw,Poland,Eastern Europe,5,14.285714285714285,1
+3717,Orekhovo-Zouïevo,Russia,Eastern Europe,3,8.571428571428571,1
+3718,Novomoskovsk,Ukraine,Eastern Europe,0,0.0,0
+3752,Arganda del Rey,Spain,Southern Europe,0,0.0,0
+3753,Burnley,United Kingdom,Northern Europe,0,0.0,0
+3756,Reims,France,Western Europe,0,0.0,0
+3758,Pforzheim,Germany,Western Europe,0,0.0,0
+3759,Perugia,Italy,Southern Europe,0,0.0,0
+3760,Legionowo,Poland,Eastern Europe,3,8.571428571428571,1
+3765,Voskresensk,Russia,Eastern Europe,4,11.428571428571429,2
+3766,Zaporizhzhia,Ukraine,Eastern Europe,8,22.857142857142858,2
+3797,Alcalá de Henares,Spain,Southern Europe,0,0.0,0
+3798,Worcester,United Kingdom,Northern Europe,0,0.0,0
+3801,Montpellier,France,Western Europe,2,5.714285714285714,2
+3803,Hanau,Germany,Western Europe,0,0.0,0
+3804,Rimini,Italy,Southern Europe,0,0.0,0
+3805,Kielce,Poland,Eastern Europe,4,11.428571428571429,3
+3810,Kolomna,Russia,Eastern Europe,4,11.428571428571429,2
+3811,Kharkiv,Ukraine,Eastern Europe,0,0.0,0
+382,Santa Cruz de Tenerife,Spain,Southern Europe,35,100.0,35
+3842,Guadalajara,Spain,Southern Europe,0,0.0,0
+3843,Stoke-on-Trent,United Kingdom,Northern Europe,0,0.0,0
+3846,Troyes,France,Western Europe,1,2.857142857142857,1
+3848,Aschaffenburg,Germany,Western Europe,0,0.0,0
+3849,Lido di Ostia,Italy,Southern Europe,35,100.0,35
+3850,Wołomin,Poland,Eastern Europe,4,11.428571428571429,1
+3855,Yegoryevsk,Russia,Eastern Europe,2,5.714285714285714,1
+3856,Simferopol,Ukraine,Eastern Europe,12,34.285714285714285,3
+3887,Roquetas de Mar,Spain,Southern Europe,35,100.0,35
+3888,Birmingham,United Kingdom,Northern Europe,0,0.0,0
+3891,Saint-Étienne,France,Western Europe,2,5.714285714285714,1
+3893,Sindelfingen,Germany,Western Europe,6,17.142857142857142,2
+3894,Acilia,Italy,Southern Europe,34,97.14285714285714,32
+3895,Radom,Poland,Eastern Europe,5,14.285714285714285,2
+3900,Novomoskovsk,Russia,Eastern Europe,1,2.857142857142857,1
+3901,Yalta,Ukraine,Eastern Europe,24,68.57142857142857,8
+392,Almada,Portugal,Southern Europe,34,97.14285714285714,24
+3931,Melilla,Spain,Southern Europe,4,11.428571428571429,2
+3932,Cheltenham,United Kingdom,Northern Europe,0,0.0,0
+3935,Nimes,France,Western Europe,0,0.0,0
+3937,Gerlingen,Germany,Western Europe,6,17.142857142857142,2
+3938,Rome,Italy,Southern Europe,0,0.0,0
+3939,Nowy Sącz,Poland,Eastern Europe,13,37.142857142857146,4
+394,Dublin,Ireland,Northern Europe,0,0.0,0
+3944,Belgorod,Russia,Eastern Europe,0,0.0,0
+3945,Pavlohrad,Ukraine,Eastern Europe,2,5.714285714285714,1
+396,Bangor,United Kingdom,Northern Europe,0,0.0,0
+3974,Bilbao,Spain,Southern Europe,26,74.28571428571429,7
+3975,Stafford,United Kingdom,Northern Europe,0,0.0,0
+3978,Lyon,France,Western Europe,0,0.0,0
+398,Saint-Brieuc,France,Western Europe,0,0.0,0
+3980,Tübingen,Germany,Western Europe,7,20.0,2
+3981,Terni,Italy,Southern Europe,5,14.285714285714285,1
+3982,Tarnów,Poland,Eastern Europe,9,25.71428571428571,3
+3987,Kostroma,Russia,Eastern Europe,3,8.571428571428571,2
+3988,Melitopol,Ukraine,Eastern Europe,0,0.0,0
+4016,Vitoria-Gasteiz,Spain,Southern Europe,8,22.857142857142858,2
+4017,Bournemouth,United Kingdom,Northern Europe,3,8.571428571428571,1
+4020,Avignon,France,Western Europe,0,0.0,0
+4022,Stuttgart,Germany,Western Europe,5,14.285714285714285,2
+4023,Udine,Italy,Southern Europe,0,0.0,0
+4024,Łomża,Poland,Eastern Europe,3,8.571428571428571,1
+4029,Livny,Russia,Eastern Europe,2,5.714285714285714,1
+403,Bruges,Belgium,Western Europe,26,74.28571428571429,8
+4030,Lozova,Ukraine,Eastern Europe,1,2.857142857142857,1
+405,Bergen op Zoom,Netherlands,Western Europe,5,14.285714285714285,2
+4058,Almeria,Spain,Southern Europe,35,100.0,35
+4059,Aberdeen,United Kingdom,Northern Europe,0,0.0,0
+406,Stavanger,Norway,Northern Europe,1,2.857142857142857,1
+4062,Dijon,France,Western Europe,0,0.0,0
+4064,Hanover,Germany,Western Europe,1,2.857142857142857,1
+4065,Pesaro,Italy,Southern Europe,35,100.0,35
+4066,Elk,Poland,Eastern Europe,2,5.714285714285714,1
+407,Krefeld,Germany,Western Europe,1,2.857142857142857,1
+4071,Ivanovo,Russia,Eastern Europe,6,17.142857142857142,2
+4073,Feodosia,Ukraine,Eastern Europe,18,51.42857142857142,6
+408,Neuchâtel,Switzerland,Western Europe,7,20.0,2
+409,Novara,Italy,Southern Europe,0,0.0,0
+410,Odense,Denmark,Northern Europe,1,2.857142857142857,1
+4100,Logroño,Spain,Southern Europe,6,17.142857142857142,1
+4101,Cannock,United Kingdom,Northern Europe,0,0.0,0
+4103,Valence,France,Western Europe,0,0.0,0
+4105,Kassel,Germany,Western Europe,1,2.857142857142857,1
+4106,Anzio,Italy,Southern Europe,35,100.0,35
+4107,Mielec,Poland,Eastern Europe,7,20.0,3
+4112,Vladimir,Russia,Eastern Europe,4,11.428571428571429,2
+4114,Pokrovsk,Ukraine,Eastern Europe,1,2.857142857142857,1
+412,Helsingborg,Sweden,Northern Europe,1,2.857142857142857,1
+4140,Donostia / San Sebastián,Spain,Southern Europe,31,88.57142857142857,19
+4141,Redditch,United Kingdom,Northern Europe,0,0.0,0
+4143,Marignane,France,Western Europe,0,0.0,0
+4145,Heilbronn,Germany,Western Europe,0,0.0,0
+4146,Albano Laziale,Italy,Southern Europe,0,0.0,0
+4147,Siedlce,Poland,Eastern Europe,3,8.571428571428571,1
+415,Salzburg,Austria,Western Europe,8,22.857142857142858,3
+4152,Ryazan,Russia,Eastern Europe,4,11.428571428571429,1
+4154,Sloviansk,Ukraine,Eastern Europe,2,5.714285714285714,1
+416,Kladno,Czechia,Eastern Europe,4,11.428571428571429,1
+417,Gorzów Wielkopolski,Poland,Eastern Europe,1,2.857142857142857,1
+4179,Albacete,Spain,Southern Europe,0,0.0,0
+4180,Keighley,United Kingdom,Northern Europe,0,0.0,0
+4182,Marseille,France,Western Europe,35,100.0,35
+4184,Hamburg,Germany,Western Europe,1,2.857142857142857,1
+4185,Tivoli,Italy,Southern Europe,1,2.857142857142857,1
+4186,Suwałki,Poland,Eastern Europe,2,5.714285714285714,1
+419,Zagreb,Croatia,Southern Europe,3,8.571428571428571,1
+4191,Yelets,Russia,Eastern Europe,1,2.857142857142857,1
+4193,Kramatorsk,Ukraine,Eastern Europe,2,5.714285714285714,1
+42,Los Cristianos,Spain,Southern Europe,35,100.0,35
+4218,Pamplona,Spain,Southern Europe,0,0.0,0
+4219,Elland,United Kingdom,Northern Europe,0,0.0,0
+422,Gyor,Hungary,Eastern Europe,1,2.857142857142857,1
+4221,Aix-en-Provence,France,Western Europe,0,0.0,0
+4223,Reutlingen,Germany,Western Europe,7,20.0,3
+4224,Latina,Italy,Southern Europe,0,0.0,0
+4225,Stalowa Wola,Poland,Eastern Europe,8,22.857142857142858,2
+4229,Stary Oskol,Russia,Eastern Europe,0,0.0,0
+423,Nitra,Slovakia,Eastern Europe,1,2.857142857142857,1
+4231,Druzhkivka,Ukraine,Eastern Europe,2,5.714285714285714,1
+425,Tampere,Finland,Northern Europe,1,2.857142857142857,1
+4256,Swindon,United Kingdom,Northern Europe,0,0.0,0
+4257,Murcia,Spain,Southern Europe,0,0.0,0
+426,Sarajevo,Bosnia and Herzegovina,Southern Europe,25,71.42857142857143,7
+4260,Grenoble,France,Western Europe,35,100.0,35
+4261,Neumünster,Germany,Western Europe,0,0.0,0
+4262,Trapani,Italy,Southern Europe,34,97.14285714285714,31
+4263,Rzeszów,Poland,Eastern Europe,6,17.142857142857142,2
+4268,Kovrov,Russia,Eastern Europe,3,8.571428571428571,2
+4269,Berdiansk,Ukraine,Eastern Europe,33,94.28571428571428,26
+4294,Huddersfield,United Kingdom,Northern Europe,0,0.0,0
+4295,Cartagena,Spain,Southern Europe,35,100.0,35
+4298,Besançon,France,Western Europe,1,2.857142857142857,1
+4299,Constance,Germany,Western Europe,23,65.71428571428571,9
+430,Zrenjanin,Serbia,Southern Europe,0,0.0,0
+4300,Trieste,Italy,Southern Europe,4,11.428571428571429,1
+4301,Białystok,Poland,Eastern Europe,5,14.285714285714285,1
+4306,Lipetsk,Russia,Eastern Europe,4,11.428571428571429,1
+4307,Kerch,Ukraine,Eastern Europe,28,80.0,9
+432,Vlora,Albania,Southern Europe,0,0.0,0
+433,Panevėžys,Lithuania,Northern Europe,2,5.714285714285714,1
+4332,Leeds,United Kingdom,Northern Europe,0,0.0,0
+4333,Zaragoza,Spain,Southern Europe,0,0.0,0
+4336,Metz,France,Western Europe,0,0.0,0
+4337,Kiel,Germany,Western Europe,0,0.0,0
+4338,Ancona,Italy,Southern Europe,1,2.857142857142857,1
+4339,Lublin,Poland,Eastern Europe,6,17.142857142857142,2
+434,Mitrovica,Kosovo,Study exception,33,94.28571428571428,26
+4344,Бункерная,Russia,Eastern Europe,4,11.428571428571429,1
+4345,Bakhmut,Ukraine,Eastern Europe,2,5.714285714285714,1
+435,Oradea,Romania,Eastern Europe,1,2.857142857142857,1
+436,Skopje,North Macedonia,Southern Europe,13,37.142857142857146,3
+437,Drohobych,Ukraine,Eastern Europe,1,2.857142857142857,1
+4370,Fazeley,United Kingdom,Northern Europe,0,0.0,0
+4371,Elda,Spain,Southern Europe,0,0.0,0
+4374,Chambéry,France,Western Europe,3,8.571428571428571,1
+4375,Fulda,Germany,Western Europe,2,5.714285714285714,1
+4376,Palermo,Italy,Southern Europe,8,22.857142857142858,2
+4377,Przemyśl,Poland,Eastern Europe,14,40.0,5
+438,Baranavichy,Belarus,Eastern Europe,1,2.857142857142857,1
+4382,Voronezh,Russia,Eastern Europe,1,2.857142857142857,1
+4383,Donetsk,Ukraine,Eastern Europe,2,5.714285714285714,1
+439,Larissa,Greece,Southern Europe,0,0.0,0
+44,Funchal,Portugal,Southern Europe,22,62.857142857142854,6
+440,Pskov,Russia,Eastern Europe,3,8.571428571428571,1
+4408,Wakefield,United Kingdom,Northern Europe,0,0.0,0
+4409,Elx / Elche,Spain,Southern Europe,0,0.0,0
+441,Ruse,Bulgaria,Eastern Europe,0,0.0,0
+4412,Nancy,France,Western Europe,0,0.0,0
+4413,Hildesheim,Germany,Western Europe,0,0.0,0
+4414,Bagheria,Italy,Southern Europe,16,45.714285714285715,7
+4415,Zamość,Poland,Eastern Europe,7,20.0,2
+442,Chișinău,Moldova,Eastern Europe,0,0.0,0
+4420,Murom,Russia,Eastern Europe,2,5.714285714285714,1
+4421,Horlivka,Ukraine,Eastern Europe,2,5.714285714285714,1
+4446,Newcastle upon Tyne,United Kingdom,Northern Europe,0,0.0,0
+4447,Torrevieja,Spain,Southern Europe,0,0.0,0
+4450,Toulon,France,Western Europe,33,94.28571428571428,18
+4451,Reinbek,Germany,Western Europe,0,0.0,0
+4452,Pescara,Italy,Southern Europe,18,51.42857142857142,10
+4453,Chełm,Poland,Eastern Europe,12,34.285714285714285,2
+4458,Makiivka,Ukraine,Eastern Europe,1,2.857142857142857,1
+4459,Michurinsk,Russia,Eastern Europe,4,11.428571428571429,2
+4484,Burton-on-Trent,United Kingdom,Northern Europe,0,0.0,0
+4485,Alicante,Spain,Southern Europe,3,8.571428571428571,1
+4488,Annecy,France,Western Europe,5,14.285714285714285,1
+4489,Göttingen,Germany,Western Europe,1,2.857142857142857,1
+4490,Naples,Italy,Southern Europe,16,45.714285714285715,4
+4495,Mariupol,Ukraine,Eastern Europe,20,57.14285714285714,7
+4496,Rossosh,Russia,Eastern Europe,0,0.0,0
+4521,Warwick,United Kingdom,Northern Europe,0,0.0,0
+4522,Valencia,Spain,Southern Europe,0,0.0,0
+4525,Annemasse,France,Western Europe,3,8.571428571428571,1
+4526,Göppingen,Germany,Western Europe,8,22.857142857142858,3
+4527,Caserta,Italy,Southern Europe,8,22.857142857142858,3
+4532,Lysychansk,Ukraine,Eastern Europe,2,5.714285714285714,1
+4533,Pavlovo,Russia,Eastern Europe,2,5.714285714285714,1
+4558,Coventry,United Kingdom,Northern Europe,0,0.0,0
+4559,Alcoi / Alcoy,Spain,Southern Europe,0,0.0,0
+4562,Montbéliard,France,Western Europe,2,5.714285714285714,1
+4563,Ravensburg,Germany,Western Europe,10,28.57142857142857,4
+4564,San Giuseppe Vesuviano,Italy,Southern Europe,28,80.0,13
+4569,Sievierodonetsk,Ukraine,Eastern Europe,2,5.714285714285714,1
+4570,Dzerzhinsk,Russia,Eastern Europe,2,5.714285714285714,1
+4595,Southampton,United Kingdom,Northern Europe,0,0.0,0
+4596,Benidorm,Spain,Southern Europe,35,100.0,35
+4599,Belfort,France,Western Europe,2,5.714285714285714,1
+4600,Würzburg,Germany,Western Europe,2,5.714285714285714,1
+4601,Nola,Italy,Southern Europe,0,0.0,0
+4606,Yenakiieve,Ukraine,Eastern Europe,2,5.714285714285714,1
+4607,Anapa,Russia,Eastern Europe,35,100.0,35
+4632,Chester-le-Street,United Kingdom,Northern Europe,0,0.0,0
+4633,Castelló de la Plana,Spain,Southern Europe,8,22.857142857142858,2
+4636,Mulhouse,France,Western Europe,4,11.428571428571429,1
+4637,Lüneburg,Germany,Western Europe,0,0.0,0
+4638,Gela,Italy,Southern Europe,35,100.0,35
+4643,Khartsyzk,Ukraine,Eastern Europe,1,2.857142857142857,1
+4644,Nizhny Novgorod,Russia,Eastern Europe,2,5.714285714285714,1
+4669,Darlington,United Kingdom,Northern Europe,0,0.0,0
+4670,Lleida,Spain,Southern Europe,0,0.0,0
+4673,Colmar,France,Western Europe,4,11.428571428571429,2
+4674,Lübeck,Germany,Western Europe,0,0.0,0
+4675,Avellino,Italy,Southern Europe,0,0.0,0
+4680,Kadiivka,Ukraine,Eastern Europe,1,2.857142857142857,1
+4681,Tambov,Russia,Eastern Europe,3,8.571428571428571,1
+4706,Sheffield,United Kingdom,Northern Europe,0,0.0,0
+4707,Reus,Spain,Southern Europe,0,0.0,0
+4710,Cannes,France,Western Europe,35,100.0,35
+4711,Ulm,Germany,Western Europe,6,17.142857142857142,3
+4712,Salerno,Italy,Southern Europe,28,80.0,13
+4717,Brianka,Ukraine,Eastern Europe,1,2.857142857142857,1
+4718,Yeysk,Russia,Eastern Europe,35,100.0,35
+4742,Derby,United Kingdom,Northern Europe,0,0.0,0
+4743,Tarragona,Spain,Southern Europe,25,71.42857142857143,12
+4746,Nice,France,Western Europe,21,60.0,5
+4747,Brunswick,Germany,Western Europe,0,0.0,0
+4748,Battipaglia,Italy,Southern Europe,9,25.71428571428571,2
+4753,Alchevsk,Ukraine,Eastern Europe,1,2.857142857142857,1
+4754,Novorossiysk,Russia,Eastern Europe,0,0.0,0
+4778,Harrogate,United Kingdom,Northern Europe,0,0.0,0
+4779,Ibiza,Spain,Southern Europe,1,2.857142857142857,1
+4782,Strasbourg,France,Western Europe,0,0.0,0
+4783,Schweinfurt,Germany,Western Europe,3,8.571428571428571,1
+4784,Foggia,Italy,Southern Europe,0,0.0,0
+4789,Luhansk,Ukraine,Eastern Europe,3,8.571428571428571,2
+4790,Taganrog,Russia,Eastern Europe,2,5.714285714285714,1
+48,Reykjavik,Iceland,Northern Europe,0,0.0,0
+4814,Nuneaton,United Kingdom,Northern Europe,0,0.0,0
+4815,Igualada,Spain,Southern Europe,0,0.0,0
+4818,Ajaccio,France,Western Europe,35,100.0,35
+4819,Wolfsburg,Germany,Western Europe,0,0.0,0
+4820,Catania,Italy,Southern Europe,0,0.0,0
+4825,Rovenky,Ukraine,Eastern Europe,0,0.0,0
+4826,Slavyansk-na-Kubani,Russia,Eastern Europe,0,0.0,0
+4848,Barnsley,United Kingdom,Northern Europe,0,0.0,0
+4849,Vilanova i la Geltrú,Spain,Southern Europe,29,82.85714285714286,16
+4852,Kempten (Allgäu),Germany,Western Europe,4,11.428571428571429,1
+4853,Acireale,Italy,Southern Europe,25,71.42857142857143,13
+4858,Krymsk,Russia,Eastern Europe,0,0.0,0
+4859,Krasnodon,Ukraine,Eastern Europe,2,5.714285714285714,1
+4881,Chesterfield,United Kingdom,Northern Europe,0,0.0,0
+4882,Manresa,Spain,Southern Europe,1,2.857142857142857,1
+4885,Schwerin,Germany,Western Europe,0,0.0,0
+4886,Syracuse,Italy,Southern Europe,31,88.57142857142857,18
+4892,Sverdlovsk,Ukraine,Eastern Europe,1,2.857142857142857,1
+4914,Hoyland,United Kingdom,Northern Europe,0,0.0,0
+4915,Sant Andreu de la Barca,Spain,Southern Europe,0,0.0,0
+4918,Erfurt,Germany,Western Europe,1,2.857142857142857,1
+4919,Messina,Italy,Southern Europe,34,97.14285714285714,32
+4924,Arzamas,Russia,Eastern Europe,4,11.428571428571429,2
+4946,Eastleigh,United Kingdom,Northern Europe,0,0.0,0
+4947,Castelldefels,Spain,Southern Europe,35,100.0,35
+4950,Bamberg,Germany,Western Europe,0,0.0,0
+4951,Reggio Calabria,Italy,Southern Europe,1,2.857142857142857,1
+4956,Azov,Russia,Eastern Europe,1,2.857142857142857,1
+4977,Sunderland,United Kingdom,Northern Europe,0,0.0,0
+4978,Terrassa,Spain,Southern Europe,0,0.0,0
+4981,Nuremberg,Germany,Western Europe,2,5.714285714285714,1
+4982,Barletta,Italy,Southern Europe,0,0.0,0
+4987,Rostov-on-Don,Russia,Eastern Europe,0,0.0,0
+5008,Pontefract,United Kingdom,Northern Europe,0,0.0,0
+5009,Sant Vicenç dels Horts,Spain,Southern Europe,0,0.0,0
+5012,Erlangen,Germany,Western Europe,3,8.571428571428571,1
+5013,Andria,Italy,Southern Europe,0,0.0,0
+5018,Kamensk-Shakhtinsky,Russia,Eastern Europe,1,2.857142857142857,1
+5039,Hinckley,United Kingdom,Northern Europe,1,2.857142857142857,1
+5040,Sant Boi de Llobregat,Spain,Southern Europe,35,100.0,35
+5043,Augsburg,Germany,Western Europe,8,22.857142857142858,2
+5044,Trani,Italy,Southern Europe,1,2.857142857142857,1
+5049,Bataysk,Russia,Eastern Europe,0,0.0,0
+5070,Nottingham,United Kingdom,Northern Europe,0,0.0,0
+5071,Barcelona,Spain,Southern Europe,9,25.71428571428571,3
+5074,Magdeburg,Germany,Western Europe,0,0.0,0
+5075,Bisceglie,Italy,Southern Europe,1,2.857142857142857,1
+5080,Krasnodar,Russia,Eastern Europe,0,0.0,0
+5101,Middlesbrough,United Kingdom,Northern Europe,0,0.0,0
+5102,Granollers,Spain,Southern Europe,0,0.0,0
+5105,Rostock,Germany,Western Europe,10,28.57142857142857,2
+5106,Cosenza,Italy,Southern Europe,17,48.57142857142857,3
+5110,Borisoglebsk,Russia,Eastern Europe,5,14.285714285714285,2
+5131,Oxford,United Kingdom,Northern Europe,0,0.0,0
+5132,Mataró,Spain,Southern Europe,35,100.0,35
+5135,Jena,Germany,Western Europe,3,8.571428571428571,1
+5136,Molfetta,Italy,Southern Europe,1,2.857142857142857,1
+5140,Shakhty,Russia,Eastern Europe,0,0.0,0
+5160,Rugby,United Kingdom,Northern Europe,0,0.0,0
+5161,Palma de Mallorca,Spain,Southern Europe,14,40.0,8
+5164,Bayreuth,Germany,Western Europe,1,2.857142857142857,1
+5165,Altamura,Italy,Southern Europe,0,0.0,0
+5169,Novocherkassk,Russia,Eastern Europe,1,2.857142857142857,1
+5189,Kirkby-in-Ashfield,United Kingdom,Northern Europe,0,0.0,0
+5190,Girona,Spain,Southern Europe,0,0.0,0
+5193,Ingolstadt,Germany,Western Europe,2,5.714285714285714,1
+5194,Bari,Italy,Southern Europe,0,0.0,0
+5198,Syktyvkar,Russia,Eastern Europe,2,5.714285714285714,1
+5218,Portsmouth,United Kingdom,Northern Europe,3,8.571428571428571,1
+5221,Halle (Saale),Germany,Western Europe,0,0.0,0
+5222,Taranto,Italy,Southern Europe,1,2.857142857142857,1
+5226,Tuapse,Russia,Eastern Europe,34,97.14285714285714,20
+5246,Loughborough,United Kingdom,Northern Europe,1,2.857142857142857,1
+5249,Munich,Germany,Western Europe,4,11.428571428571429,1
+5250,Brindisi,Italy,Southern Europe,32,91.42857142857143,18
+5254,Tikhoretsk,Russia,Eastern Europe,0,0.0,0
+5274,Hartlepool,United Kingdom,Northern Europe,0,0.0,0
+5277,Gera,Germany,Western Europe,0,0.0,0
+5278,Lecce,Italy,Southern Europe,0,0.0,0
+5282,Balashov,Russia,Eastern Europe,5,14.285714285714285,2
+53,Galway,Ireland,Northern Europe,0,0.0,0
+530,Cuartería El Uno,Spain,Southern Europe,35,100.0,35
+5301,Mansfield,United Kingdom,Northern Europe,0,0.0,0
+5304,Leipzig,Germany,Western Europe,0,0.0,0
+5308,Belorechensk,Russia,Eastern Europe,0,0.0,0
+5327,Leicester,United Kingdom,Northern Europe,1,2.857142857142857,1
+5330,Regensburg,Germany,Western Europe,6,17.142857142857142,2
+5334,Apsheronsk,Russia,Eastern Europe,1,2.857142857142857,1
+5353,Doncaster,United Kingdom,Northern Europe,0,0.0,0
+5356,Landshut,Germany,Western Europe,1,2.857142857142857,1
+5360,Saransk,Russia,Eastern Europe,4,11.428571428571429,2
+5379,Basingstoke,United Kingdom,Northern Europe,0,0.0,0
+538,Amora,Portugal,Southern Europe,35,100.0,35
+5382,Zwickau,Germany,Western Europe,1,2.857142857142857,1
+5386,Maykop,Russia,Eastern Europe,2,5.714285714285714,1
+54,Derry/Londonderry,United Kingdom,Northern Europe,0,0.0,0
+540,Blanchardstown,Ireland,Northern Europe,0,0.0,0
+5405,York,United Kingdom,Northern Europe,0,0.0,0
+5408,Rosenheim,Germany,Western Europe,3,8.571428571428571,1
+5412,Sochi,Russia,Eastern Europe,34,97.14285714285714,20
+542,Plymouth,United Kingdom,Northern Europe,0,0.0,0
+5430,Reading,United Kingdom,Northern Europe,0,0.0,0
+5433,Potsdam,Germany,Western Europe,1,2.857142857142857,1
+5437,Kropotkin,Russia,Eastern Europe,0,0.0,0
+544,Saint-Nazaire,France,Western Europe,16,45.714285714285715,4
+5455,Northampton,United Kingdom,Northern Europe,0,0.0,0
+5458,Chemnitz,Germany,Western Europe,1,2.857142857142857,1
+5462,Penza,Russia,Eastern Europe,6,17.142857142857142,2
+5480,Milton Keynes,United Kingdom,Northern Europe,0,0.0,0
+5483,Berlin,Germany,Western Europe,1,2.857142857142857,1
+5487,Sirius,Russia,Eastern Europe,32,91.42857142857143,13
+549,Kortrijk,Belgium,Western Europe,4,11.428571428571429,1
+5505,Aylesbury,United Kingdom,Northern Europe,0,0.0,0
+5508,Hennigsdorf,Germany,Western Europe,1,2.857142857142857,1
+551,Leiden,Netherlands,Western Europe,11,31.428571428571427,3
+5512,Cheboksary,Russia,Eastern Europe,1,2.857142857142857,1
+552,Bocholt,Germany,Western Europe,1,2.857142857142857,1
+5529,Camberley,United Kingdom,Northern Europe,0,0.0,0
+553,Montreux,Switzerland,Western Europe,2,5.714285714285714,1
+5532,Dresden,Germany,Western Europe,0,0.0,0
+5536,Kurganinsk,Russia,Eastern Europe,0,0.0,0
+554,Trondheim,Norway,Northern Europe,2,5.714285714285714,1
+555,Alessandria,Italy,Southern Europe,0,0.0,0
+5553,Aldershot,United Kingdom,Northern Europe,0,0.0,0
+5556,Cottbus - Chóśebuz,Germany,Western Europe,0,0.0,0
+5560,Zarechny,Russia,Eastern Europe,5,14.285714285714285,2
+557,Greve Strand,Denmark,Northern Europe,5,14.285714285714285,1
+5577,High Wycombe,United Kingdom,Northern Europe,0,0.0,0
+558,Malmo,Sweden,Northern Europe,2,5.714285714285714,1
+5583,Yoshkar-Ola,Russia,Eastern Europe,4,11.428571428571429,2
+56,Brest,France,Western Europe,0,0.0,0
+560,Prague,Czechia,Eastern Europe,3,8.571428571428571,1
+5600,Bracknell,United Kingdom,Northern Europe,0,0.0,0
+5606,Sal'sk,Russia,Eastern Europe,0,0.0,0
+561,Wels,Austria,Western Europe,2,5.714285714285714,1
+562,Zielona Góra,Poland,Eastern Europe,1,2.857142857142857,1
+5623,Maidenhead,United Kingdom,Northern Europe,0,0.0,0
+5629,Novocheboksarsk,Russia,Eastern Europe,4,11.428571428571429,2
+5646,Bognor Regis,United Kingdom,Northern Europe,6,17.142857142857142,3
+5652,Kirov,Russia,Eastern Europe,1,2.857142857142857,1
+5668,Burton Latimer,United Kingdom,Northern Europe,1,2.857142857142857,1
+567,Split,Croatia,Southern Europe,35,100.0,35
+5674,Labinsk,Russia,Eastern Europe,0,0.0,0
+568,Žilina,Slovakia,Eastern Europe,4,11.428571428571429,1
+569,Székesfehérvár,Hungary,Eastern Europe,5,14.285714285714285,2
+5690,Corby,United Kingdom,Northern Europe,1,2.857142857142857,1
+5696,Volgodonsk,Russia,Eastern Europe,5,14.285714285714285,1
+571,Tuzla,Bosnia and Herzegovina,Southern Europe,27,77.14285714285715,12
+5712,Scunthorpe,United Kingdom,Northern Europe,0,0.0,0
+5718,Armavir,Russia,Eastern Europe,0,0.0,0
+572,Helsinki,Finland,Northern Europe,0,0.0,0
+573,Belgrade,Serbia,Southern Europe,0,0.0,0
+5733,Slough,United Kingdom,Northern Europe,0,0.0,0
+5739,Kirovo-Chepetsk,Russia,Eastern Europe,1,2.857142857142857,1
+574,Fier,Albania,Southern Europe,0,0.0,0
+5754,Walton-on-Thames,United Kingdom,Northern Europe,0,0.0,0
+576,Prizren,Kosovo,Study exception,18,51.42857142857142,7
+5760,Izobilnyy,Russia,Eastern Europe,0,0.0,0
+577,Satu Mare,Romania,Eastern Europe,2,5.714285714285714,1
+5775,Guildford,United Kingdom,Northern Europe,0,0.0,0
+578,Vilnius,Lithuania,Northern Europe,2,5.714285714285714,1
+5781,Stavropol,Russia,Eastern Europe,0,0.0,0
+579,Drachevo,North Macedonia,Southern Europe,10,28.57142857142857,2
+5796,Lincoln,United Kingdom,Northern Europe,0,0.0,0
+5801,Zelenodol'sk,Russia,Eastern Europe,3,8.571428571428571,2
+581,Novovolynsk,Ukraine,Eastern Europe,1,2.857142857142857,1
+5816,London,United Kingdom,Northern Europe,0,0.0,0
+5821,Mikhaylovsk,Russia,Eastern Europe,0,0.0,0
+5836,Littlehampton,United Kingdom,Northern Europe,6,17.142857142857142,3
+584,Haleva,Belarus,Eastern Europe,1,2.857142857142857,1
+5841,Kuznetsk,Russia,Eastern Europe,4,11.428571428571429,2
+585,Thessaloniki,Greece,Southern Europe,0,0.0,0
+5856,Luton,United Kingdom,Northern Europe,0,0.0,0
+586,Saint Petersburg,Russia,Eastern Europe,2,5.714285714285714,1
+5861,Nevinnomyssk,Russia,Eastern Europe,1,2.857142857142857,1
+587,Stara Zagora,Bulgaria,Eastern Europe,2,5.714285714285714,1
+5876,Bedford,United Kingdom,Northern Europe,0,0.0,0
+5881,Saratov,Russia,Eastern Europe,1,2.857142857142857,1
+5896,Hemel Hempstead,United Kingdom,Northern Europe,0,0.0,0
+59,St. Helier,Jersey,Northern Europe,8,22.857142857142858,3
+590,Bender,Moldova,Eastern Europe,0,0.0,0
+5901,Kazan,Russia,Eastern Europe,1,2.857142857142857,1
+5915,Brighton,United Kingdom,Northern Europe,5,14.285714285714285,2
+5920,Cherkessk,Russia,Eastern Europe,11,31.428571428571427,2
+5934,Hull,United Kingdom,Northern Europe,0,0.0,0
+5939,Engels,Russia,Eastern Europe,1,2.857142857142857,1
+5953,St Albans,United Kingdom,Northern Europe,0,0.0,0
+5958,Volgograd,Russia,Eastern Europe,0,0.0,0
+5972,Peterborough,United Kingdom,Northern Europe,1,2.857142857142857,1
+5977,Волгогрэс,Russia,Eastern Europe,0,0.0,0
+5990,Crawley,United Kingdom,Northern Europe,1,2.857142857142857,1
+5995,Kamyshin,Russia,Eastern Europe,1,2.857142857142857,1
+6008,Stevenage,United Kingdom,Northern Europe,0,0.0,0
+6013,посёлок Нагорный,Russia,Eastern Europe,0,0.0,0
+6026,Reigate,United Kingdom,Northern Europe,0,0.0,0
+6031,Ulyanovsk,Russia,Eastern Europe,1,2.857142857142857,1
+6044,Grimsby,United Kingdom,Northern Europe,0,0.0,0
+6049,Volzhskiy,Russia,Eastern Europe,1,2.857142857142857,1
+6062,Harlow,United Kingdom,Northern Europe,1,2.857142857142857,1
+6067,Ленинский,Russia,Eastern Europe,3,8.571428571428571,1
+6080,Cambridge,United Kingdom,Northern Europe,1,2.857142857142857,1
+6085,Kislovodsk,Russia,Eastern Europe,2,5.714285714285714,1
+6098,Royal Tunbridge Wells,United Kingdom,Northern Europe,0,0.0,0
+6103,Yessentuki,Russia,Eastern Europe,1,2.857142857142857,1
+6116,Grays,United Kingdom,Northern Europe,0,0.0,0
+6121,Pyatigorsk,Russia,Eastern Europe,3,8.571428571428571,2
+6134,Polegate,United Kingdom,Northern Europe,4,11.428571428571429,2
+6139,Mineralnye Vody,Russia,Eastern Europe,0,0.0,0
+6152,Basildon,United Kingdom,Northern Europe,1,2.857142857142857,1
+6157,Elista,Russia,Eastern Europe,0,0.0,0
+6169,Chelmsford,United Kingdom,Northern Europe,1,2.857142857142857,1
+6174,Syzran,Russia,Eastern Europe,2,5.714285714285714,1
+6186,Gillingham,United Kingdom,Northern Europe,0,0.0,0
+6191,Glazov,Russia,Eastern Europe,2,5.714285714285714,2
+6203,Maidstone,United Kingdom,Northern Europe,0,0.0,0
+6208,Balakovo,Russia,Eastern Europe,1,2.857142857142857,1
+6220,Hastings,United Kingdom,Northern Europe,3,8.571428571428571,1
+6225,Georgiyevsk,Russia,Eastern Europe,1,2.857142857142857,1
+6237,Southend-on-Sea,United Kingdom,Northern Europe,2,5.714285714285714,1
+6242,Dimitrovgrad,Russia,Eastern Europe,4,11.428571428571429,1
+6254,Colchester,United Kingdom,Northern Europe,3,8.571428571428571,1
+6259,Chistopol,Russia,Eastern Europe,3,8.571428571428571,1
+6271,Ashford,United Kingdom,Northern Europe,0,0.0,0
+6276,Тимофеевка,Russia,Eastern Europe,3,8.571428571428571,1
+6287,Canterbury,United Kingdom,Northern Europe,2,5.714285714285714,1
+6292,Baksan,Russia,Eastern Europe,1,2.857142857142857,1
+63,Ostend,Belgium,Western Europe,29,82.85714285714286,11
+6303,Ipswich,United Kingdom,Northern Europe,4,11.428571428571429,1
+6308,Budyonnovsk,Russia,Eastern Europe,0,0.0,0
+6319,Folkestone,United Kingdom,Northern Europe,5,14.285714285714285,1
+6324,Tolyatti,Russia,Eastern Europe,2,5.714285714285714,1
+6335,Norwich,United Kingdom,Northern Europe,1,2.857142857142857,1
+6340,Nalchik,Russia,Eastern Europe,1,2.857142857142857,1
+6351,Margate,United Kingdom,Northern Europe,6,17.142857142857142,1
+6356,Лада,Russia,Eastern Europe,2,5.714285714285714,1
+6367,Great Yarmouth,United Kingdom,Northern Europe,9,25.71428571428571,3
+6372,Prokhladny,Russia,Eastern Europe,0,0.0,0
+6383,Lowestoft,United Kingdom,Northern Europe,9,25.71428571428571,3
+6388,Chapaevsk,Russia,Eastern Europe,4,11.428571428571429,1
+6403,Nizhnekamsk,Russia,Eastern Europe,2,5.714285714285714,1
+6418,Samara,Russia,Eastern Europe,4,11.428571428571429,1
+6433,Izhevsk,Russia,Eastern Europe,4,11.428571428571429,2
+6448,Naberezhnye Chelny,Russia,Eastern Europe,2,5.714285714285714,1
+6463,Vladikavkaz,Russia,Eastern Europe,35,100.0,35
+6478,Nazran,Russia,Eastern Europe,1,2.857142857142857,1
+6493,Votkinsk,Russia,Eastern Europe,4,11.428571428571429,2
+65,Maasvlakte,Netherlands,Western Europe,22,62.857142857142854,6
+6508,Sunzha,Russia,Eastern Europe,1,2.857142857142857,1
+6523,Almetyevsk,Russia,Eastern Europe,8,22.857142857142858,3
+6538,Sarapul,Russia,Eastern Europe,1,2.857142857142857,1
+6553,Berezniki,Russia,Eastern Europe,4,11.428571428571429,2
+6583,Leninogorsk,Russia,Eastern Europe,12,34.285714285714285,3
+6598,Grozny,Russia,Eastern Europe,0,0.0,0
+66,Bergen,Norway,Northern Europe,0,0.0,0
+6613,Bugulma,Russia,Eastern Europe,14,40.0,3
+6628,Kultaevo,Russia,Eastern Europe,2,5.714285714285714,1
+6643,Neftekamsk,Russia,Eastern Europe,4,11.428571428571429,1
+6658,Кондратово,Russia,Eastern Europe,1,2.857142857142857,1
+6673,Лобаново,Russia,Eastern Europe,6,17.142857142857142,3
+6688,Oktjabrski,Russia,Eastern Europe,2,5.714285714285714,1
+67,Aachen,Germany,Western Europe,0,0.0,0
+6703,Сылва,Russia,Eastern Europe,7,20.0,3
+6718,Astrakhan,Russia,Eastern Europe,0,0.0,0
+672,Las Palmas de Gran Canaria,Spain,Southern Europe,33,94.28571428571428,23
+6733,Kizlyar,Russia,Eastern Europe,0,0.0,0
+6748,Tujmazy,Russia,Eastern Europe,3,8.571428571428571,1
+6763,Buzuluk,Russia,Eastern Europe,1,2.857142857142857,1
+6778,Khasavyurt,Russia,Eastern Europe,2,5.714285714285714,2
+679,Barreiro,Portugal,Southern Europe,0,0.0,0
+6793,Kizilyurt,Russia,Eastern Europe,1,2.857142857142857,1
+68,Luxembourg,Luxembourg,Western Europe,0,0.0,0
+6808,Kungur,Russia,Eastern Europe,6,17.142857142857142,2
+681,Swords,Ireland,Northern Europe,0,0.0,0
+6823,Belebei,Russia,Eastern Europe,1,2.857142857142857,1
+683,Glasgow,United Kingdom,Northern Europe,0,0.0,0
+6838,Lysva,Russia,Eastern Europe,2,5.714285714285714,1
+685,Rennes,France,Western Europe,1,2.857142857142857,1
+6853,Buynaksk,Russia,Eastern Europe,25,71.42857142857143,11
+6867,Makhachkala,Russia,Eastern Europe,12,34.285714285714285,2
+6881,Kaspiysk,Russia,Eastern Europe,29,82.85714285714286,11
+689,Ghent,Belgium,Western Europe,2,5.714285714285714,1
+69,Geneva,Switzerland,Western Europe,4,11.428571428571429,1
+6909,Sagasi-Deybuk,Russia,Eastern Europe,24,68.57142857142857,8
+692,Roosendaal,Netherlands,Western Europe,4,11.428571428571429,2
+6923,Dema,Russia,Eastern Europe,2,5.714285714285714,1
+693,Essen,Germany,Western Europe,1,2.857142857142857,1
+6937,Ufa,Russia,Eastern Europe,3,8.571428571428571,1
+694,Freiburg im Üechtland,Switzerland,Western Europe,10,28.57142857142857,3
+695,Drammen,Norway,Northern Europe,1,2.857142857142857,1
+696,Gallarate,Italy,Southern Europe,0,0.0,0
+6966,Nizhny Tagil,Russia,Eastern Europe,6,17.142857142857142,3
+6979,Sterlitamak,Russia,Eastern Europe,2,5.714285714285714,1
+698,Copenhagen,Denmark,Northern Europe,0,0.0,0
+699,Lund,Sweden,Northern Europe,0,0.0,0
+70,Turin,Italy,Southern Europe,5,14.285714285714285,2
+7005,Salavat,Russia,Eastern Europe,2,5.714285714285714,1
+701,Linz,Austria,Western Europe,2,5.714285714285714,1
+7018,Orenburg,Russia,Eastern Europe,1,2.857142857142857,1
+702,České Budějovice,Czechia,Eastern Europe,1,2.857142857142857,1
+703,Koszalin,Poland,Eastern Europe,5,14.285714285714285,1
+7044,Pervouralsk,Russia,Eastern Europe,4,11.428571428571429,1
+7070,Beloretsk,Russia,Eastern Europe,4,11.428571428571429,2
+708,Pécs,Hungary,Eastern Europe,6,17.142857142857142,3
+7083,Zlatoust,Russia,Eastern Europe,3,8.571428571428571,2
+709,Banská Bystrica,Slovakia,Eastern Europe,18,51.42857142857142,4
+710,Osijek,Croatia,Southern Europe,1,2.857142857142857,1
+712,Brčko,Bosnia and Herzegovina,Southern Europe,10,28.57142857142857,3
+7122,Magnitogorsk,Russia,Eastern Europe,6,17.142857142857142,3
+713,Jyväskylä,Finland,Northern Europe,0,0.0,0
+714,Tirana,Albania,Southern Europe,0,0.0,0
+715,Borca,Serbia,Southern Europe,0,0.0,0
+717,Pristina,Kosovo,Study exception,31,88.57142857142857,14
+718,Bitola,North Macedonia,Southern Europe,19,54.285714285714285,5
+72,Aalborg,Denmark,Northern Europe,1,2.857142857142857,1
+720,Lviv,Ukraine,Eastern Europe,1,2.857142857142857,1
+721,Drobeta-Turnu Severin,Romania,Eastern Europe,1,2.857142857142857,1
+7212,Novotroitsk,Russia,Eastern Europe,0,0.0,0
+7224,Orsk,Russia,Eastern Europe,0,0.0,0
+723,Volos,Greece,Southern Europe,26,74.28571428571429,8
+724,Minsk,Belarus,Eastern Europe,0,0.0,0
+725,Pushkin,Russia,Eastern Europe,4,11.428571428571429,1
+726,Burgas,Bulgaria,Eastern Europe,11,31.428571428571427,3
+729,Tiraspol,Moldova,Eastern Europe,1,2.857142857142857,1
+73,Bregenz,Austria,Western Europe,23,65.71428571428571,7
+75,Gothenburg,Sweden,Northern Europe,1,2.857142857142857,1
+79,Pilsen,Czechia,Eastern Europe,3,8.571428571428571,1
+80,Szczecin,Poland,Eastern Europe,0,0.0,0
+806,Telde,Spain,Southern Europe,34,97.14285714285714,23
+812,Setúbal,Portugal,Southern Europe,35,100.0,35
+816,Swansea,United Kingdom,Northern Europe,0,0.0,0
+818,Nantes,France,Western Europe,0,0.0,0
+82,Ljubljana,Slovenia,Southern Europe,4,11.428571428571429,2
+822,Frameries,Belgium,Western Europe,0,0.0,0
+825,Heemskerk,Netherlands,Western Europe,13,37.142857142857146,4
+826,Dusseldorf,Germany,Western Europe,3,8.571428571428571,1
+827,Biel/Bienne,Switzerland,Western Europe,2,5.714285714285714,1
+828,Oslo,Norway,Northern Europe,1,2.857142857142857,1
+829,Varese,Italy,Southern Europe,0,0.0,0
+83,Rijeka,Croatia,Southern Europe,6,17.142857142857142,2
+831,Jönköping,Sweden,Northern Europe,1,2.857142857142857,1
+833,Liberec,Czechia,Eastern Europe,2,5.714285714285714,1
+834,Klagenfurt,Austria,Western Europe,2,5.714285714285714,1
+835,Lubin,Poland,Eastern Europe,3,8.571428571428571,1
+840,Érd,Hungary,Eastern Europe,3,8.571428571428571,1
+842,Lahti,Finland,Northern Europe,0,0.0,0
+843,Prešov,Slovakia,Eastern Europe,7,20.0,1
+844,Čačak,Serbia,Southern Europe,31,88.57142857142857,19
+846,Elbasan,Albania,Southern Europe,11,31.428571428571427,2
+847,Ferizaj,Kosovo,Study exception,34,97.14285714285714,32
+848,Kumanovo,North Macedonia,Southern Europe,17,48.57142857142857,3
+849,Stryi,Ukraine,Eastern Europe,6,17.142857142857142,2
+850,Baia Mare,Romania,Eastern Europe,23,65.71428571428571,9
+852,Kolpino,Russia,Eastern Europe,4,11.428571428571429,1
+853,Achotnica,Belarus,Eastern Europe,0,0.0,0
+854,Athens,Greece,Southern Europe,0,0.0,0
+856,Varna,Bulgaria,Eastern Europe,23,65.71428571428571,6
+87,Valletta,Malta,Southern Europe,35,100.0,35
+88,Sopron,Hungary,Eastern Europe,0,0.0,0
+89,Bratislava,Slovakia,Eastern Europe,1,2.857142857142857,1
+91,Banja Luka,Bosnia and Herzegovina,Southern Europe,32,91.42857142857143,19
+93,Turku,Finland,Northern Europe,0,0.0,0
+938,Póvoa de Varzim,Portugal,Southern Europe,26,74.28571428571429,11
+939,Vigo,Spain,Southern Europe,20,57.14285714285714,4
+94,Kaliningrad,Russia,Eastern Europe,1,2.857142857142857,1
+941,East Kilbride,United Kingdom,Northern Europe,0,0.0,0
+944,Cherbourg-en-Cotentin,France,Western Europe,0,0.0,0
+949,Temse,Belgium,Western Europe,4,11.428571428571429,2
+95,Klaipėda,Lithuania,Northern Europe,7,20.0,2
+950,Haarlem,Netherlands,Western Europe,9,25.71428571428571,3
+952,Trier,Germany,Western Europe,0,0.0,0
+953,Bern,Switzerland,Western Europe,3,8.571428571428571,1
+954,Busto Arsizio,Italy,Southern Europe,0,0.0,0
+955,Fredrikstad,Norway,Northern Europe,1,2.857142857142857,1
+958,Örebro,Sweden,Northern Europe,6,17.142857142857142,2
+959,Pardubice,Czechia,Eastern Europe,3,8.571428571428571,1
+960,Legnica,Poland,Eastern Europe,4,11.428571428571429,1
+961,Graz,Austria,Western Europe,7,20.0,2
+964,Budapest,Hungary,Eastern Europe,4,11.428571428571429,1
+967,Košice,Slovakia,Eastern Europe,5,14.285714285714285,2
+968,Pančevo,Serbia,Southern Europe,0,0.0,0
+97,Subotica,Serbia,Southern Europe,1,2.857142857142857,1
+970,Prilep,North Macedonia,Southern Europe,15,42.857142857142854,3
+971,Chervonohrad,Ukraine,Eastern Europe,1,2.857142857142857,1
+972,Cluj-Napoca,Romania,Eastern Europe,13,37.142857142857146,5
+973,Дунай,Russia,Eastern Europe,14,40.0,4
+974,Zhodzina,Belarus,Eastern Europe,0,0.0,0
+975,Chania,Greece,Southern Europe,35,100.0,35
+98,Nikšić,Montenegro,Southern Europe,20,57.14285714285714,5
+99,Tallinn,Estonia,Northern Europe,4,11.428571428571429,1

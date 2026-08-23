@@ -1,0 +1,69 @@
+09F2D2A — PERSISTENCE SOURCE TRACE
+
+RECOMMENDATION
+--------------
+Status: POSSIBLE_RECONSTRUCTION_SOURCE
+Recommended source: work\phase3_europe_release2\analysis\contextual_rankings\annual_contextual_rankings.parquet
+Reason: Best available full city-year table based on exact scope/year coverage and disagreement-related schema.
+
+WHY THIS STEP EXISTS
+--------------------
+The previous G06 script correctly refused to run Moran's I because the available
+1,100-city stability table did not contain a continuous persistence variable.
+The only directly detected disagreement_share was already conditioned on the
+88 strict persistent cities.
+
+For a defensible spatial-autocorrelation analysis we must reconstruct the
+continuous city-level persistence measure from the original 1,100-city ×
+35-year disagreement data using the exact existing classification rule.
+
+TOP CANDIDATE FILES
+-------------------
+work\phase3_europe_release2\analysis\city_evidence_profiles\city_disagreement_persistence.parquet | rows=1100 | cities=1100.0 | years=nan | score=57 | disagreement_cols=mean_metric_percentile_range_pp | median_metric_percentile_range_pp | p90_metric_percentile_range_pp | maximum_metric_percentile_range_pp | disagreement_years_ge_20pp | disagreement_share_ge_20pp | longest_disagreement_run_ge_20pp | disagreement_years_ge_30pp | disagreement_share_ge_30pp | longest_disagreement_run_ge_30pp | cross_metric_disagreement_persistence_class
+work\phase3_europe_release2\analysis\contextual_rankings\annual_contextual_rankings.parquet | rows=38500 | cities=1100.0 | years=35.0 | score=55 | disagreement_cols=
+work\phase2_longterm\processed\annual\night_heat_full_city_year_1991_2025.parquet | rows=38500 | cities=1100.0 | years=35.0 | score=55 | disagreement_cols=
+work\phase2_longterm\processed\annual\t2m_full_city_year_1991_2025.parquet | rows=38500 | cities=1100.0 | years=35.0 | score=55 | disagreement_cols=
+work\phase2_longterm\processed\annual\utci_full_city_year_1991_2025.parquet | rows=38500 | cities=1100.0 | years=35.0 | score=55 | disagreement_cols=
+work\phase2_longterm\release\publication_figures\rendered\figure04_rank_mobility\figure04_annual_rank_trajectories_source.parquet | rows=115500 | cities=1100.0 | years=35.0 | score=40 | disagreement_cols=
+work\phase2_longterm\publication\source_tables\fig05_heat_ranking_crossmetric.parquet | rows=1100 | cities=1100.0 | years=nan | score=40 | disagreement_cols=night_rank_range | t2m_rank_range | utci_rank_range | night_percentile_range | t2m_percentile_range | utci_percentile_range | endpoint_change_range_across_metrics | rank_sd_range_across_metrics | mean_rank_range_across_metrics | top_decile_year_range_across_metrics
+work\phase2_longterm\analysis\rank_mobility\phase2_city_crossmetric_rank_mobility.parquet | rows=1100 | cities=1100.0 | years=nan | score=40 | disagreement_cols=night_rank_range | t2m_rank_range | utci_rank_range | night_percentile_range | t2m_percentile_range | utci_percentile_range | endpoint_change_range_across_metrics | rank_sd_range_across_metrics | mean_rank_range_across_metrics | top_decile_year_range_across_metrics
+work\phase2_longterm\analysis\divergence\phase2_city_disagreement_persistence.parquet | rows=1100 | cities=1100.0 | years=nan | score=37 | disagreement_cols=high_disagreement_years | high_disagreement_percent | moderate_disagreement_years | longest_high_disagreement_run | mean_percentile_range | median_percentile_range | maximum_percentile_range
+work\phase2_longterm\processed\pilot_temporal\phase2_temporal_rank_stability_by_city.parquet | rows=1100 | cities=1100.0 | years=nan | score=31 | disagreement_cols=disagreement_1991 | disagreement_2005 | disagreement_2020 | disagreement_change_1991_2020 | disagreement_change_2005_2020 | disagreement_pilot_range | disagreement_direction
+work\phase3_europe_release2\analysis\disagreement_decomposition\city_pairwise_disagreement_profiles.parquet | rows=1100 | cities=1100.0 | years=nan | score=30 | disagreement_cols=dominant_disagreement_pair | strict_persistent_disagreement
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\baseline_boundary_audit.parquet | rows=1100 | cities=1100.0 | years=nan | score=25 | disagreement_cols=disagreement_share_20 | disagreement_years_20 | cross_metric_disagreement_persistence_class
+work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_city_persistence_source.csv | rows=1100 | cities=1100.0 | years=nan | score=23 | disagreement_cols=high_disagreement_years | longest_high_disagreement_run | high_disagreement_percent
+work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_city_persistence_source.parquet | rows=1100 | cities=1100.0 | years=nan | score=23 | disagreement_cols=high_disagreement_years | longest_high_disagreement_run | high_disagreement_percent
+work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_disagreement_persistence_source.csv | rows=1100 | cities=1100.0 | years=nan | score=23 | disagreement_cols=high_disagreement_years | longest_high_disagreement_run | high_disagreement_percent
+
+SCRIPT EVIDENCE
+---------------
+Scripts with persistence-definition hits:
+scripts\phase3\europe_release2\01_build_evidence_foundation.py
+scripts\phase3\europe_release2\05_build_city_evidence_profiles.py
+scripts\phase3\europe_release2\06_disagreement_classification_robustness.py
+scripts\phase3\europe_release2\07_decompose_metric_disagreement.py
+scripts\phase3\europe_release2\08A_directionality_cluster3_audit.py
+scripts\phase3\europe_release2\08B_cluster3_discriminator_and_cluster_method_audit.py
+scripts\phase3\europe_release2\08C_two_regime_and_kmeans_source_audit.py
+scripts\phase3\europe_release2\08D_two_regime_robustness.py
+scripts\phase3\europe_release2\09E_phase3_scientific_synthesis.py
+scripts\phase3\europe_release2\09F1_forensic_verify_gap_evidence.py
+scripts\phase3\europe_release2\09F2A1_fix_pair_join_and_rank_aliases.py
+scripts\phase3\europe_release2\09F2A_shared_grid_support_and_ranking_sensitivity.py
+scripts\phase3\europe_release2\09F2B_forensic_phase2_repro_spatial_feature_audit.py
+scripts\phase3\europe_release2\09F2D1_fix_persistence_input_discovery.py
+scripts\phase3\europe_release2\09F2D2A_trace_persistence_source_and_definition.py
+scripts\phase3\europe_release2\09F2D_spatial_dependence_diagnostic.py
+scripts\phase3\europe_release2\09F_gap_to_evidence_audit.py
+
+NEXT DECISION
+-------------
+If status == STRONG_RECONSTRUCTION_SOURCE:
+    build 09F2D2B to reconstruct the full 1,100-city persistence measure
+    using the frozen disagreement rule and then run the spatial diagnostic.
+
+If status == POSSIBLE_RECONSTRUCTION_SOURCE:
+    manually verify the proposed source columns/rule before computing.
+
+If status starts with NO_:
+    do not run G06 yet; inspect additional upstream files.

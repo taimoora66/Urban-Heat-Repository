@@ -1,0 +1,45 @@
+{
+  "UTCI": {
+    "required_external_evidence": [
+      "ERA5-HEAT or ERA5-derived UTCI validation against station-derived UTCI",
+      "bias plus dispersion/RMSE/MAE or equivalent uncertainty statistic",
+      "preferably Europe and warm-season relevant",
+      "geographic/elevation heterogeneity where available"
+    ],
+    "do_not_assume": "Do not use a universal iid Gaussian UTCI error without validation support."
+  },
+  "DAY_T2M": {
+    "required_external_evidence": [
+      "ERA5 2-m temperature validation against station observations",
+      "daytime / high-temperature relevant error evidence where possible",
+      "regional/elevation dependence where reported"
+    ],
+    "do_not_assume": "Do not automatically use annual-mean or all-hour RMSE as daytime heat uncertainty."
+  },
+  "NIGHT_T2M": {
+    "required_external_evidence": [
+      "ERA5 nighttime / minimum-temperature validation where possible",
+      "night-specific bias/RMSE or validation range",
+      "regional/elevation dependence where reported"
+    ],
+    "do_not_assume": "Do not automatically reuse daytime uncertainty for nighttime temperature."
+  },
+  "DEPENDENCE": {
+    "required_external_evidence": [
+      "Recognition that reanalysis errors are spatially correlated",
+      "Recognition that annual errors can also be temporally correlated",
+      "Shared ERA5 support already documented under G04",
+      "At minimum, correlated scenario/block perturbation if full covariance is unavailable"
+    ],
+    "do_not_assume": "Do not perturb every city-year independently with iid errors."
+  },
+  "RANKING": {
+    "rule": "Recompute annual ranks and percentiles from perturbed physical-unit metrics. Do not add arbitrary rank noise."
+  },
+  "DISAGREEMENT": {
+    "rule": "Recompute disagreement and persistence from perturbed annual ranks using the existing frozen definitions."
+  },
+  "TYPOLOGY": {
+    "rule": "Only propagate into clustering if the full Phase-2 feature set can be rebuilt from the perturbed upstream data."
+  }
+}

@@ -1,0 +1,844 @@
+{
+  "magnitude_thresholds": [],
+  "persistence_thresholds": [],
+  "run_length_thresholds": [],
+  "disagreement_share_formulas": [
+    {
+      "source": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "context": "        for threshold in DISAGREEMENT_THRESHOLDS:\n            tag = int(threshold)\n\n            flag = (\n                range_pp\n                >= threshold\n            )\n\n            row[\n                f\"disagreement_years_ge_{tag}pp\"\n            ] = int(\n                flag.sum()\n            )\n\n            row[\n                f\"disagreement_share_ge_{tag}pp\"\n            ] = float(\n                flag.mean()\n            )\n\n            row["
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "context": "            )\n\n            row[\n                f\"disagreement_years_ge_{tag}pp\"\n            ] = int(\n                flag.sum()\n            )\n\n            row[\n                f\"disagreement_share_ge_{tag}pp\"\n            ] = float(\n                flag.mean()\n            )\n\n            row[\n                f\"longest_disagreement_run_ge_{tag}pp\"\n            ] = longest_true_run(\n                g[\"year\"],\n                flag,\n            )\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "                \"city_id\": cid,\n                \"city_name\": cname,\n                \"country\": country,\n                \"un_m49_subregion\": region,\n                \"magnitude_threshold_pp\": mag,\n                \"persistent_share_threshold\": persistence,\n                \"recurrent_share_threshold\": recurrent_share,\n                \"disagreement_years\": n_years,\n                \"disagreement_share\": share,\n                \"longest_run\": longest,\n                \"classification\": cls,\n            })\n\n        grid_rows.append({\n            \"magnitude_threshold_pp\": mag,\n            \"persistent_share_threshold\": persistence,\n            \"recurrent_share_threshold\": recurrent_share,\n            \"persistent_cities\": class_counts[\"persistent\"],\n            \"recurrent_cities\": class_counts[\"recurrent\"],\n            \"low_frequency_cities\": class_counts[\"low_frequency\"],\n            \"persistent_share_cities\": class_counts[\"persistent\"] / EXPECTED_CITIES,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "                \"persistent_share_threshold\": persistence,\n                \"recurrent_share_threshold\": recurrent_share,\n                \"disagreement_years\": n_years,\n                \"disagreement_share\": share,\n                \"longest_run\": longest,\n                \"classification\": cls,\n            })\n\n        grid_rows.append({\n            \"magnitude_threshold_pp\": mag,\n            \"persistent_share_threshold\": persistence,\n            \"recurrent_share_threshold\": recurrent_share,\n            \"persistent_cities\": class_counts[\"persistent\"],\n            \"recurrent_cities\": class_counts[\"recurrent\"],\n            \"low_frequency_cities\": class_counts[\"low_frequency\"],\n            \"persistent_share_cities\": class_counts[\"persistent\"] / EXPECTED_CITIES,\n            \"recurrent_share_cities\": class_counts[\"recurrent\"] / EXPECTED_CITIES,\n            \"low_frequency_share_cities\": class_counts[\"low_frequency\"] / EXPECTED_CITIES,\n        })\n\n    city_spec = pd.DataFrame(city_spec_rows)"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "        required=True,\n    )\n    years_col = first_existing_column(\n        strict_all,\n        [\"disagreement_years\", \"disagreement_years_20\"],\n        required=True,\n    )\n    run_col = first_existing_column(\n        strict_all,\n        [\"longest_run\"],\n        required=True,\n    )\n\n    persistence_summary = pd.DataFrame([\n        {\n            \"statistic\": \"strict_persistent_cities\",\n            \"value\": len(strict_all),\n        },\n        {\n            \"statistic\": \"mean_disagreement_share\",\n            \"value\": float(strict_all[share_col].mean()),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "    )\n    run_col = first_existing_column(\n        strict_all,\n        [\"longest_run\"],\n        required=True,\n    )\n\n    persistence_summary = pd.DataFrame([\n        {\n            \"statistic\": \"strict_persistent_cities\",\n            \"value\": len(strict_all),\n        },\n        {\n            \"statistic\": \"mean_disagreement_share\",\n            \"value\": float(strict_all[share_col].mean()),\n        },\n        {\n            \"statistic\": \"median_disagreement_share\",\n            \"value\": float(strict_all[share_col].median()),\n        },\n        {"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "        required=True,\n    )\n\n    persistence_summary = pd.DataFrame([\n        {\n            \"statistic\": \"strict_persistent_cities\",\n            \"value\": len(strict_all),\n        },\n        {\n            \"statistic\": \"mean_disagreement_share\",\n            \"value\": float(strict_all[share_col].mean()),\n        },\n        {\n            \"statistic\": \"median_disagreement_share\",\n            \"value\": float(strict_all[share_col].median()),\n        },\n        {\n            \"statistic\": \"median_disagreement_years\",\n            \"value\": float(strict_all[years_col].median()),\n        },\n        {"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "        {\n            \"statistic\": \"strict_persistent_cities\",\n            \"value\": len(strict_all),\n        },\n        {\n            \"statistic\": \"mean_disagreement_share\",\n            \"value\": float(strict_all[share_col].mean()),\n        },\n        {\n            \"statistic\": \"median_disagreement_share\",\n            \"value\": float(strict_all[share_col].median()),\n        },\n        {\n            \"statistic\": \"median_disagreement_years\",\n            \"value\": float(strict_all[years_col].median()),\n        },\n        {\n            \"statistic\": \"median_longest_run_years\",\n            \"value\": float(strict_all[run_col].median()),\n        },\n        {"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "        {\n            \"statistic\": \"mean_disagreement_share\",\n            \"value\": float(strict_all[share_col].mean()),\n        },\n        {\n            \"statistic\": \"median_disagreement_share\",\n            \"value\": float(strict_all[share_col].median()),\n        },\n        {\n            \"statistic\": \"median_disagreement_years\",\n            \"value\": float(strict_all[years_col].median()),\n        },\n        {\n            \"statistic\": \"median_longest_run_years\",\n            \"value\": float(strict_all[run_col].median()),\n        },\n        {\n            \"statistic\": \"cities_disagree_all_35_years\",\n            \"value\": int((strict_all[years_col] == EXPECTED_YEARS).sum()),\n        },\n        {"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "        {\n            \"statistic\": \"median_disagreement_share\",\n            \"value\": float(strict_all[share_col].median()),\n        },\n        {\n            \"statistic\": \"median_disagreement_years\",\n            \"value\": float(strict_all[years_col].median()),\n        },\n        {\n            \"statistic\": \"median_longest_run_years\",\n            \"value\": float(strict_all[run_col].median()),\n        },\n        {\n            \"statistic\": \"cities_disagree_all_35_years\",\n            \"value\": int((strict_all[years_col] == EXPECTED_YEARS).sum()),\n        },\n        {\n            \"statistic\": \"cities_longest_run_35_years\",\n            \"value\": int((strict_all[run_col] == EXPECTED_YEARS).sum()),\n        },\n    ])"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "            ),\n    }\n\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "    }\n\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "def detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "- fit a model;\n- create a new persistence definition;\n- assign zero disagreement to non-selected cities;\n- modify any source data.\n\nIt answers:\n1. What columns exist in the 1,100-city classification/stability outputs?\n2. Which upstream city-year files contain disagreement/rank information?\n3. Which scripts create:\n   - disagreement_share\n   - strict_persistent_disagreement_cities\n   - city_classification_stability\n4. What exact thresholds/rules were used?\n5. Is a full 1,100-city continuous persistence measure already derivable\n   from an upstream city-year table using the frozen rule?\n\nOutputs\n-------\nanalysis/spatial_dependence_source_trace/\n    candidate_tabular_files.csv\n    candidate_table_schemas.csv"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "- create a new persistence definition;\n- assign zero disagreement to non-selected cities;\n- modify any source data.\n\nIt answers:\n1. What columns exist in the 1,100-city classification/stability outputs?\n2. Which upstream city-year files contain disagreement/rank information?\n3. Which scripts create:\n   - disagreement_share\n   - strict_persistent_disagreement_cities\n   - city_classification_stability\n4. What exact thresholds/rules were used?\n5. Is a full 1,100-city continuous persistence measure already derivable\n   from an upstream city-year table using the frozen rule?\n\nOutputs\n-------\nanalysis/spatial_dependence_source_trace/\n    candidate_tabular_files.csv\n    candidate_table_schemas.csv\n    script_search_hits.csv"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "- assign zero disagreement to non-selected cities;\n- modify any source data.\n\nIt answers:\n1. What columns exist in the 1,100-city classification/stability outputs?\n2. Which upstream city-year files contain disagreement/rank information?\n3. Which scripts create:\n   - disagreement_share\n   - strict_persistent_disagreement_cities\n   - city_classification_stability\n4. What exact thresholds/rules were used?\n5. Is a full 1,100-city continuous persistence measure already derivable\n   from an upstream city-year table using the frozen rule?\n\nOutputs\n-------\nanalysis/spatial_dependence_source_trace/\n    candidate_tabular_files.csv\n    candidate_table_schemas.csv\n    script_search_hits.csv\n    persistence_definition_candidates.json"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "\n                    \"value\":\n                        val,\n\n                    \"context\":\n                        context,\n                })\n\n        if (\n            \"disagreement_share\"\n            in cl\n            and any(\n                token in cl\n                for token in [\n                    \"mean(\",\n                    \".mean(\",\n                    \"sum(\",\n                    \"/\",\n                ]\n            )\n        ):"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "                for token in [\n                    \"mean(\",\n                    \".mean(\",\n                    \"sum(\",\n                    \"/\",\n                ]\n            )\n        ):\n            candidates[\n                \"disagreement_share_formulas\"\n            ].append({\n                \"source\":\n                    source,\n\n                \"context\":\n                    context,\n            })\n\n        if (\n            \"strict_persistent\"\n            in cl"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "        \"year_column\":\n            year_col,\n\n        \"disagreement_like_columns\":\n            disagreement_cols,\n\n        \"script_definition_evidence_found\":\n            bool(\n                definitions[\n                    \"disagreement_share_formulas\"\n                ]\n                or definitions[\n                    \"strict_persistent_rules\"\n                ]\n            ),\n\n        \"reason\":\n            (\n                \"Best available full city-year table based on exact scope/year coverage \"\n                \"and disagreement-related schema.\"\n            ),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "        \"disagreement_like_columns\":\n            disagreement_cols,\n\n        \"script_definition_evidence_found\":\n            bool(\n                definitions[\n                    \"disagreement_share_formulas\"\n                ]\n                or definitions[\n                    \"strict_persistent_rules\"\n                ]\n            ),\n\n        \"reason\":\n            (\n                \"Best available full city-year table based on exact scope/year coverage \"\n                \"and disagreement-related schema.\"\n            ),\n    }\n\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "            ),\n    }\n\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "    }\n\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "def detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c\n"
+    }
+  ],
+  "strict_persistent_rules": [
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "\nOUT_DIR = (\n    P3 / \"analysis\" / \"disagreement_classification_robustness\"\n)\n\nQA_DIR = P3 / \"qa\"\n\nGRID_OUT = OUT_DIR / \"classification_grid_summary.parquet\"\nCITY_SPEC_OUT = OUT_DIR / \"city_classification_by_specification.parquet\"\nCITY_STABILITY_OUT = OUT_DIR / \"city_classification_stability.parquet\"\nTRANSITION_OUT = OUT_DIR / \"baseline_transition_matrix.parquet\"\nBOUNDARY_OUT = OUT_DIR / \"baseline_boundary_audit.parquet\"\nREGION_OUT = OUT_DIR / \"subregion_classification_robustness.parquet\"\nSTRICT_OUT = OUT_DIR / \"strict_persistent_disagreement_cities.parquet\"\nQA_OUT = QA_DIR / \"step06_disagreement_classification_robustness_qa.json\"\n\nEXPECTED_CITIES = 1100\nEXPECTED_YEARS = 35\nEXPECTED_ROWS = 38500\n\nMAG_THRESHOLDS = [10.0, 15.0, 20.0, 25.0, 30.0]"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "\nQA_DIR = P3 / \"qa\"\n\nGRID_OUT = OUT_DIR / \"classification_grid_summary.parquet\"\nCITY_SPEC_OUT = OUT_DIR / \"city_classification_by_specification.parquet\"\nCITY_STABILITY_OUT = OUT_DIR / \"city_classification_stability.parquet\"\nTRANSITION_OUT = OUT_DIR / \"baseline_transition_matrix.parquet\"\nBOUNDARY_OUT = OUT_DIR / \"baseline_boundary_audit.parquet\"\nREGION_OUT = OUT_DIR / \"subregion_classification_robustness.parquet\"\nSTRICT_OUT = OUT_DIR / \"strict_persistent_disagreement_cities.parquet\"\nQA_OUT = QA_DIR / \"step06_disagreement_classification_robustness_qa.json\"\n\nEXPECTED_CITIES = 1100\nEXPECTED_YEARS = 35\nEXPECTED_ROWS = 38500\n\nMAG_THRESHOLDS = [10.0, 15.0, 20.0, 25.0, 30.0]\nPERSISTENCE_THRESHOLDS = [0.10, 0.20, 0.30, 0.40, 0.50]\n\nBASE_MAG = 20.0\nBASE_RECURRENT_SHARE = 0.20"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "REGION_OUT = OUT_DIR / \"subregion_classification_robustness.parquet\"\nSTRICT_OUT = OUT_DIR / \"strict_persistent_disagreement_cities.parquet\"\nQA_OUT = QA_DIR / \"step06_disagreement_classification_robustness_qa.json\"\n\nEXPECTED_CITIES = 1100\nEXPECTED_YEARS = 35\nEXPECTED_ROWS = 38500\n\nMAG_THRESHOLDS = [10.0, 15.0, 20.0, 25.0, 30.0]\nPERSISTENCE_THRESHOLDS = [0.10, 0.20, 0.30, 0.40, 0.50]\n\nBASE_MAG = 20.0\nBASE_RECURRENT_SHARE = 0.20\nBASE_PERSISTENT_SHARE = 0.50\n\n\ndef classify(share: float, recurrent_share: float, persistent_share: float) -> str:\n    if share >= persistent_share:\n        return \"persistent\"\n    if share >= recurrent_share:\n        return \"recurrent\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "            )\n\n            class_counts[cls] += 1\n\n            city_spec_rows.append({\n                \"city_id\": cid,\n                \"city_name\": cname,\n                \"country\": country,\n                \"un_m49_subregion\": region,\n                \"magnitude_threshold_pp\": mag,\n                \"persistent_share_threshold\": persistence,\n                \"recurrent_share_threshold\": recurrent_share,\n                \"disagreement_years\": n_years,\n                \"disagreement_share\": share,\n                \"longest_run\": longest,\n                \"classification\": cls,\n            })\n\n        grid_rows.append({\n            \"magnitude_threshold_pp\": mag,\n            \"persistent_share_threshold\": persistence,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "\n            city_spec_rows.append({\n                \"city_id\": cid,\n                \"city_name\": cname,\n                \"country\": country,\n                \"un_m49_subregion\": region,\n                \"magnitude_threshold_pp\": mag,\n                \"persistent_share_threshold\": persistence,\n                \"recurrent_share_threshold\": recurrent_share,\n                \"disagreement_years\": n_years,\n                \"disagreement_share\": share,\n                \"longest_run\": longest,\n                \"classification\": cls,\n            })\n\n        grid_rows.append({\n            \"magnitude_threshold_pp\": mag,\n            \"persistent_share_threshold\": persistence,\n            \"recurrent_share_threshold\": recurrent_share,\n            \"persistent_cities\": class_counts[\"persistent\"],\n            \"recurrent_cities\": class_counts[\"recurrent\"],"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "            city_spec_rows.append({\n                \"city_id\": cid,\n                \"city_name\": cname,\n                \"country\": country,\n                \"un_m49_subregion\": region,\n                \"magnitude_threshold_pp\": mag,\n                \"persistent_share_threshold\": persistence,\n                \"recurrent_share_threshold\": recurrent_share,\n                \"disagreement_years\": n_years,\n                \"disagreement_share\": share,\n                \"longest_run\": longest,\n                \"classification\": cls,\n            })\n\n        grid_rows.append({\n            \"magnitude_threshold_pp\": mag,\n            \"persistent_share_threshold\": persistence,\n            \"recurrent_share_threshold\": recurrent_share,\n            \"persistent_cities\": class_counts[\"persistent\"],\n            \"recurrent_cities\": class_counts[\"recurrent\"],\n            \"low_frequency_cities\": class_counts[\"low_frequency\"],"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "                \"city_id\": cid,\n                \"city_name\": cname,\n                \"country\": country,\n                \"un_m49_subregion\": region,\n                \"magnitude_threshold_pp\": mag,\n                \"persistent_share_threshold\": persistence,\n                \"recurrent_share_threshold\": recurrent_share,\n                \"disagreement_years\": n_years,\n                \"disagreement_share\": share,\n                \"longest_run\": longest,\n                \"classification\": cls,\n            })\n\n        grid_rows.append({\n            \"magnitude_threshold_pp\": mag,\n            \"persistent_share_threshold\": persistence,\n            \"recurrent_share_threshold\": recurrent_share,\n            \"persistent_cities\": class_counts[\"persistent\"],\n            \"recurrent_cities\": class_counts[\"recurrent\"],\n            \"low_frequency_cities\": class_counts[\"low_frequency\"],\n            \"persistent_share_cities\": class_counts[\"persistent\"] / EXPECTED_CITIES,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "                \"persistent_share_threshold\": persistence,\n                \"recurrent_share_threshold\": recurrent_share,\n                \"disagreement_years\": n_years,\n                \"disagreement_share\": share,\n                \"longest_run\": longest,\n                \"classification\": cls,\n            })\n\n        grid_rows.append({\n            \"magnitude_threshold_pp\": mag,\n            \"persistent_share_threshold\": persistence,\n            \"recurrent_share_threshold\": recurrent_share,\n            \"persistent_cities\": class_counts[\"persistent\"],\n            \"recurrent_cities\": class_counts[\"recurrent\"],\n            \"low_frequency_cities\": class_counts[\"low_frequency\"],\n            \"persistent_share_cities\": class_counts[\"persistent\"] / EXPECTED_CITIES,\n            \"recurrent_share_cities\": class_counts[\"recurrent\"] / EXPECTED_CITIES,\n            \"low_frequency_share_cities\": class_counts[\"low_frequency\"] / EXPECTED_CITIES,\n        })\n\n    city_spec = pd.DataFrame(city_spec_rows)"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "    qa = {\n        \"release\": \"Europe Release 2\",\n        \"step\": \"06\",\n        \"created_utc\": datetime.now(timezone.utc).isoformat(),\n        \"status\": \"PASS\",\n        \"purpose\":\n            \"Adversarial robustness audit of Step-05 cross-metric \"\n            \"disagreement persistence classifications.\",\n        \"baseline_definition\": {\n            \"magnitude_threshold_pp\": BASE_MAG,\n            \"recurrent_share_threshold\": BASE_RECURRENT_SHARE,\n            \"persistent_share_threshold\": BASE_PERSISTENT_SHARE,\n        },\n        \"tested_magnitude_thresholds_pp\": MAG_THRESHOLDS,\n        \"tested_persistence_thresholds\": PERSISTENCE_THRESHOLDS,\n        \"boundary_definition\":\n            \"Within 0.05 of the recurrent or persistent year-share boundary.\",\n        \"strict_persistent_definition\":\n            \">=30 percentile-point disagreement in >=50% of years.\",\n        \"qa_checks\": {k: bool(v) for k, v in qa_checks.items()},\n        \"outputs\": {"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "        \"status\": \"PASS\",\n        \"purpose\":\n            \"Adversarial robustness audit of Step-05 cross-metric \"\n            \"disagreement persistence classifications.\",\n        \"baseline_definition\": {\n            \"magnitude_threshold_pp\": BASE_MAG,\n            \"recurrent_share_threshold\": BASE_RECURRENT_SHARE,\n            \"persistent_share_threshold\": BASE_PERSISTENT_SHARE,\n        },\n        \"tested_magnitude_thresholds_pp\": MAG_THRESHOLDS,\n        \"tested_persistence_thresholds\": PERSISTENCE_THRESHOLDS,\n        \"boundary_definition\":\n            \"Within 0.05 of the recurrent or persistent year-share boundary.\",\n        \"strict_persistent_definition\":\n            \">=30 percentile-point disagreement in >=50% of years.\",\n        \"qa_checks\": {k: bool(v) for k, v in qa_checks.items()},\n        \"outputs\": {\n            \"classification_grid_summary\": str(GRID_OUT.relative_to(ROOT)),\n            \"city_classification_by_specification\": str(CITY_SPEC_OUT.relative_to(ROOT)),\n            \"city_classification_stability\": str(CITY_STABILITY_OUT.relative_to(ROOT)),\n            \"baseline_transition_matrix\": str(TRANSITION_OUT.relative_to(ROOT)),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "        \"purpose\":\n            \"Adversarial robustness audit of Step-05 cross-metric \"\n            \"disagreement persistence classifications.\",\n        \"baseline_definition\": {\n            \"magnitude_threshold_pp\": BASE_MAG,\n            \"recurrent_share_threshold\": BASE_RECURRENT_SHARE,\n            \"persistent_share_threshold\": BASE_PERSISTENT_SHARE,\n        },\n        \"tested_magnitude_thresholds_pp\": MAG_THRESHOLDS,\n        \"tested_persistence_thresholds\": PERSISTENCE_THRESHOLDS,\n        \"boundary_definition\":\n            \"Within 0.05 of the recurrent or persistent year-share boundary.\",\n        \"strict_persistent_definition\":\n            \">=30 percentile-point disagreement in >=50% of years.\",\n        \"qa_checks\": {k: bool(v) for k, v in qa_checks.items()},\n        \"outputs\": {\n            \"classification_grid_summary\": str(GRID_OUT.relative_to(ROOT)),\n            \"city_classification_by_specification\": str(CITY_SPEC_OUT.relative_to(ROOT)),\n            \"city_classification_stability\": str(CITY_STABILITY_OUT.relative_to(ROOT)),\n            \"baseline_transition_matrix\": str(TRANSITION_OUT.relative_to(ROOT)),\n            \"baseline_boundary_audit\": str(BOUNDARY_OUT.relative_to(ROOT)),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "        \"baseline_definition\": {\n            \"magnitude_threshold_pp\": BASE_MAG,\n            \"recurrent_share_threshold\": BASE_RECURRENT_SHARE,\n            \"persistent_share_threshold\": BASE_PERSISTENT_SHARE,\n        },\n        \"tested_magnitude_thresholds_pp\": MAG_THRESHOLDS,\n        \"tested_persistence_thresholds\": PERSISTENCE_THRESHOLDS,\n        \"boundary_definition\":\n            \"Within 0.05 of the recurrent or persistent year-share boundary.\",\n        \"strict_persistent_definition\":\n            \">=30 percentile-point disagreement in >=50% of years.\",\n        \"qa_checks\": {k: bool(v) for k, v in qa_checks.items()},\n        \"outputs\": {\n            \"classification_grid_summary\": str(GRID_OUT.relative_to(ROOT)),\n            \"city_classification_by_specification\": str(CITY_SPEC_OUT.relative_to(ROOT)),\n            \"city_classification_stability\": str(CITY_STABILITY_OUT.relative_to(ROOT)),\n            \"baseline_transition_matrix\": str(TRANSITION_OUT.relative_to(ROOT)),\n            \"baseline_boundary_audit\": str(BOUNDARY_OUT.relative_to(ROOT)),\n            \"subregion_classification_robustness\": str(REGION_OUT.relative_to(ROOT)),\n            \"strict_persistent_disagreement_cities\": str(STRICT_OUT.relative_to(ROOT)),\n        },"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "        \"tested_persistence_thresholds\": PERSISTENCE_THRESHOLDS,\n        \"boundary_definition\":\n            \"Within 0.05 of the recurrent or persistent year-share boundary.\",\n        \"strict_persistent_definition\":\n            \">=30 percentile-point disagreement in >=50% of years.\",\n        \"qa_checks\": {k: bool(v) for k, v in qa_checks.items()},\n        \"outputs\": {\n            \"classification_grid_summary\": str(GRID_OUT.relative_to(ROOT)),\n            \"city_classification_by_specification\": str(CITY_SPEC_OUT.relative_to(ROOT)),\n            \"city_classification_stability\": str(CITY_STABILITY_OUT.relative_to(ROOT)),\n            \"baseline_transition_matrix\": str(TRANSITION_OUT.relative_to(ROOT)),\n            \"baseline_boundary_audit\": str(BOUNDARY_OUT.relative_to(ROOT)),\n            \"subregion_classification_robustness\": str(REGION_OUT.relative_to(ROOT)),\n            \"strict_persistent_disagreement_cities\": str(STRICT_OUT.relative_to(ROOT)),\n        },\n    }\n\n    QA_OUT.write_text(json.dumps(qa, indent=2), encoding=\"utf-8\")\n\n    print(\"\\nQA\")\n    print(\"-\" * 100)"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "context": "            \">=30 percentile-point disagreement in >=50% of years.\",\n        \"qa_checks\": {k: bool(v) for k, v in qa_checks.items()},\n        \"outputs\": {\n            \"classification_grid_summary\": str(GRID_OUT.relative_to(ROOT)),\n            \"city_classification_by_specification\": str(CITY_SPEC_OUT.relative_to(ROOT)),\n            \"city_classification_stability\": str(CITY_STABILITY_OUT.relative_to(ROOT)),\n            \"baseline_transition_matrix\": str(TRANSITION_OUT.relative_to(ROOT)),\n            \"baseline_boundary_audit\": str(BOUNDARY_OUT.relative_to(ROOT)),\n            \"subregion_classification_robustness\": str(REGION_OUT.relative_to(ROOT)),\n            \"strict_persistent_disagreement_cities\": str(STRICT_OUT.relative_to(ROOT)),\n        },\n    }\n\n    QA_OUT.write_text(json.dumps(qa, indent=2), encoding=\"utf-8\")\n\n    print(\"\\nQA\")\n    print(\"-\" * 100)\n    for k, v in qa_checks.items():\n        print(f\"[{'PASS' if v else 'FAIL'}] {k}\")\n\n    print(\"\\nOUTPUTS\")"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+      "context": "    / \"analysis\"\n    / \"typology_validation\"\n    / \"phase2_typology_city_validation_features.parquet\"\n)\n\nSTRICT = (\n    P3\n    / \"analysis\"\n    / \"disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nSTEP06_QA = (\n    P3\n    / \"qa\"\n    / \"step06_disagreement_classification_robustness_qa.json\"\n)\n\nOUT_DIR = (\n    P3\n    / \"analysis\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+      "context": "        )\n\n        pair_rows.append(row)\n\n    pair_city = pd.DataFrame(\n        pair_rows\n    )\n\n    pair_city[\n        \"strict_persistent_disagreement\"\n    ] = pair_city[\n        \"city_id\"\n    ].isin(\n        strict[\n            \"city_id\"\n        ]\n    )\n\n    pair_city.to_parquet(\n        PAIR_CITY_OUT,\n        index=False,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+      "context": "        .rename_axis(\"pair\")\n        .reset_index(name=\"cities\")\n        .to_string(index=False)\n    )\n\n    print(\"\\nSTRICT 88 \u2014 DOMINANT PAIR\")\n    print(\n        pair_city.loc[\n            pair_city[\n                \"strict_persistent_disagreement\"\n            ],\n            \"dominant_disagreement_pair\",\n        ]\n        .value_counts()\n        .rename_axis(\"pair\")\n        .reset_index(name=\"strict_cities\")\n        .to_string(index=False)\n    )\n\n    # -------------------------------------------------------------------------\n    # B. JOIN THERMAL / TYPOLOGY FEATURES"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+      "context": "\n    # -------------------------------------------------------------------------\n    # C. STRICT vs OTHER EFFECT SIZES\n    # -------------------------------------------------------------------------\n\n    print(\"\\nC. STRICT 88 vs OTHER 1,012 \u2014 EFFECT SIZES\")\n    print(\"-\" * 100)\n\n    strict_mask = city_full[\n        \"strict_persistent_disagreement\"\n    ].astype(bool)\n\n    effect_rows = []\n\n    analysis_features = (\n        THERMAL_FEATURES\n        + [\n            \"UTCI_vs_T2M_mean_abs_pp\",\n            \"UTCI_vs_NIGHT_mean_abs_pp\",\n            \"T2M_vs_NIGHT_mean_abs_pp\",\n            \"mean_overall_metric_range_pp\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+      "context": "                int(\n                    g[\n                        \"city_id\"\n                    ].nunique()\n                ),\n\n            \"strict_cities\":\n                int(\n                    g[\n                        \"strict_persistent_disagreement\"\n                    ].sum()\n                ),\n\n            \"strict_share\":\n                float(\n                    g[\n                        \"strict_persistent_disagreement\"\n                    ].mean()\n                ),\n        }\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+      "context": "                int(\n                    g[\n                        \"strict_persistent_disagreement\"\n                    ].sum()\n                ),\n\n            \"strict_share\":\n                float(\n                    g[\n                        \"strict_persistent_disagreement\"\n                    ].mean()\n                ),\n        }\n\n        for pair in PAIR_KEYS:\n            row[\n                f\"{pair}_mean_abs_pp\"\n            ] = float(\n                g[\n                    f\"{pair}_mean_abs_pp\"\n                ].mean()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+      "context": "                int(\n                    g[\n                        \"city_id\"\n                    ].nunique()\n                ),\n\n            \"strict_cities\":\n                int(\n                    g[\n                        \"strict_persistent_disagreement\"\n                    ].sum()\n                ),\n\n            \"strict_share\":\n                float(\n                    g[\n                        \"strict_persistent_disagreement\"\n                    ].mean()\n                ),\n\n            \"low_assignment_confidence_share\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+      "context": "                int(\n                    g[\n                        \"strict_persistent_disagreement\"\n                    ].sum()\n                ),\n\n            \"strict_share\":\n                float(\n                    g[\n                        \"strict_persistent_disagreement\"\n                    ].mean()\n                ),\n\n            \"low_assignment_confidence_share\":\n                float(\n                    g[\n                        \"low_assignment_confidence\"\n                    ]\n                    .fillna(False)\n                    .astype(bool)\n                    .mean()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+      "context": "    print(\"\\nG. BUILDING STRICT-CITY THERMAL PROFILE\")\n    print(\"-\" * 100)\n\n    strict_profile_cols = [\n        \"city_id\",\n        \"city_name\",\n        \"country\",\n        \"un_m49_subregion\",\n        \"cluster_id\",\n        \"strict_persistent_disagreement\",\n        \"dominant_disagreement_pair\",\n        \"dominant_pair_margin_pp\",\n        \"mean_overall_metric_range_pp\",\n        \"UTCI_vs_T2M_mean_abs_pp\",\n        \"UTCI_vs_NIGHT_mean_abs_pp\",\n        \"T2M_vs_NIGHT_mean_abs_pp\",\n    ] + THERMAL_FEATURES\n\n    strict_profile = (\n        city_full.loc[\n            strict_mask,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+      "context": "\n        \"pair_city_unique\":\n            pair_city[\n                \"city_id\"\n            ].is_unique,\n\n        \"strict_membership_88\":\n            int(\n                pair_city[\n                    \"strict_persistent_disagreement\"\n                ].sum()\n            )\n            == EXPECTED_STRICT,\n\n        \"dominant_pair_values_valid\":\n            set(\n                pair_city[\n                    \"dominant_disagreement_pair\"\n                ]\n                .dropna()\n                .unique()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "    / \"analysis\"\n    / \"typology_validation\"\n    / \"phase2_typology_city_validation_features.parquet\"\n)\n\nSTRICT = (\n    P3\n    / \"analysis\"\n    / \"disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nSTEP07_QA = (\n    P3\n    / \"qa\"\n    / \"step07_disagreement_decomposition_qa.json\"\n)\n\nOUT_DIR = (\n    P3\n    / \"analysis\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "            a[\"mean_day_minus_night_pp\"] <= -5.0,\n        ],\n        [\n            \"DAY_RELATIVELY_HOTTER\",\n            \"NIGHT_RELATIVELY_HOTTER\",\n        ],\n        default=\"NEAR_BALANCED\",\n    )\n\n    a[\"strict_persistent_disagreement\"] = (\n        a[\"city_id\"].isin(strict_ids)\n    )\n\n    # -------------------------------------------------------------------------\n    # B. CITY DIRECTIONALITY PROFILES\n    # -------------------------------------------------------------------------\n\n    print(\"\\nB. BUILDING CITY DIRECTIONALITY PROFILES\")\n    print(\"-\" * 100)\n\n    city_rows = []"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "        dominant = str(counts.index[0])\n        dominant_share = float(counts.iloc[0] / n)\n\n        city_rows.append({\n            \"city_id\": cid,\n            \"city_name\": cname,\n            \"country\": country,\n            \"un_m49_subregion\": region,\n            \"n_years\": int(g[\"year\"].nunique()),\n            \"strict_persistent_disagreement\": bool(cid in strict_ids),\n\n            \"mean_day_minus_night_pp\":\n                float(g[\"mean_day_minus_night_pp\"].mean()),\n\n            \"median_day_minus_night_pp\":\n                float(g[\"mean_day_minus_night_pp\"].median()),\n\n            \"mean_abs_day_night_difference_pp\":\n                float(g[\"mean_day_minus_night_pp\"].abs().mean()),\n\n            \"day_relatively_hotter_years\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "        ]\n        .value_counts()\n        .rename_axis(\"direction\")\n        .reset_index(name=\"cities\")\n        .to_string(index=False)\n    )\n\n    print(\"\\nSTRICT 88 \u2014 DOMINANT DIRECTION\")\n    strict_direction = city_direction[\n        city_direction[\"strict_persistent_disagreement\"]\n    ].copy()\n\n    print(\n        strict_direction[\n            \"dominant_direction\"\n        ]\n        .value_counts()\n        .rename_axis(\"direction\")\n        .reset_index(name=\"strict_cities\")\n        .to_string(index=False)\n    )"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "    # -------------------------------------------------------------------------\n    # D. ANNUAL STRICT DIRECTIONALITY\n    # -------------------------------------------------------------------------\n\n    print(\"\\nD. ANNUAL STRICT DIRECTIONALITY\")\n    print(\"-\" * 100)\n\n    annual_strict = (\n        a[\n            a[\"strict_persistent_disagreement\"]\n        ]\n        .groupby(\n            [\"year\", \"day_night_direction\"],\n            as_index=False,\n        )\n        .size()\n        .rename(columns={\"size\": \"cities\"})\n    )\n\n    totals = (\n        annual_strict"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "                \"low_assignment_confidence\",\n            ]\n            + PROFILE_FEATURES\n        ]\n        .drop_duplicates(\"city_id\")\n        .copy()\n    )\n\n    typology_small[\n        \"strict_persistent_disagreement\"\n    ] = (\n        typology_small[\n            \"city_id\"\n        ].isin(strict_ids)\n    )\n\n    overlap_rows = []\n\n    for cluster_id, g in typology_small.groupby(\n        \"cluster_id\",\n        sort=True,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "    for cluster_id, g in typology_small.groupby(\n        \"cluster_id\",\n        sort=True,\n    ):\n\n        overlap_rows.append({\n            \"cluster_id\": int(cluster_id),\n            \"cities\": int(len(g)),\n            \"strict_cities\": int(\n                g[\"strict_persistent_disagreement\"].sum()\n            ),\n            \"strict_share_within_cluster\": float(\n                g[\"strict_persistent_disagreement\"].mean()\n            ),\n            \"share_of_all_strict\": float(\n                g[\"strict_persistent_disagreement\"].sum()\n                / EXPECTED_STRICT\n            ),\n            \"low_assignment_confidence_share\": float(\n                g[\"low_assignment_confidence\"]\n                .fillna(False)"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "    ):\n\n        overlap_rows.append({\n            \"cluster_id\": int(cluster_id),\n            \"cities\": int(len(g)),\n            \"strict_cities\": int(\n                g[\"strict_persistent_disagreement\"].sum()\n            ),\n            \"strict_share_within_cluster\": float(\n                g[\"strict_persistent_disagreement\"].mean()\n            ),\n            \"share_of_all_strict\": float(\n                g[\"strict_persistent_disagreement\"].sum()\n                / EXPECTED_STRICT\n            ),\n            \"low_assignment_confidence_share\": float(\n                g[\"low_assignment_confidence\"]\n                .fillna(False)\n                .astype(bool)\n                .mean()\n            ),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "            \"cluster_id\": int(cluster_id),\n            \"cities\": int(len(g)),\n            \"strict_cities\": int(\n                g[\"strict_persistent_disagreement\"].sum()\n            ),\n            \"strict_share_within_cluster\": float(\n                g[\"strict_persistent_disagreement\"].mean()\n            ),\n            \"share_of_all_strict\": float(\n                g[\"strict_persistent_disagreement\"].sum()\n                / EXPECTED_STRICT\n            ),\n            \"low_assignment_confidence_share\": float(\n                g[\"low_assignment_confidence\"]\n                .fillna(False)\n                .astype(bool)\n                .mean()\n            ),\n            \"mean_distance_to_centroid\": float(\n                g[\"distance_to_centroid\"].mean()\n            ),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "    print(\"-\" * 100)\n\n    cross = typology_small[\n        [\n            \"city_id\",\n            \"city_name\",\n            \"country\",\n            \"un_m49_subregion\",\n            \"cluster_id\",\n            \"strict_persistent_disagreement\",\n        ]\n    ].copy()\n\n    cross[\"cluster3\"] = (\n        cross[\"cluster_id\"].astype(int)\n        == 3\n    )\n\n    cross[\"crossclass\"] = np.select(\n        [\n            cross[\"strict_persistent_disagreement\"]"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "    ].copy()\n\n    cross[\"cluster3\"] = (\n        cross[\"cluster_id\"].astype(int)\n        == 3\n    )\n\n    cross[\"crossclass\"] = np.select(\n        [\n            cross[\"strict_persistent_disagreement\"]\n            & cross[\"cluster3\"],\n\n            cross[\"strict_persistent_disagreement\"]\n            & ~cross[\"cluster3\"],\n\n            ~cross[\"strict_persistent_disagreement\"]\n            & cross[\"cluster3\"],\n        ],\n        [\n            \"STRICT_AND_CLUSTER3\",\n            \"STRICT_NOT_CLUSTER3\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "        cross[\"cluster_id\"].astype(int)\n        == 3\n    )\n\n    cross[\"crossclass\"] = np.select(\n        [\n            cross[\"strict_persistent_disagreement\"]\n            & cross[\"cluster3\"],\n\n            cross[\"strict_persistent_disagreement\"]\n            & ~cross[\"cluster3\"],\n\n            ~cross[\"strict_persistent_disagreement\"]\n            & cross[\"cluster3\"],\n        ],\n        [\n            \"STRICT_AND_CLUSTER3\",\n            \"STRICT_NOT_CLUSTER3\",\n            \"CLUSTER3_NOT_STRICT\",\n        ],\n        default=\"NEITHER\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "\n    cross[\"crossclass\"] = np.select(\n        [\n            cross[\"strict_persistent_disagreement\"]\n            & cross[\"cluster3\"],\n\n            cross[\"strict_persistent_disagreement\"]\n            & ~cross[\"cluster3\"],\n\n            ~cross[\"strict_persistent_disagreement\"]\n            & cross[\"cluster3\"],\n        ],\n        [\n            \"STRICT_AND_CLUSTER3\",\n            \"STRICT_NOT_CLUSTER3\",\n            \"CLUSTER3_NOT_STRICT\",\n        ],\n        default=\"NEITHER\",\n    )\n\n    cross.to_parquet("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "context": "    print(\"\\nI. QA\")\n    print(\"-\" * 100)\n\n    cluster3_n = int(\n        (typology_small[\"cluster_id\"].astype(int) == 3).sum()\n    )\n\n    strict_cluster3_n = int(\n        (\n            typology_small[\"strict_persistent_disagreement\"]\n            &\n            (\n                typology_small[\"cluster_id\"].astype(int)\n                == 3\n            )\n        ).sum()\n    )\n\n    qa_checks = {\n        \"annual_rows_38500\":\n            len(annual) == EXPECTED_ROWS,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "context": "\nTYPOLOGY_VALID = (\n    P2 / \"analysis\" / \"typology_validation\"\n    / \"phase2_typology_city_validation_features.parquet\"\n)\n\nSTRICT = (\n    P3 / \"analysis\"\n    / \"disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nPAIRWISE = (\n    P3 / \"analysis\"\n    / \"disagreement_decomposition\"\n    / \"city_pairwise_disagreement_profiles.parquet\"\n)\n\nDIRECTION = (\n    P3 / \"analysis\"\n    / \"directionality_cluster3_audit\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "context": "    print(\"\\nC. BUILDING CLUSTER-3 86-vs-35 COMPARISON\")\n    print(\"-\" * 100)\n\n    strict_ids = set(strict[\"city_id\"])\n\n    c3 = valid[\n        valid[\"cluster_id\"].astype(int) == 3\n    ].copy()\n\n    c3[\"strict_persistent_disagreement\"] = c3[\"city_id\"].isin(strict_ids)\n\n    print(f\"Cluster 3 total       : {len(c3)}\")\n    print(f\"Cluster 3 strict      : {int(c3['strict_persistent_disagreement'].sum())}\")\n    print(f\"Cluster 3 non-strict  : {int((~c3['strict_persistent_disagreement']).sum())}\")\n\n    # Join disagreement/direction evidence.\n    pair_cols = [\n        c for c in pairwise.columns\n        if c not in {\"city_name\", \"country\", \"un_m49_subregion\"}\n    ]\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "context": "    strict_ids = set(strict[\"city_id\"])\n\n    c3 = valid[\n        valid[\"cluster_id\"].astype(int) == 3\n    ].copy()\n\n    c3[\"strict_persistent_disagreement\"] = c3[\"city_id\"].isin(strict_ids)\n\n    print(f\"Cluster 3 total       : {len(c3)}\")\n    print(f\"Cluster 3 strict      : {int(c3['strict_persistent_disagreement'].sum())}\")\n    print(f\"Cluster 3 non-strict  : {int((~c3['strict_persistent_disagreement']).sum())}\")\n\n    # Join disagreement/direction evidence.\n    pair_cols = [\n        c for c in pairwise.columns\n        if c not in {\"city_name\", \"country\", \"un_m49_subregion\"}\n    ]\n\n    dir_cols = [\n        \"city_id\",\n        \"mean_day_minus_night_pp\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "context": "\n    c3 = valid[\n        valid[\"cluster_id\"].astype(int) == 3\n    ].copy()\n\n    c3[\"strict_persistent_disagreement\"] = c3[\"city_id\"].isin(strict_ids)\n\n    print(f\"Cluster 3 total       : {len(c3)}\")\n    print(f\"Cluster 3 strict      : {int(c3['strict_persistent_disagreement'].sum())}\")\n    print(f\"Cluster 3 non-strict  : {int((~c3['strict_persistent_disagreement']).sum())}\")\n\n    # Join disagreement/direction evidence.\n    pair_cols = [\n        c for c in pairwise.columns\n        if c not in {\"city_name\", \"country\", \"un_m49_subregion\"}\n    ]\n\n    dir_cols = [\n        \"city_id\",\n        \"mean_day_minus_night_pp\",\n        \"median_day_minus_night_pp\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "context": "    )\n\n    # ------------------------------------------------------------------\n    # D. EFFECT-SIZE COMPARISON WITHIN CLUSTER 3\n    # ------------------------------------------------------------------\n    print(\"\\nD. CLUSTER-3 STRICT vs NON-STRICT EFFECT SIZES\")\n    print(\"-\" * 100)\n\n    id_exclusions = {\n        \"city_id\", \"cluster_id\", \"strict_persistent_disagreement\",\n        \"city_name\", \"country\", \"un_m49_subregion\",\n        \"dominant_direction\", \"dominant_disagreement_pair\",\n        \"low_assignment_confidence\",\n    }\n\n    numeric_features = [\n        c for c in c3.columns\n        if c not in id_exclusions\n        and pd.api.types.is_numeric_dtype(c3[c])\n    ]\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "context": "\n    numeric_features = [\n        c for c in c3.columns\n        if c not in id_exclusions\n        and pd.api.types.is_numeric_dtype(c3[c])\n    ]\n\n    effect_rows = []\n\n    mask = c3[\"strict_persistent_disagreement\"].astype(bool)\n\n    for feature in numeric_features:\n\n        a = c3.loc[mask, feature]\n        b = c3.loc[~mask, feature]\n\n        if pd.to_numeric(a, errors=\"coerce\").notna().sum() < 2:\n            continue\n        if pd.to_numeric(b, errors=\"coerce\").notna().sum() < 2:\n            continue\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "context": "\n    # ------------------------------------------------------------------\n    # E. DIRECTIONALITY CROSSCLASS WITHIN CLUSTER 3\n    # ------------------------------------------------------------------\n    print(\"\\nE. CLUSTER-3 DIRECTIONALITY CROSS-CLASSIFICATION\")\n    print(\"-\" * 100)\n\n    cross = (\n        c3.groupby(\n            [\"strict_persistent_disagreement\", \"dominant_direction\"],\n            as_index=False,\n        )\n        .size()\n        .rename(columns={\"size\": \"cities\"})\n    )\n\n    group_totals = (\n        cross.groupby(\"strict_persistent_disagreement\")[\"cities\"]\n        .transform(\"sum\")\n    )\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "context": "        c3.groupby(\n            [\"strict_persistent_disagreement\", \"dominant_direction\"],\n            as_index=False,\n        )\n        .size()\n        .rename(columns={\"size\": \"cities\"})\n    )\n\n    group_totals = (\n        cross.groupby(\"strict_persistent_disagreement\")[\"cities\"]\n        .transform(\"sum\")\n    )\n\n    cross[\"share_within_strict_status\"] = cross[\"cities\"] / group_totals\n    cross.to_parquet(C3_DIRECTION_OUT, index=False)\n\n    print(cross.to_string(index=False))\n\n    # ------------------------------------------------------------------\n    # F. Save city-level audit table\n    # ------------------------------------------------------------------"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "context": "    qa_checks = {\n        \"assignment_rows_1100\": len(assign) == EXPECTED_CITIES,\n        \"validation_rows_1100\": len(valid) == EXPECTED_CITIES,\n        \"cluster_ids_1_to_5\":\n            set(assign[\"cluster_id\"].astype(int).unique()) == {1,2,3,4,5},\n        \"cluster_counts_preserved\":\n            cluster_counts == {1:235, 2:132, 3:121, 4:467, 5:145},\n        \"cluster3_rows_121\": len(c3) == EXPECTED_CLUSTER3,\n        \"cluster3_strict_86\":\n            int(c3[\"strict_persistent_disagreement\"].sum()) == EXPECTED_C3_STRICT,\n        \"cluster3_nonstrict_35\":\n            int((~c3[\"strict_persistent_disagreement\"]).sum()) == EXPECTED_C3_NONSTRICT,\n        \"effects_nonempty\": len(effects) > 0,\n        \"directionality_crossclass_nonempty\": len(cross) > 0,\n        \"no_reclustering\": True,\n        \"no_composite_score\": True,\n        \"no_trend_refitting\": True,\n        \"no_rank_recomputation\": True,\n        \"no_hac_fdr_recomputation\": True,\n    }\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "context": "        \"validation_rows_1100\": len(valid) == EXPECTED_CITIES,\n        \"cluster_ids_1_to_5\":\n            set(assign[\"cluster_id\"].astype(int).unique()) == {1,2,3,4,5},\n        \"cluster_counts_preserved\":\n            cluster_counts == {1:235, 2:132, 3:121, 4:467, 5:145},\n        \"cluster3_rows_121\": len(c3) == EXPECTED_CLUSTER3,\n        \"cluster3_strict_86\":\n            int(c3[\"strict_persistent_disagreement\"].sum()) == EXPECTED_C3_STRICT,\n        \"cluster3_nonstrict_35\":\n            int((~c3[\"strict_persistent_disagreement\"]).sum()) == EXPECTED_C3_NONSTRICT,\n        \"effects_nonempty\": len(effects) > 0,\n        \"directionality_crossclass_nonempty\": len(cross) > 0,\n        \"no_reclustering\": True,\n        \"no_composite_score\": True,\n        \"no_trend_refitting\": True,\n        \"no_rank_recomputation\": True,\n        \"no_hac_fdr_recomputation\": True,\n    }\n\n    failed = [k for k,v in qa_checks.items() if not bool(v)]\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+      "context": "DIRECTION = (\n    P3 / \"analysis\"\n    / \"directionality_cluster3_audit\"\n    / \"city_directionality_profiles.parquet\"\n)\n\nSTRICT = (\n    P3 / \"analysis\"\n    / \"disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nPAIRWISE = (\n    P3 / \"analysis\"\n    / \"disagreement_decomposition\"\n    / \"city_pairwise_disagreement_profiles.parquet\"\n)\n\nSTEP08B_QA = (\n    P3 / \"qa\"\n    / \"step08B_cluster3_discriminator_audit_qa.json\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+      "context": "        \"assignment_margin\",\n        \"assignment_margin_percentile\",\n        \"low_assignment_confidence\",\n    ] + THERMAL_FEATURES[:-3]  # population/lat/long already included above\n\n    base = valid[base_cols].drop_duplicates(\"city_id\").copy()\n\n    dir_keep = [\n        \"city_id\",\n        \"strict_persistent_disagreement\",\n        \"mean_day_minus_night_pp\",\n        \"median_day_minus_night_pp\",\n        \"mean_abs_day_night_difference_pp\",\n        \"day_relatively_hotter_share\",\n        \"night_relatively_hotter_share\",\n        \"near_balanced_share\",\n        \"dominant_direction\",\n        \"dominant_direction_share\",\n        \"direction_entropy\",\n        \"longest_day_hotter_run\",\n        \"longest_night_hotter_run\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+      "context": "        .merge(\n            pairwise[pair_keep],\n            on=\"city_id\",\n            how=\"left\",\n            validate=\"one_to_one\",\n        )\n    )\n\n    # Explicitly derive strict membership from authoritative strict set.\n    d[\"strict_persistent_disagreement\"] = d[\"city_id\"].isin(strict_ids)\n\n    d[\"regime\"] = np.select(\n        [\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"NIGHT_RELATIVELY_HOTTER\"),\n\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"DAY_RELATIVELY_HOTTER\"),\n\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"NEAR_BALANCED\"),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+      "context": "            validate=\"one_to_one\",\n        )\n    )\n\n    # Explicitly derive strict membership from authoritative strict set.\n    d[\"strict_persistent_disagreement\"] = d[\"city_id\"].isin(strict_ids)\n\n    d[\"regime\"] = np.select(\n        [\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"NIGHT_RELATIVELY_HOTTER\"),\n\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"DAY_RELATIVELY_HOTTER\"),\n\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"NEAR_BALANCED\"),\n        ],\n        [\n            \"STRICT_NIGHT_DOMINANT\",\n            \"STRICT_DAY_DOMINANT\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+      "context": "\n    # Explicitly derive strict membership from authoritative strict set.\n    d[\"strict_persistent_disagreement\"] = d[\"city_id\"].isin(strict_ids)\n\n    d[\"regime\"] = np.select(\n        [\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"NIGHT_RELATIVELY_HOTTER\"),\n\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"DAY_RELATIVELY_HOTTER\"),\n\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"NEAR_BALANCED\"),\n        ],\n        [\n            \"STRICT_NIGHT_DOMINANT\",\n            \"STRICT_DAY_DOMINANT\",\n            \"STRICT_NEAR_BALANCED\",\n        ],\n        default=\"NON_STRICT\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+      "context": "\n    d[\"regime\"] = np.select(\n        [\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"NIGHT_RELATIVELY_HOTTER\"),\n\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"DAY_RELATIVELY_HOTTER\"),\n\n            d[\"strict_persistent_disagreement\"]\n            & (d[\"dominant_direction\"] == \"NEAR_BALANCED\"),\n        ],\n        [\n            \"STRICT_NIGHT_DOMINANT\",\n            \"STRICT_DAY_DOMINANT\",\n            \"STRICT_NEAR_BALANCED\",\n        ],\n        default=\"NON_STRICT\",\n    )\n\n    print(\"\\nREGIME COUNTS\")"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+      "context": "\n    qa_checks = {\n        \"city_rows_1100\":\n            len(d) == EXPECTED_CITIES,\n\n        \"unique_city\":\n            d[\"city_id\"].is_unique,\n\n        \"strict_total_88\":\n            int(d[\"strict_persistent_disagreement\"].sum()) == EXPECTED_STRICT,\n\n        \"strict_night_68\":\n            counts.get(\"STRICT_NIGHT_DOMINANT\", 0) == 68,\n\n        \"strict_day_19\":\n            counts.get(\"STRICT_DAY_DOMINANT\", 0) == 19,\n\n        \"strict_balanced_1\":\n            counts.get(\"STRICT_NEAR_BALANCED\", 0) == 1,\n\n        \"nonstrict_1012\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "    P3 / \"analysis\" / \"multi_axis_sensitivity\"\n    / \"multi_axis_overlap_summary.parquet\"\n)\n\nMULTI_AXIS_ASSOC = (\n    P3 / \"analysis\" / \"multi_axis_sensitivity\"\n    / \"multi_axis_association_summary.parquet\"\n)\n\nSTRICT_PERSISTENT = (\n    P3 / \"analysis\" / \"disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nSTRICT_CONTEXT = (\n    P3 / \"analysis\" / \"mechanism_context\" / \"pre_model\"\n    / \"strict_city_context_dataset.parquet\"\n)\n\nFINAL_SYNTHESIS = (\n    P3 / \"analysis\" / \"mechanism_context\" / \"final_synthesis\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": ")\n\nMULTI_AXIS_ASSOC = (\n    P3 / \"analysis\" / \"multi_axis_sensitivity\"\n    / \"multi_axis_association_summary.parquet\"\n)\n\nSTRICT_PERSISTENT = (\n    P3 / \"analysis\" / \"disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nSTRICT_CONTEXT = (\n    P3 / \"analysis\" / \"mechanism_context\" / \"pre_model\"\n    / \"strict_city_context_dataset.parquet\"\n)\n\nFINAL_SYNTHESIS = (\n    P3 / \"analysis\" / \"mechanism_context\" / \"final_synthesis\"\n    / \"mechanism_context_final_synthesis.json\"\n)"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "\nQA_OUT = (\n    QA_DIR\n    / \"step09E_phase3_scientific_synthesis_qa.json\"\n)\n\nEXPECTED_CITY_YEAR_ROWS = 38500\nEXPECTED_CITIES = 1100\nEXPECTED_YEARS = 35\nEXPECTED_STRICT_PERSISTENT = 88\nEXPECTED_STRICT_PROFILE_MODEL = 87\nEXPECTED_NIGHT = 68\nEXPECTED_DAY = 19\n\n\ndef read_json(path: Path) -> dict:\n    return json.loads(path.read_text(encoding=\"utf-8\"))\n\n\ndef require(path: Path, label: str):\n    if not path.exists():"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "    print(\"=\" * 100)\n    print(\"ORBIDENSE / HEAT MODELING\")\n    print(\"PHASE 3 \u2014 EUROPE RELEASE 2\")\n    print(\"STEP 09E \u2014 PHASE-3 SCIENTIFIC SYNTHESIS / RESEARCH-QUESTION ANSWER\")\n    print(\"=\" * 100)\n\n    required_inputs = [\n        (MULTI_AXIS_OVERLAP, \"Step-04 overlap summary\"),\n        (MULTI_AXIS_ASSOC, \"Step-04 association summary\"),\n        (STRICT_PERSISTENT, \"Step-06 strict persistent disagreement cities\"),\n        (STRICT_CONTEXT, \"strict-profile context dataset\"),\n        (FINAL_SYNTHESIS, \"09D final synthesis\"),\n        (EVIDENCE_HIERARCHY, \"09D evidence hierarchy\"),\n        (CLAIMS_REGISTER, \"09D claims register\"),\n        (GEO_INVENTORY, \"09C6 geographic inventory\"),\n        (WATER_CONTEXT, \"09C4B1 corrected water context\"),\n        (SPATIAL_VERDICT, \"09C7 spatial verdict\"),\n        (QA09D, \"09D QA\"),\n    ]\n\n    for path, label in required_inputs:"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "\n    if q09d.get(\"status\") != \"PASS\":\n        raise RuntimeError(\"09D must PASS before 09E.\")\n\n    OUT_DIR.mkdir(parents=True, exist_ok=True)\n    QA_DIR.mkdir(parents=True, exist_ok=True)\n\n    overlap = pd.read_parquet(MULTI_AXIS_OVERLAP)\n    association = pd.read_parquet(MULTI_AXIS_ASSOC)\n    strict_all = pd.read_parquet(STRICT_PERSISTENT).copy()\n    strict = pd.read_parquet(STRICT_CONTEXT).copy()\n    water = pd.read_parquet(WATER_CONTEXT).copy()\n    final09d = read_json(FINAL_SYNTHESIS)\n    spatial = read_json(SPATIAL_VERDICT)\n\n    print(\"\\nA. CORE PHASE-3 SCOPE\")\n    print(\"-\" * 100)\n\n    t20 = overlap[np.isclose(overlap[\"threshold_pp\"].astype(float), 20.0)]\n    t30 = overlap[np.isclose(overlap[\"threshold_pp\"].astype(float), 30.0)]\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "        \"study_years\": EXPECTED_YEARS,\n        \"metric_sensitive_20pp_city_years\": int(t20[\"metric_sensitive_city_years\"]),\n        \"metric_sensitive_20pp_share\": float(t20[\"metric_sensitive_share\"]),\n        \"context_sensitive_20pp_city_years\": int(t20[\"context_sensitive_city_years\"]),\n        \"context_sensitive_20pp_share\": float(t20[\"context_sensitive_share\"]),\n        \"both_sensitive_20pp_city_years\": int(t20[\"both_sensitive_city_years\"]),\n        \"both_sensitive_20pp_share\": float(t20[\"both_sensitive_share\"]),\n        \"metric_sensitive_30pp_share\": float(t30[\"metric_sensitive_share\"]),\n        \"context_sensitive_30pp_share\": float(t30[\"context_sensitive_share\"]),\n        \"strict_persistent_disagreement_cities\": int(len(strict_all)),\n        \"strict_profile_model_cities\": int(len(strict)),\n        \"strict_night_dominant\": int(\n            (strict[\"regime\"] == \"STRICT_NIGHT_DOMINANT\").sum()\n        ),\n        \"strict_day_dominant\": int(\n            (strict[\"regime\"] == \"STRICT_DAY_DOMINANT\").sum()\n        ),\n        \"primary_coast_or\": float(primary[\"coast\"][\"odds_ratio\"]),\n        \"primary_coast_ci\": [\n            float(primary[\"coast\"][\"ci_low_or\"]),\n            float(primary[\"coast\"][\"ci_high_or\"]),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "    print(\"-\" * 100)\n\n    share_col = first_existing_column(\n        strict_all,\n        [\"disagreement_share\", \"disagreement_share_20\"],\n        required=True,\n    )\n    years_col = first_existing_column(\n        strict_all,\n        [\"disagreement_years\", \"disagreement_years_20\"],\n        required=True,\n    )\n    run_col = first_existing_column(\n        strict_all,\n        [\"longest_run\"],\n        required=True,\n    )\n\n    persistence_summary = pd.DataFrame([\n        {\n            \"statistic\": \"strict_persistent_cities\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "        required=True,\n    )\n    years_col = first_existing_column(\n        strict_all,\n        [\"disagreement_years\", \"disagreement_years_20\"],\n        required=True,\n    )\n    run_col = first_existing_column(\n        strict_all,\n        [\"longest_run\"],\n        required=True,\n    )\n\n    persistence_summary = pd.DataFrame([\n        {\n            \"statistic\": \"strict_persistent_cities\",\n            \"value\": len(strict_all),\n        },\n        {\n            \"statistic\": \"mean_disagreement_share\",\n            \"value\": float(strict_all[share_col].mean()),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "    )\n    run_col = first_existing_column(\n        strict_all,\n        [\"longest_run\"],\n        required=True,\n    )\n\n    persistence_summary = pd.DataFrame([\n        {\n            \"statistic\": \"strict_persistent_cities\",\n            \"value\": len(strict_all),\n        },\n        {\n            \"statistic\": \"mean_disagreement_share\",\n            \"value\": float(strict_all[share_col].mean()),\n        },\n        {\n            \"statistic\": \"median_disagreement_share\",\n            \"value\": float(strict_all[share_col].median()),\n        },\n        {"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "        required=True,\n    )\n\n    persistence_summary = pd.DataFrame([\n        {\n            \"statistic\": \"strict_persistent_cities\",\n            \"value\": len(strict_all),\n        },\n        {\n            \"statistic\": \"mean_disagreement_share\",\n            \"value\": float(strict_all[share_col].mean()),\n        },\n        {\n            \"statistic\": \"median_disagreement_share\",\n            \"value\": float(strict_all[share_col].median()),\n        },\n        {\n            \"statistic\": \"median_disagreement_years\",\n            \"value\": float(strict_all[years_col].median()),\n        },\n        {"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "        {\n            \"statistic\": \"strict_persistent_cities\",\n            \"value\": len(strict_all),\n        },\n        {\n            \"statistic\": \"mean_disagreement_share\",\n            \"value\": float(strict_all[share_col].mean()),\n        },\n        {\n            \"statistic\": \"median_disagreement_share\",\n            \"value\": float(strict_all[share_col].median()),\n        },\n        {\n            \"statistic\": \"median_disagreement_years\",\n            \"value\": float(strict_all[years_col].median()),\n        },\n        {\n            \"statistic\": \"median_longest_run_years\",\n            \"value\": float(strict_all[run_col].median()),\n        },\n        {"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+      "context": "    print(\"-\" * 100)\n    print(text)\n\n    print(\"\\nJ. QA\")\n    print(\"-\" * 100)\n\n    qa = {\n        \"09D_pass\": q09d.get(\"status\") == \"PASS\",\n        \"city_year_rows_38500\": int(t20[\"n_city_years\"]) == EXPECTED_CITY_YEAR_ROWS,\n        \"strict_persistent_rows_88\": len(strict_all) == EXPECTED_STRICT_PERSISTENT,\n        \"strict_profile_rows_87\": len(strict) == EXPECTED_STRICT_PROFILE_MODEL,\n        \"strict_night_rows_68\": night_n == EXPECTED_NIGHT,\n        \"strict_day_rows_19\": day_n == EXPECTED_DAY,\n        \"water_context_matches_strict_87\": (\n            water_strict[\"city_id\"].nunique() == EXPECTED_STRICT_PROFILE_MODEL\n        ),\n        \"research_question_register_written\": RQ_REGISTER_OUT.exists(),\n        \"geography_output_written\": GEOGRAPHY_OUT.exists(),\n        \"persistence_output_written\": PERSISTENCE_OUT.exists(),\n        \"claims_boundaries_written\": BOUNDARIES_OUT.exists(),\n        \"scientific_synthesis_written\": SYNTHESIS_OUT.exists(),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "    WORK / \"processed/europe_scope_v2/spatial/europe_city_era5_weights_scope_v2.parquet\",\n    WORK / \"releases/europe_utci_2024_v0_1/europe_city_era5_weights.parquet\",\n]\n\nSCOPE_CANDIDATES = [\n    WORK / \"processed/europe_scope_v2/europe_urban_centres_scope_v2.parquet\",\n    P3 / \"input_manifest/release2_city_scope.parquet\",\n]\n\nSTRICT_PERSISTENT = (\n    P3 / \"analysis/disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nSTRICT_CONTEXT = (\n    P3 / \"analysis/mechanism_context/pre_model\"\n    / \"strict_city_context_dataset.parquet\"\n)\n\nQA09F1 = (\n    P3 / \"qa\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "]\n\nSCOPE_CANDIDATES = [\n    WORK / \"processed/europe_scope_v2/europe_urban_centres_scope_v2.parquet\",\n    P3 / \"input_manifest/release2_city_scope.parquet\",\n]\n\nSTRICT_PERSISTENT = (\n    P3 / \"analysis/disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nSTRICT_CONTEXT = (\n    P3 / \"analysis/mechanism_context/pre_model\"\n    / \"strict_city_context_dataset.parquet\"\n)\n\nQA09F1 = (\n    P3 / \"qa\"\n    / \"step09F1_forensic_verify_gap_evidence_qa.json\"\n)"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "                \"overlap_threshold\":\n                    threshold,\n\n                \"replicate\":\n                    rep + 1,\n\n                \"retained_cities\":\n                    n,\n\n                \"strict_persistent_n\":\n                    strict_n,\n\n                \"strict_persistent_share\":\n                    (\n                        strict_n\n                        / n\n                        if n\n                        else np.nan\n                    ),\n\n                \"strict_night_n\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "                \"replicate\":\n                    rep + 1,\n\n                \"retained_cities\":\n                    n,\n\n                \"strict_persistent_n\":\n                    strict_n,\n\n                \"strict_persistent_share\":\n                    (\n                        strict_n\n                        / n\n                        if n\n                        else np.nan\n                    ),\n\n                \"strict_night_n\":\n                    night_n,\n\n                \"strict_day_n\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "            \"retained_cities_p975\":\n                float(\n                    g[\n                        \"retained_cities\"\n                    ].quantile(\n                        0.975\n                    )\n                ),\n\n            \"baseline_strict_persistent_share\":\n                baseline_strict_share,\n\n            \"median_strict_persistent_share\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"strict_share_p025\":\n                float("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "                        \"retained_cities\"\n                    ].quantile(\n                        0.975\n                    )\n                ),\n\n            \"baseline_strict_persistent_share\":\n                baseline_strict_share,\n\n            \"median_strict_persistent_share\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"strict_share_p025\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "                    )\n                ),\n\n            \"baseline_strict_persistent_share\":\n                baseline_strict_share,\n\n            \"median_strict_persistent_share\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"strict_share_p025\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025\n                    )\n                ),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"strict_share_p025\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025\n                    )\n                ),\n\n            \"strict_share_p975\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.975"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025\n                    )\n                ),\n\n            \"strict_share_p975\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.975\n                    )\n                ),\n\n            \"baseline_night_share_among_strict_regimes\":\n                baseline_night_share,\n\n            \"median_night_share_among_strict_regimes\":\n                float(\n                    g["
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "    print(\"STEP 09F2A1 \u2014 CORRECTED SHARED ERA5 GRID SUPPORT AND RANKING SENSITIVITY\")\n    print(\"=\" * 100)\n\n    for p, label in [\n        (\n            QA09F1,\n            \"09F1 QA\",\n        ),\n        (\n            STRICT_PERSISTENT,\n            \"strict persistent disagreement cities\",\n        ),\n        (\n            STRICT_CONTEXT,\n            \"strict regime context\",\n        ),\n    ]:\n\n        if not p.exists():\n            raise FileNotFoundError(\n                f\"Missing {label}:\\n{p}\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "\n    # ------------------------------------------------------------------\n    # H. Dependence-reduced thinning\n    # ------------------------------------------------------------------\n\n    print(\"\\nH. DEPENDENCE-REDUCED CITY-SET SENSITIVITY\")\n    print(\"-\" * 100)\n\n    strict_all = pd.read_parquet(\n        STRICT_PERSISTENT\n    ).copy()\n\n    strict_all[\n        \"city_id\"\n    ] = strict_all[\n        \"city_id\"\n    ].astype(str)\n\n    strict_context = pd.read_parquet(\n        STRICT_CONTEXT\n    ).copy()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "    baseline_strict_share = (\n        88\n        / EXPECTED_CITIES\n    )\n\n    max_median_strict_shift = float(\n        np.max(\n            np.abs(\n                thinning_summary[\n                    \"median_strict_persistent_share\"\n                ]\n                - baseline_strict_share\n            )\n        )\n    )\n\n    baseline_night_share = (\n        68\n        / 87\n    )\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "            selected_meta,\n\n        \"shared_pairs_show_smaller_rank_difference_than_matched_nonshared\":\n            rank_similarity_signal,\n\n        \"shared_pairs_show_higher_rank_trajectory_correlation_than_matched_nonshared\":\n            trajectory_similarity_signal,\n\n        \"dependence_reduced_sensitivity\": {\n            \"baseline_strict_persistent_share\":\n                baseline_strict_share,\n\n            \"maximum_absolute_shift_in_median_strict_persistent_share\":\n                max_median_strict_shift,\n\n            \"baseline_night_share_among_strict_regimes\":\n                baseline_night_share,\n\n            \"maximum_absolute_shift_in_median_night_share\":\n                max_median_night_shift,\n        },"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+      "context": "            rank_similarity_signal,\n\n        \"shared_pairs_show_higher_rank_trajectory_correlation_than_matched_nonshared\":\n            trajectory_similarity_signal,\n\n        \"dependence_reduced_sensitivity\": {\n            \"baseline_strict_persistent_share\":\n                baseline_strict_share,\n\n            \"maximum_absolute_shift_in_median_strict_persistent_share\":\n                max_median_strict_shift,\n\n            \"baseline_night_share_among_strict_regimes\":\n                baseline_night_share,\n\n            \"maximum_absolute_shift_in_median_night_share\":\n                max_median_night_shift,\n        },\n\n        \"classification\":\n            classification,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "    WORK / \"processed/europe_scope_v2/spatial/europe_city_era5_weights_scope_v2.parquet\",\n    WORK / \"releases/europe_utci_2024_v0_1/europe_city_era5_weights.parquet\",\n]\n\nSCOPE_CANDIDATES = [\n    WORK / \"processed/europe_scope_v2/europe_urban_centres_scope_v2.parquet\",\n    P3 / \"input_manifest/release2_city_scope.parquet\",\n]\n\nSTRICT_PERSISTENT = (\n    P3 / \"analysis/disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nSTRICT_CONTEXT = (\n    P3 / \"analysis/mechanism_context/pre_model\"\n    / \"strict_city_context_dataset.parquet\"\n)\n\nQA09F1 = (\n    P3 / \"qa\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "]\n\nSCOPE_CANDIDATES = [\n    WORK / \"processed/europe_scope_v2/europe_urban_centres_scope_v2.parquet\",\n    P3 / \"input_manifest/release2_city_scope.parquet\",\n]\n\nSTRICT_PERSISTENT = (\n    P3 / \"analysis/disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nSTRICT_CONTEXT = (\n    P3 / \"analysis/mechanism_context/pre_model\"\n    / \"strict_city_context_dataset.parquet\"\n)\n\nQA09F1 = (\n    P3 / \"qa\"\n    / \"step09F1_forensic_verify_gap_evidence_qa.json\"\n)"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "                \"overlap_threshold\":\n                    threshold,\n\n                \"replicate\":\n                    rep + 1,\n\n                \"retained_cities\":\n                    n,\n\n                \"strict_persistent_n\":\n                    strict_n,\n\n                \"strict_persistent_share\":\n                    (\n                        strict_n\n                        / n\n                        if n\n                        else np.nan\n                    ),\n\n                \"strict_night_n\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "                \"replicate\":\n                    rep + 1,\n\n                \"retained_cities\":\n                    n,\n\n                \"strict_persistent_n\":\n                    strict_n,\n\n                \"strict_persistent_share\":\n                    (\n                        strict_n\n                        / n\n                        if n\n                        else np.nan\n                    ),\n\n                \"strict_night_n\":\n                    night_n,\n\n                \"strict_day_n\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "            \"retained_cities_p975\":\n                float(\n                    g[\n                        \"retained_cities\"\n                    ].quantile(\n                        0.975\n                    )\n                ),\n\n            \"baseline_strict_persistent_share\":\n                baseline_strict_share,\n\n            \"median_strict_persistent_share\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"strict_share_p025\":\n                float("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "                        \"retained_cities\"\n                    ].quantile(\n                        0.975\n                    )\n                ),\n\n            \"baseline_strict_persistent_share\":\n                baseline_strict_share,\n\n            \"median_strict_persistent_share\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"strict_share_p025\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "                    )\n                ),\n\n            \"baseline_strict_persistent_share\":\n                baseline_strict_share,\n\n            \"median_strict_persistent_share\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"strict_share_p025\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025\n                    )\n                ),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"strict_share_p025\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025\n                    )\n                ),\n\n            \"strict_share_p975\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.975"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025\n                    )\n                ),\n\n            \"strict_share_p975\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.975\n                    )\n                ),\n\n            \"baseline_night_share_among_strict_regimes\":\n                baseline_night_share,\n\n            \"median_night_share_among_strict_regimes\":\n                float(\n                    g["
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "    print(\"STEP 09F2A \u2014 SHARED ERA5 GRID SUPPORT AND RANKING SENSITIVITY\")\n    print(\"=\" * 100)\n\n    for p, label in [\n        (\n            QA09F1,\n            \"09F1 QA\",\n        ),\n        (\n            STRICT_PERSISTENT,\n            \"strict persistent disagreement cities\",\n        ),\n        (\n            STRICT_CONTEXT,\n            \"strict regime context\",\n        ),\n    ]:\n\n        if not p.exists():\n            raise FileNotFoundError(\n                f\"Missing {label}:\\n{p}\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "\n    # ------------------------------------------------------------------\n    # H. Dependence-reduced thinning\n    # ------------------------------------------------------------------\n\n    print(\"\\nH. DEPENDENCE-REDUCED CITY-SET SENSITIVITY\")\n    print(\"-\" * 100)\n\n    strict_all = pd.read_parquet(\n        STRICT_PERSISTENT\n    ).copy()\n\n    strict_all[\n        \"city_id\"\n    ] = strict_all[\n        \"city_id\"\n    ].astype(str)\n\n    strict_context = pd.read_parquet(\n        STRICT_CONTEXT\n    ).copy()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "    baseline_strict_share = (\n        88\n        / EXPECTED_CITIES\n    )\n\n    max_median_strict_shift = float(\n        np.max(\n            np.abs(\n                thinning_summary[\n                    \"median_strict_persistent_share\"\n                ]\n                - baseline_strict_share\n            )\n        )\n    )\n\n    baseline_night_share = (\n        68\n        / 87\n    )\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "            selected_meta,\n\n        \"shared_pairs_show_smaller_rank_difference_than_matched_nonshared\":\n            rank_similarity_signal,\n\n        \"shared_pairs_show_higher_rank_trajectory_correlation_than_matched_nonshared\":\n            trajectory_similarity_signal,\n\n        \"dependence_reduced_sensitivity\": {\n            \"baseline_strict_persistent_share\":\n                baseline_strict_share,\n\n            \"maximum_absolute_shift_in_median_strict_persistent_share\":\n                max_median_strict_shift,\n\n            \"baseline_night_share_among_strict_regimes\":\n                baseline_night_share,\n\n            \"maximum_absolute_shift_in_median_night_share\":\n                max_median_night_shift,\n        },"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+      "context": "            rank_similarity_signal,\n\n        \"shared_pairs_show_higher_rank_trajectory_correlation_than_matched_nonshared\":\n            trajectory_similarity_signal,\n\n        \"dependence_reduced_sensitivity\": {\n            \"baseline_strict_persistent_share\":\n                baseline_strict_share,\n\n            \"maximum_absolute_shift_in_median_strict_persistent_share\":\n                max_median_strict_shift,\n\n            \"baseline_night_share_among_strict_regimes\":\n                baseline_night_share,\n\n            \"maximum_absolute_shift_in_median_night_share\":\n                max_median_night_shift,\n        },\n\n        \"classification\":\n            classification,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "# ---------------------------------------------------------------------\n\nCOORD_CANDIDATES = [\n    WORK / \"processed/europe_scope_v2/europe_urban_centres_scope_v2.parquet\",\n    P3 / \"input_manifest/release2_city_scope.parquet\",\n]\n\nPERSISTENCE_CANDIDATES = [\n    P3 / \"analysis/phase3_scientific_synthesis/strict_disagreement_persistence_summary.csv\",\n    P3 / \"analysis/disagreement_classification_robustness/city_classification_stability.parquet\",\n    P3 / \"analysis/disagreement_classification_robustness/strict_persistent_disagreement_cities.parquet\",\n]\n\nSTRICT_CONTEXT = (\n    P3 / \"analysis/mechanism_context/pre_model\"\n    / \"strict_city_context_dataset.parquet\"\n)\n\nCOAST = (\n    P3 / \"covariates/coast_distance\"\n    / \"city_distance_to_coast.parquet\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "\nCOORD_CANDIDATES = [\n    WORK / \"processed/europe_scope_v2/europe_urban_centres_scope_v2.parquet\",\n    P3 / \"input_manifest/release2_city_scope.parquet\",\n]\n\nPERSISTENCE_CANDIDATES = [\n    P3 / \"analysis/phase3_scientific_synthesis/strict_disagreement_persistence_summary.csv\",\n    P3 / \"analysis/disagreement_classification_robustness/city_classification_stability.parquet\",\n    P3 / \"analysis/disagreement_classification_robustness/strict_persistent_disagreement_cities.parquet\",\n]\n\nSTRICT_CONTEXT = (\n    P3 / \"analysis/mechanism_context/pre_model\"\n    / \"strict_city_context_dataset.parquet\"\n)\n\nCOAST = (\n    P3 / \"covariates/coast_distance\"\n    / \"city_distance_to_coast.parquet\"\n)"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "BOOT_SUMMARY_OUT = OUT_DIR / \"spatial_block_bootstrap_summary.csv\"\nVERDICT_OUT = OUT_DIR / \"spatial_dependence_verdict.json\"\n\nQA_OUT = (\n    QA_DIR\n    / \"step09F2D1_spatial_dependence_diagnostic_qa.json\"\n)\n\nEXPECTED_CITIES = 1100\nSTRICT_PERSISTENT_N = 88\nBASELINE_STRICT_SHARE = STRICT_PERSISTENT_N / EXPECTED_CITIES\n\nN_PERMUTATIONS = 9999\nN_BOOT = 2000\nSEED = 20260823\n\nRNG = np.random.default_rng(SEED)\n\n\n# ---------------------------------------------------------------------\n# Utilities"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "VERDICT_OUT = OUT_DIR / \"spatial_dependence_verdict.json\"\n\nQA_OUT = (\n    QA_DIR\n    / \"step09F2D1_spatial_dependence_diagnostic_qa.json\"\n)\n\nEXPECTED_CITIES = 1100\nSTRICT_PERSISTENT_N = 88\nBASELINE_STRICT_SHARE = STRICT_PERSISTENT_N / EXPECTED_CITIES\n\nN_PERMUTATIONS = 9999\nN_BOOT = 2000\nSEED = 20260823\n\nRNG = np.random.default_rng(SEED)\n\n\n# ---------------------------------------------------------------------\n# Utilities\n# ---------------------------------------------------------------------"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "            ),\n    }\n\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "    }\n\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "def detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c\n\n    # Semantic fallback\n    for c in df.columns:\n        cl = str("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c\n\n    # Semantic fallback\n    for c in df.columns:\n        cl = str(\n            c"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c\n\n    # Semantic fallback\n    for c in df.columns:\n        cl = str(\n            c\n        ).lower()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "            \"latitude\"\n        ],\n        df[\n            \"longitude\"\n        ],\n        block_km,\n    )\n\n    df[\n        \"strict_persistent\"\n    ] = df[\n        \"city_id\"\n    ].isin(\n        strict_ids\n    ).astype(\n        int\n    )\n\n    groups = {\n        block:\n            g.copy()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "        ]\n\n        sample = pd.concat(\n            pieces,\n            ignore_index=True,\n        )\n\n        share = float(\n            sample[\n                \"strict_persistent\"\n            ].mean()\n        )\n\n        rows.append({\n            \"block_km\":\n                block_km,\n\n            \"replicate\":\n                b + 1,\n\n            \"sampled_blocks\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "                ),\n\n            \"bootstrap_city_rows\":\n                int(\n                    len(\n                        sample\n                    )\n                ),\n\n            \"strict_persistent_share\":\n                share,\n        })\n\n    return (\n        pd.DataFrame(\n            rows\n        ),\n        int(\n            len(\n                block_ids\n            )"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "    # ------------------------------------------------------------------\n    # E. Spatial block bootstrap\n    # ------------------------------------------------------------------\n\n    print(\"\\nE. SPATIAL BLOCK BOOTSTRAP \u2014 STRICT PERSISTENCE PREVALENCE\")\n    print(\"-\" * 100)\n\n    strict_source = (\n        P3 / \"analysis/disagreement_classification_robustness\"\n        / \"strict_persistent_disagreement_cities.parquet\"\n    )\n\n    if not strict_source.exists():\n        raise FileNotFoundError(\n            f\"Missing strict persistent city list:\\n{strict_source}\"\n        )\n\n    strict = pd.read_parquet(\n        strict_source\n    )\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "\n    strict_ids = set(\n        strict[\n            \"city_id\"\n        ]\n    )\n\n    if len(\n        strict_ids\n    ) != STRICT_PERSISTENT_N:\n        raise RuntimeError(\n            f\"Expected {STRICT_PERSISTENT_N} strict persistent cities; \"\n            f\"found {len(strict_ids)}.\"\n        )\n\n    all_boot = []\n\n    block_counts = {}\n\n    for block_km in [\n        200,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "        strict[\n            \"city_id\"\n        ]\n    )\n\n    if len(\n        strict_ids\n    ) != STRICT_PERSISTENT_N:\n        raise RuntimeError(\n            f\"Expected {STRICT_PERSISTENT_N} strict persistent cities; \"\n            f\"found {len(strict_ids)}.\"\n        )\n\n    all_boot = []\n\n    block_counts = {}\n\n    for block_km in [\n        200,\n        300,\n        400,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "                ),\n\n            \"replicates\":\n                int(\n                    len(\n                        g\n                    )\n                ),\n\n            \"baseline_strict_persistent_share\":\n                BASELINE_STRICT_SHARE,\n\n            \"bootstrap_mean\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].mean()\n                ),\n\n            \"bootstrap_median\":\n                float("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "                    )\n                ),\n\n            \"baseline_strict_persistent_share\":\n                BASELINE_STRICT_SHARE,\n\n            \"bootstrap_mean\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].mean()\n                ),\n\n            \"bootstrap_median\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"bootstrap_sd\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].mean()\n                ),\n\n            \"bootstrap_median\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"bootstrap_sd\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].std(\n                        ddof=1\n                    )\n                ),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"bootstrap_sd\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].std(\n                        ddof=1\n                    )\n                ),\n\n            \"ci_low_95\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "                        \"strict_persistent_share\"\n                    ].std(\n                        ddof=1\n                    )\n                ),\n\n            \"ci_low_95\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025\n                    )\n                ),\n\n            \"ci_high_95\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.975"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025\n                    )\n                ),\n\n            \"ci_high_95\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.975\n                    )\n                ),\n\n            \"median_absolute_shift_from_baseline\":\n                float(\n                    abs(\n                        g[\n                            \"strict_persistent_share\"\n                        ].median()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "                    ].quantile(\n                        0.975\n                    )\n                ),\n\n            \"median_absolute_shift_from_baseline\":\n                float(\n                    abs(\n                        g[\n                            \"strict_persistent_share\"\n                        ].median()\n                        - BASELINE_STRICT_SHARE\n                    )\n                ),\n        })\n\n    boot_summary = pd.DataFrame(\n        summary_rows\n    )\n\n    boot_summary.to_csv("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "\n            \"median_morans_i_across_specs\":\n                median_residual_I,\n\n            \"model_metadata\":\n                residual_meta,\n        },\n\n        \"spatial_block_bootstrap\": {\n            \"baseline_strict_persistent_share\":\n                BASELINE_STRICT_SHARE,\n\n            \"maximum_median_absolute_shift\":\n                max_boot_median_shift,\n\n            \"practical_robustness_threshold\":\n                0.01,\n\n            \"headline_prevalence_robust\":\n                headline_robust,\n        },"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+      "context": "            boot[\n                \"block_km\"\n            ].nunique()\n            == 3,\n\n        \"baseline_strict_count_88\":\n            len(\n                strict_ids\n            )\n            == STRICT_PERSISTENT_N,\n\n        \"dataset_written\":\n            DATASET_OUT.exists(),\n\n        \"weights_summary_written\":\n            WEIGHTS_OUT.exists(),\n\n        \"moran_persistence_written\":\n            MORAN_PERSIST_OUT.exists(),\n\n        \"moran_residuals_written\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "- fit a model;\n- create a new persistence definition;\n- assign zero disagreement to non-selected cities;\n- modify any source data.\n\nIt answers:\n1. What columns exist in the 1,100-city classification/stability outputs?\n2. Which upstream city-year files contain disagreement/rank information?\n3. Which scripts create:\n   - disagreement_share\n   - strict_persistent_disagreement_cities\n   - city_classification_stability\n4. What exact thresholds/rules were used?\n5. Is a full 1,100-city continuous persistence measure already derivable\n   from an upstream city-year table using the frozen rule?\n\nOutputs\n-------\nanalysis/spatial_dependence_source_trace/\n    candidate_tabular_files.csv\n    candidate_table_schemas.csv"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "- create a new persistence definition;\n- assign zero disagreement to non-selected cities;\n- modify any source data.\n\nIt answers:\n1. What columns exist in the 1,100-city classification/stability outputs?\n2. Which upstream city-year files contain disagreement/rank information?\n3. Which scripts create:\n   - disagreement_share\n   - strict_persistent_disagreement_cities\n   - city_classification_stability\n4. What exact thresholds/rules were used?\n5. Is a full 1,100-city continuous persistence measure already derivable\n   from an upstream city-year table using the frozen rule?\n\nOutputs\n-------\nanalysis/spatial_dependence_source_trace/\n    candidate_tabular_files.csv\n    candidate_table_schemas.csv\n    script_search_hits.csv"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "- assign zero disagreement to non-selected cities;\n- modify any source data.\n\nIt answers:\n1. What columns exist in the 1,100-city classification/stability outputs?\n2. Which upstream city-year files contain disagreement/rank information?\n3. Which scripts create:\n   - disagreement_share\n   - strict_persistent_disagreement_cities\n   - city_classification_stability\n4. What exact thresholds/rules were used?\n5. Is a full 1,100-city continuous persistence measure already derivable\n   from an upstream city-year table using the frozen rule?\n\nOutputs\n-------\nanalysis/spatial_dependence_source_trace/\n    candidate_tabular_files.csv\n    candidate_table_schemas.csv\n    script_search_hits.csv\n    persistence_definition_candidates.json"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "\nQA_OUT = (\n    QA_DIR\n    / \"step09F2D2A_persistence_source_trace_qa.json\"\n)\n\nKNOWN_STABILITY = (\n    P3 / \"analysis\"\n    / \"disagreement_classification_robustness\"\n    / \"city_classification_stability.parquet\"\n)\n\nKNOWN_STRICT = (\n    P3 / \"analysis\"\n    / \"disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nSEARCH_FILENAME_TERMS = [\n    \"disagree\",\n    \"rank\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "KNOWN_STABILITY = (\n    P3 / \"analysis\"\n    / \"disagreement_classification_robustness\"\n    / \"city_classification_stability.parquet\"\n)\n\nKNOWN_STRICT = (\n    P3 / \"analysis\"\n    / \"disagreement_classification_robustness\"\n    / \"strict_persistent_disagreement_cities.parquet\"\n)\n\nSEARCH_FILENAME_TERMS = [\n    \"disagree\",\n    \"rank\",\n    \"percentile\",\n    \"annual\",\n    \"classification\",\n    \"stability\",\n    \"persistent\",\n    \"trajectory\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "    \"percentile\",\n    \"annual\",\n    \"classification\",\n    \"stability\",\n    \"persistent\",\n    \"trajectory\",\n]\n\nSCRIPT_TERMS = [\n    \"strict_persistent_disagreement_cities\",\n    \"disagreement_share\",\n    \"city_classification_stability\",\n    \"persistent_disagreement\",\n    \"strict_persistent\",\n    \"longest_run\",\n    \"disagreement_years\",\n    \"magnitude_threshold\",\n    \"persistence_threshold\",\n]\n\nLIKELY_CITY_YEAR_COLUMNS = ["
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "    \"annual\",\n    \"classification\",\n    \"stability\",\n    \"persistent\",\n    \"trajectory\",\n]\n\nSCRIPT_TERMS = [\n    \"strict_persistent_disagreement_cities\",\n    \"disagreement_share\",\n    \"city_classification_stability\",\n    \"persistent_disagreement\",\n    \"strict_persistent\",\n    \"longest_run\",\n    \"disagreement_years\",\n    \"magnitude_threshold\",\n    \"persistence_threshold\",\n]\n\nLIKELY_CITY_YEAR_COLUMNS = [\n    \"city_id\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "    \"classification\",\n    \"stability\",\n    \"persistent\",\n    \"trajectory\",\n]\n\nSCRIPT_TERMS = [\n    \"strict_persistent_disagreement_cities\",\n    \"disagreement_share\",\n    \"city_classification_stability\",\n    \"persistent_disagreement\",\n    \"strict_persistent\",\n    \"longest_run\",\n    \"disagreement_years\",\n    \"magnitude_threshold\",\n    \"persistence_threshold\",\n]\n\nLIKELY_CITY_YEAR_COLUMNS = [\n    \"city_id\",\n    \"year\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "    \"stability\",\n    \"persistent\",\n    \"trajectory\",\n]\n\nSCRIPT_TERMS = [\n    \"strict_persistent_disagreement_cities\",\n    \"disagreement_share\",\n    \"city_classification_stability\",\n    \"persistent_disagreement\",\n    \"strict_persistent\",\n    \"longest_run\",\n    \"disagreement_years\",\n    \"magnitude_threshold\",\n    \"persistence_threshold\",\n]\n\nLIKELY_CITY_YEAR_COLUMNS = [\n    \"city_id\",\n    \"year\",\n]"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "    \"persistent\",\n    \"trajectory\",\n]\n\nSCRIPT_TERMS = [\n    \"strict_persistent_disagreement_cities\",\n    \"disagreement_share\",\n    \"city_classification_stability\",\n    \"persistent_disagreement\",\n    \"strict_persistent\",\n    \"longest_run\",\n    \"disagreement_years\",\n    \"magnitude_threshold\",\n    \"persistence_threshold\",\n]\n\nLIKELY_CITY_YEAR_COLUMNS = [\n    \"city_id\",\n    \"year\",\n]\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "    \"trajectory\",\n]\n\nSCRIPT_TERMS = [\n    \"strict_persistent_disagreement_cities\",\n    \"disagreement_share\",\n    \"city_classification_stability\",\n    \"persistent_disagreement\",\n    \"strict_persistent\",\n    \"longest_run\",\n    \"disagreement_years\",\n    \"magnitude_threshold\",\n    \"persistence_threshold\",\n]\n\nLIKELY_CITY_YEAR_COLUMNS = [\n    \"city_id\",\n    \"year\",\n]\n\nLIKELY_DISAGREEMENT_TOKENS = ["
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "]\n\nSCRIPT_TERMS = [\n    \"strict_persistent_disagreement_cities\",\n    \"disagreement_share\",\n    \"city_classification_stability\",\n    \"persistent_disagreement\",\n    \"strict_persistent\",\n    \"longest_run\",\n    \"disagreement_years\",\n    \"magnitude_threshold\",\n    \"persistence_threshold\",\n]\n\nLIKELY_CITY_YEAR_COLUMNS = [\n    \"city_id\",\n    \"year\",\n]\n\nLIKELY_DISAGREEMENT_TOKENS = [\n    \"disagreement\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "\nSCRIPT_TERMS = [\n    \"strict_persistent_disagreement_cities\",\n    \"disagreement_share\",\n    \"city_classification_stability\",\n    \"persistent_disagreement\",\n    \"strict_persistent\",\n    \"longest_run\",\n    \"disagreement_years\",\n    \"magnitude_threshold\",\n    \"persistence_threshold\",\n]\n\nLIKELY_CITY_YEAR_COLUMNS = [\n    \"city_id\",\n    \"year\",\n]\n\nLIKELY_DISAGREEMENT_TOKENS = [\n    \"disagreement\",\n    \"metric_sensitive\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "SCRIPT_TERMS = [\n    \"strict_persistent_disagreement_cities\",\n    \"disagreement_share\",\n    \"city_classification_stability\",\n    \"persistent_disagreement\",\n    \"strict_persistent\",\n    \"longest_run\",\n    \"disagreement_years\",\n    \"magnitude_threshold\",\n    \"persistence_threshold\",\n]\n\nLIKELY_CITY_YEAR_COLUMNS = [\n    \"city_id\",\n    \"year\",\n]\n\nLIKELY_DISAGREEMENT_TOKENS = [\n    \"disagreement\",\n    \"metric_sensitive\",\n    \"rank_range\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "\ndef extract_definition_candidates(script_hits):\n    \"\"\"\n    Pull likely threshold definitions and formulas from surrounding code.\n    \"\"\"\n    candidates = {\n        \"magnitude_thresholds\":\n            [],\n\n        \"persistence_thresholds\":\n            [],\n\n        \"run_length_thresholds\":\n            [],\n\n        \"disagreement_share_formulas\":\n            [],\n\n        \"strict_persistent_rules\":\n            [],\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "        \"magnitude_thresholds\":\n            [],\n\n        \"persistence_thresholds\":\n            [],\n\n        \"run_length_thresholds\":\n            [],\n\n        \"disagreement_share_formulas\":\n            [],\n\n        \"strict_persistent_rules\":\n            [],\n\n        \"source_scripts\":\n            [],\n    }\n\n    if len(\n        script_hits"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "        \"persistence_thresholds\":\n            [],\n\n        \"run_length_thresholds\":\n            [],\n\n        \"disagreement_share_formulas\":\n            [],\n\n        \"strict_persistent_rules\":\n            [],\n\n        \"source_scripts\":\n            [],\n    }\n\n    if len(\n        script_hits\n    ) == 0:\n        return candidates\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "                for token in [\n                    \"mean(\",\n                    \".mean(\",\n                    \"sum(\",\n                    \"/\",\n                ]\n            )\n        ):\n            candidates[\n                \"disagreement_share_formulas\"\n            ].append({\n                \"source\":\n                    source,\n\n                \"context\":\n                    context,\n            })\n\n        if (\n            \"strict_persistent\"\n            in cl"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "            ].append({\n                \"source\":\n                    source,\n\n                \"context\":\n                    context,\n            })\n\n        if (\n            \"strict_persistent\"\n            in cl\n            or (\n                \"persistent\"\n                in cl\n                and \"longest_run\"\n                in cl\n            )\n        ):\n            candidates[\n                \"strict_persistent_rules\"\n            ].append({"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "                    context,\n            })\n\n        if (\n            \"strict_persistent\"\n            in cl\n            or (\n                \"persistent\"\n                in cl\n                and \"longest_run\"\n                in cl\n            )\n        ):\n            candidates[\n                \"strict_persistent_rules\"\n            ].append({\n                \"source\":\n                    source,\n\n                \"context\":\n                    context,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "            in cl\n            or (\n                \"persistent\"\n                in cl\n                and \"longest_run\"\n                in cl\n            )\n        ):\n            candidates[\n                \"strict_persistent_rules\"\n            ].append({\n                \"source\":\n                    source,\n\n                \"context\":\n                    context,\n            })\n\n    # Deduplicate JSON-like objects by serialized form.\n    for key in [\n        \"magnitude_thresholds\","
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "                \"source\":\n                    source,\n\n                \"context\":\n                    context,\n            })\n\n    # Deduplicate JSON-like objects by serialized form.\n    for key in [\n        \"magnitude_thresholds\",\n        \"persistence_thresholds\",\n        \"run_length_thresholds\",\n        \"disagreement_share_formulas\",\n        \"strict_persistent_rules\",\n    ]:\n\n        seen = set()\n        deduped = []\n\n        for item in candidates[\n            key"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "                    source,\n\n                \"context\":\n                    context,\n            })\n\n    # Deduplicate JSON-like objects by serialized form.\n    for key in [\n        \"magnitude_thresholds\",\n        \"persistence_thresholds\",\n        \"run_length_thresholds\",\n        \"disagreement_share_formulas\",\n        \"strict_persistent_rules\",\n    ]:\n\n        seen = set()\n        deduped = []\n\n        for item in candidates[\n            key\n        ]:"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "                \"context\":\n                    context,\n            })\n\n    # Deduplicate JSON-like objects by serialized form.\n    for key in [\n        \"magnitude_thresholds\",\n        \"persistence_thresholds\",\n        \"run_length_thresholds\",\n        \"disagreement_share_formulas\",\n        \"strict_persistent_rules\",\n    ]:\n\n        seen = set()\n        deduped = []\n\n        for item in candidates[\n            key\n        ]:\n\n            token = json.dumps("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "                    context,\n            })\n\n    # Deduplicate JSON-like objects by serialized form.\n    for key in [\n        \"magnitude_thresholds\",\n        \"persistence_thresholds\",\n        \"run_length_thresholds\",\n        \"disagreement_share_formulas\",\n        \"strict_persistent_rules\",\n    ]:\n\n        seen = set()\n        deduped = []\n\n        for item in candidates[\n            key\n        ]:\n\n            token = json.dumps(\n                item,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "        \"year_column\":\n            year_col,\n\n        \"disagreement_like_columns\":\n            disagreement_cols,\n\n        \"script_definition_evidence_found\":\n            bool(\n                definitions[\n                    \"disagreement_share_formulas\"\n                ]\n                or definitions[\n                    \"strict_persistent_rules\"\n                ]\n            ),\n\n        \"reason\":\n            (\n                \"Best available full city-year table based on exact scope/year coverage \"\n                \"and disagreement-related schema.\"\n            ),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+      "context": "        \"disagreement_like_columns\":\n            disagreement_cols,\n\n        \"script_definition_evidence_found\":\n            bool(\n                definitions[\n                    \"disagreement_share_formulas\"\n                ]\n                or definitions[\n                    \"strict_persistent_rules\"\n                ]\n            ),\n\n        \"reason\":\n            (\n                \"Best available full city-year table based on exact scope/year coverage \"\n                \"and disagreement-related schema.\"\n            ),\n    }\n\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "# ---------------------------------------------------------------------\n\nCOORD_CANDIDATES = [\n    WORK / \"processed/europe_scope_v2/europe_urban_centres_scope_v2.parquet\",\n    P3 / \"input_manifest/release2_city_scope.parquet\",\n]\n\nPERSISTENCE_CANDIDATES = [\n    P3 / \"analysis/phase3_scientific_synthesis/strict_disagreement_persistence_summary.csv\",\n    P3 / \"analysis/disagreement_classification_robustness/city_classification_stability.parquet\",\n    P3 / \"analysis/disagreement_classification_robustness/strict_persistent_disagreement_cities.parquet\",\n]\n\nSTRICT_CONTEXT = (\n    P3 / \"analysis/mechanism_context/pre_model\"\n    / \"strict_city_context_dataset.parquet\"\n)\n\nCOAST = (\n    P3 / \"covariates/coast_distance\"\n    / \"city_distance_to_coast.parquet\""
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "\nCOORD_CANDIDATES = [\n    WORK / \"processed/europe_scope_v2/europe_urban_centres_scope_v2.parquet\",\n    P3 / \"input_manifest/release2_city_scope.parquet\",\n]\n\nPERSISTENCE_CANDIDATES = [\n    P3 / \"analysis/phase3_scientific_synthesis/strict_disagreement_persistence_summary.csv\",\n    P3 / \"analysis/disagreement_classification_robustness/city_classification_stability.parquet\",\n    P3 / \"analysis/disagreement_classification_robustness/strict_persistent_disagreement_cities.parquet\",\n]\n\nSTRICT_CONTEXT = (\n    P3 / \"analysis/mechanism_context/pre_model\"\n    / \"strict_city_context_dataset.parquet\"\n)\n\nCOAST = (\n    P3 / \"covariates/coast_distance\"\n    / \"city_distance_to_coast.parquet\"\n)"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "BOOT_SUMMARY_OUT = OUT_DIR / \"spatial_block_bootstrap_summary.csv\"\nVERDICT_OUT = OUT_DIR / \"spatial_dependence_verdict.json\"\n\nQA_OUT = (\n    QA_DIR\n    / \"step09F2D_spatial_dependence_diagnostic_qa.json\"\n)\n\nEXPECTED_CITIES = 1100\nSTRICT_PERSISTENT_N = 88\nBASELINE_STRICT_SHARE = STRICT_PERSISTENT_N / EXPECTED_CITIES\n\nN_PERMUTATIONS = 9999\nN_BOOT = 2000\nSEED = 20260823\n\nRNG = np.random.default_rng(SEED)\n\n\n# ---------------------------------------------------------------------\n# Utilities"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "VERDICT_OUT = OUT_DIR / \"spatial_dependence_verdict.json\"\n\nQA_OUT = (\n    QA_DIR\n    / \"step09F2D_spatial_dependence_diagnostic_qa.json\"\n)\n\nEXPECTED_CITIES = 1100\nSTRICT_PERSISTENT_N = 88\nBASELINE_STRICT_SHARE = STRICT_PERSISTENT_N / EXPECTED_CITIES\n\nN_PERMUTATIONS = 9999\nN_BOOT = 2000\nSEED = 20260823\n\nRNG = np.random.default_rng(SEED)\n\n\n# ---------------------------------------------------------------------\n# Utilities\n# ---------------------------------------------------------------------"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "            ),\n    }\n\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "    }\n\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "\n\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "\ndef detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "def detect_persistence_measure(df):\n    \"\"\"\n    Prefer a continuous city-level persistence/disagreement measure.\n    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "    \"\"\"\n    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c\n\n    # Semantic fallback\n    for c in df.columns:\n        cl = str("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "    candidates = [\n        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c\n\n    # Semantic fallback\n    for c in df.columns:\n        cl = str(\n            c"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "        \"disagreement_share\",\n        \"persistent_disagreement_share\",\n        \"strict_disagreement_share\",\n        \"fraction_disagreement_years\",\n        \"share_disagreement_years\",\n        \"disagreement_fraction\",\n        \"persistence_share\",\n        \"disagreement_years\",\n        \"strict_disagreement_years\",\n        \"longest_run\",\n    ]\n\n    for c in candidates:\n        if c in df.columns:\n            return c\n\n    # Semantic fallback\n    for c in df.columns:\n        cl = str(\n            c\n        ).lower()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "            \"latitude\"\n        ],\n        df[\n            \"longitude\"\n        ],\n        block_km,\n    )\n\n    df[\n        \"strict_persistent\"\n    ] = df[\n        \"city_id\"\n    ].isin(\n        strict_ids\n    ).astype(\n        int\n    )\n\n    groups = {\n        block:\n            g.copy()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "        ]\n\n        sample = pd.concat(\n            pieces,\n            ignore_index=True,\n        )\n\n        share = float(\n            sample[\n                \"strict_persistent\"\n            ].mean()\n        )\n\n        rows.append({\n            \"block_km\":\n                block_km,\n\n            \"replicate\":\n                b + 1,\n\n            \"sampled_blocks\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "                ),\n\n            \"bootstrap_city_rows\":\n                int(\n                    len(\n                        sample\n                    )\n                ),\n\n            \"strict_persistent_share\":\n                share,\n        })\n\n    return (\n        pd.DataFrame(\n            rows\n        ),\n        int(\n            len(\n                block_ids\n            )"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "    # ------------------------------------------------------------------\n    # E. Spatial block bootstrap\n    # ------------------------------------------------------------------\n\n    print(\"\\nE. SPATIAL BLOCK BOOTSTRAP \u2014 STRICT PERSISTENCE PREVALENCE\")\n    print(\"-\" * 100)\n\n    strict_source = (\n        P3 / \"analysis/disagreement_classification_robustness\"\n        / \"strict_persistent_disagreement_cities.parquet\"\n    )\n\n    if not strict_source.exists():\n        raise FileNotFoundError(\n            f\"Missing strict persistent city list:\\n{strict_source}\"\n        )\n\n    strict = pd.read_parquet(\n        strict_source\n    )\n"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "\n    strict_ids = set(\n        strict[\n            \"city_id\"\n        ]\n    )\n\n    if len(\n        strict_ids\n    ) != STRICT_PERSISTENT_N:\n        raise RuntimeError(\n            f\"Expected {STRICT_PERSISTENT_N} strict persistent cities; \"\n            f\"found {len(strict_ids)}.\"\n        )\n\n    all_boot = []\n\n    block_counts = {}\n\n    for block_km in [\n        200,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "        strict[\n            \"city_id\"\n        ]\n    )\n\n    if len(\n        strict_ids\n    ) != STRICT_PERSISTENT_N:\n        raise RuntimeError(\n            f\"Expected {STRICT_PERSISTENT_N} strict persistent cities; \"\n            f\"found {len(strict_ids)}.\"\n        )\n\n    all_boot = []\n\n    block_counts = {}\n\n    for block_km in [\n        200,\n        300,\n        400,"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "                ),\n\n            \"replicates\":\n                int(\n                    len(\n                        g\n                    )\n                ),\n\n            \"baseline_strict_persistent_share\":\n                BASELINE_STRICT_SHARE,\n\n            \"bootstrap_mean\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].mean()\n                ),\n\n            \"bootstrap_median\":\n                float("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "                    )\n                ),\n\n            \"baseline_strict_persistent_share\":\n                BASELINE_STRICT_SHARE,\n\n            \"bootstrap_mean\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].mean()\n                ),\n\n            \"bootstrap_median\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"bootstrap_sd\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].mean()\n                ),\n\n            \"bootstrap_median\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"bootstrap_sd\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].std(\n                        ddof=1\n                    )\n                ),"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].median()\n                ),\n\n            \"bootstrap_sd\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].std(\n                        ddof=1\n                    )\n                ),\n\n            \"ci_low_95\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "                        \"strict_persistent_share\"\n                    ].std(\n                        ddof=1\n                    )\n                ),\n\n            \"ci_low_95\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025\n                    )\n                ),\n\n            \"ci_high_95\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.975"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.025\n                    )\n                ),\n\n            \"ci_high_95\":\n                float(\n                    g[\n                        \"strict_persistent_share\"\n                    ].quantile(\n                        0.975\n                    )\n                ),\n\n            \"median_absolute_shift_from_baseline\":\n                float(\n                    abs(\n                        g[\n                            \"strict_persistent_share\"\n                        ].median()"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "                    ].quantile(\n                        0.975\n                    )\n                ),\n\n            \"median_absolute_shift_from_baseline\":\n                float(\n                    abs(\n                        g[\n                            \"strict_persistent_share\"\n                        ].median()\n                        - BASELINE_STRICT_SHARE\n                    )\n                ),\n        })\n\n    boot_summary = pd.DataFrame(\n        summary_rows\n    )\n\n    boot_summary.to_csv("
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "\n            \"median_morans_i_across_specs\":\n                median_residual_I,\n\n            \"model_metadata\":\n                residual_meta,\n        },\n\n        \"spatial_block_bootstrap\": {\n            \"baseline_strict_persistent_share\":\n                BASELINE_STRICT_SHARE,\n\n            \"maximum_median_absolute_shift\":\n                max_boot_median_shift,\n\n            \"practical_robustness_threshold\":\n                0.01,\n\n            \"headline_prevalence_robust\":\n                headline_robust,\n        },"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+      "context": "            boot[\n                \"block_km\"\n            ].nunique()\n            == 3,\n\n        \"baseline_strict_count_88\":\n            len(\n                strict_ids\n            )\n            == STRICT_PERSISTENT_N,\n\n        \"dataset_written\":\n            DATASET_OUT.exists(),\n\n        \"weights_summary_written\":\n            WEIGHTS_OUT.exists(),\n\n        \"moran_persistence_written\":\n            MORAN_PERSIST_OUT.exists(),\n\n        \"moran_residuals_written\":"
+    },
+    {
+      "source": "scripts\\phase3\\europe_release2\\09F_gap_to_evidence_audit.py",
+      "context": "        \"minimum_evidence\": (\n            \"Per-city disagreement frequency/duration/run-length or equivalent \"\n            \"longitudinal persistence statistics.\"\n        ),\n        \"known_phase3_support\": True,\n        \"search_terms\": [\n            \"disagreement\",\n            \"persistence\",\n            \"persistent\",\n            \"longest_run\",\n            \"recurrent\",\n            \"episodic\",\n        ],\n    },\n    {\n        \"clause_id\": \"G03\",\n        \"short_name\": \"indicator_choice_uncertainty\",\n        \"gap_clause\": (\n            \"how much ranking uncertainty is introduced by indicator choice\"\n        ),\n        \"minimum_evidence\": ("
+    }
+  ],
+  "source_scripts": [
+    "scripts\\phase3\\europe_release2\\01_build_evidence_foundation.py",
+    "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+    "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+    "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+    "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+    "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+    "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+    "scripts\\phase3\\europe_release2\\08D_two_regime_robustness.py",
+    "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+    "scripts\\phase3\\europe_release2\\09F1_forensic_verify_gap_evidence.py",
+    "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+    "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+    "scripts\\phase3\\europe_release2\\09F2B_forensic_phase2_repro_spatial_feature_audit.py",
+    "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+    "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+    "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+    "scripts\\phase3\\europe_release2\\09F_gap_to_evidence_audit.py"
+  ]
+}

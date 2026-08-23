@@ -1,0 +1,29 @@
+G09 — FINAL VALIDATION-INFORMED UNCERTAINTY INTERPRETATION
+
+Across 1,200 CENTRAL structured uncertainty realizations, 17 of
+the 88 baseline strict-persistent cities (19.3%) remained
+strict-persistent in every realization. 74 of 88 remained
+strict-persistent in at least 80% of CENTRAL realizations.
+
+Sensitivity was not uniform. Cities nearer the frozen 18-of-35-year persistence
+boundary were more likely to change membership, and the largest expansion of
+the strict set occurred when metric-specific spatial offsets were persistent
+through time but independently directed across UTCI, T2M and nighttime heat.
+When the metric perturbations were positively coupled, this expansion was much
+smaller because common shifts preserve more of the cross-metric relative
+structure.
+
+THESIS-SAFE WORDING
+-------------------
+"The strict persistent-disagreement classification contained a substantial
+uncertainty-robust core under validation-informed CENTRAL scenarios, but exact
+membership was conditional on the assumed structure of reanalysis and spatial-
+representativeness uncertainty. Persistent metric-specific spatial offsets were
+the most disruptive case, particularly when errors were allowed to differ
+independently across heat metrics. Accordingly, the deterministic 88-city set
+is interpreted as a reference classification with an uncertainty-sensitive
+boundary rather than as an invariant truth set."
+
+DO NOT CLAIM
+------------
+"All 88 cities are robust to observational error."

@@ -1,0 +1,50 @@
+HEAT MODELING — EXECUTION MAP
+
+CHECKPOINT 1
+  Run 01_SETUP.ps1
+  PASS: HEAT MODELING ENVIRONMENT: PASS
+
+CHECKPOINT 2
+  Run 02_BUILD_DEMO.ps1
+  Run 03_RUN_APP.ps1
+  PASS: dashboard says SYNTHETIC DEMONSTRATION and tests pass
+
+CHECKPOINT 3
+  Configure CDS token outside project
+  Download July 2024 Northern Italy ERA5-HEAT
+  Inspect variable + units
+
+CHECKPOINT 4
+  Download GHSL Urban Centre boundaries
+  Run prepare_ghsl.py
+  Build Italy pilot with build_world_heat_table.py
+
+CHECKPOINT 5
+  Build candidate Italy release
+  Do not mark published
+
+CHECKPOINT 6
+  Scale Italy -> Europe -> one global year -> 2020-2025 -> 1991-2020
+
+CHECKPOINT 7
+  Acquire Milan NIL + population + ARPA observations
+  Audit time zones, missingness and station metadata
+
+CHECKPOINT 8
+  Acquire ERA5-Land + Landsat
+  QA Landsat and time-match observations
+
+CHECKPOINT 9
+  Build milan_model_table.parquet
+  Run train_heat_models.py
+  Review spatial-block + summer-holdout performance
+
+CHECKPOINT 10
+  Metric agreement + rank stability
+  Cooling access only after facilities are verified
+
+CHECKPOINT 11
+  Build candidate release and audit provenance/uncertainty
+
+CHECKPOINT 12
+  Integrate validated release into ORBIDENSE

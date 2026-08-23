@@ -1,0 +1,9 @@
+test,observed,expected,pass
+regional_rows,12,12,True
+main_regions,4,4,True
+thermal_dimensions,3,3,True
+heterogeneity_tests,3,3,True
+city_source_nonempty,3282,>0,True
+figure_png_created,True,True,True
+figure_pdf_created,True,True,True
+figure_svg_created,True,True,True

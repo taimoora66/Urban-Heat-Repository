@@ -1,0 +1,51 @@
+{
+  "release": "Europe Release 2",
+  "step": "09C3",
+  "created_utc": "2026-08-23T02:39:26.159814+00:00",
+  "status": "PASS",
+  "primary_analysis_unchanged": true,
+  "coast_distance": {
+    "primary_beta": -1.0460888906679997,
+    "primary_odds_ratio": 0.3513090738597638,
+    "leave_one_out_beta_range": [
+      -1.5774139830301068,
+      -1.0030367742876425
+    ],
+    "leave_one_out_or_range": [
+      0.20650844262585077,
+      0.36676396891950735
+    ],
+    "largest_leave_one_out_relative_beta_change_fraction": 0.5079158158565469,
+    "most_influential_leave_one_out_city": "Kaspiysk",
+    "all_leave_one_out_same_direction": true,
+    "predefined_sensitivity_direction_preserved": true,
+    "predefined_sensitivity_ci_excludes_one_all": true,
+    "verdict": "ROBUST_DIRECTION_AND_INTERVAL_ACROSS_PREDEFINED_SENSITIVITIES"
+  },
+  "elevation": {
+    "primary_beta": -0.7098148618245746,
+    "primary_odds_ratio": 0.4917352279969951,
+    "leave_one_out_beta_range": [
+      -2.043929949286638,
+      -0.1628460902289142
+    ],
+    "leave_one_out_or_range": [
+      0.12951870743908864,
+      0.8497219588630824
+    ],
+    "largest_leave_one_out_relative_beta_change_fraction": 1.879525435735072,
+    "most_influential_leave_one_out_city": "Lausanne",
+    "all_leave_one_out_same_direction": true,
+    "predefined_sensitivity_direction_preserved": true,
+    "predefined_sensitivity_ci_excludes_one_all": false,
+    "verdict": "ROBUST_DIRECTION_BUT_INTERVAL_SENSITIVITY_PRESENT"
+  },
+  "semantic_interpretation": "Ocean-coast distance is intentionally narrower than general large-water-body proximity. Kaspiysk and Lausanne are therefore used as semantic stress tests, not as evidence that the source coast-distance layer is erroneous.",
+  "guardrails": [
+    "The 87-city full model remains primary.",
+    "No influential city is removed from the primary analysis.",
+    "Leave-one-out results are robustness diagnostics, not model selection.",
+    "The inland-water sensitivity does not redefine the coast variable.",
+    "Associations remain non-causal."
+  ]
+}

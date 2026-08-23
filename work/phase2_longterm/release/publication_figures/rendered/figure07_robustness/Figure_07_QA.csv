@@ -1,0 +1,12 @@
+test,observed,expected,pass
+rank_comparison_rows,6,6,True
+top20_comparison_rows,6,6,True
+spatial_rows,3,3,True
+rank_dimensions,3,3,True
+top20_dimensions,3,3,True
+spatial_dimensions,3,3,True
+local_pair_percent_valid,True,True,True
+same_country_percent_valid,True,True,True
+figure_png_created,True,True,True
+figure_pdf_created,True,True,True
+figure_svg_created,True,True,True

@@ -1,0 +1,4 @@
+scenario,level,max_abs_percentile_shift_pp,annual_strict_flag_changes,strict_city_membership_changes,strict_n,strict_jaccard,rank_drift_in_rank_steps,within_two_rank_step_numerical_tolerance
+S1_COMMON_MODE,LOW,0.0,0,0,88,1.0,0.0,True
+S1_COMMON_MODE,CENTRAL,0.09090909090909349,0,0,88,1.0,1.0000000000000284,True
+S1_COMMON_MODE,STRESS,0.1363636363636367,0,0,88,1.0,1.5000000000000036,True

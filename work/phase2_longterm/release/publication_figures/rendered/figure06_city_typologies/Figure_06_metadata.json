@@ -1,0 +1,73 @@
+{
+  "created_utc": "2026-08-22T10:14:46.378600+00:00",
+  "figure": "Figure 6",
+  "scientific_role": "Exploratory multidimensional structure of European city heat trajectories",
+  "cities": 1100,
+  "selected_k": 5,
+  "final_representation": "standardized retained original features",
+  "retained_feature_count": 13,
+  "retained_features": [
+    "utci_trend",
+    "t2m_trend",
+    "night_trend",
+    "trend_crossmetric_range",
+    "high_disagreement_percent",
+    "mean_percentile_range",
+    "utci_mean_rank",
+    "night_mean_rank",
+    "utci_rank_sd",
+    "night_rank_sd",
+    "utci_top_decile_years",
+    "t2m_top_decile_years",
+    "night_top_decile_years"
+  ],
+  "cluster_sizes": {
+    "1": 235,
+    "2": 132,
+    "3": 121,
+    "4": 467,
+    "5": 145
+  },
+  "pca_visualization": {
+    "pc1_variance_percent": 34.28129462517765,
+    "pc2_variance_percent": 23.046965365780387,
+    "pc1_pc2_combined_percent": 57.32825999095804,
+    "used_for_clustering": false
+  },
+  "selected_solution_diagnostics": {
+    "silhouette": 0.3185836040125949,
+    "calinski_harabasz": 415.8549769069398,
+    "davies_bouldin": 1.0880451316434558,
+    "mean_resampling_ari": 0.9653212902223913,
+    "hopkins_mean": 0.8810037999241902,
+    "structure_assessment": "moderate_clustering_support"
+  },
+  "assignment_uncertainty": {
+    "low_confidence_cities": 110,
+    "low_confidence_percent": 10.0
+  },
+  "interpretation_policy": {
+    "cluster_ids_are_identifiers": true,
+    "substantive_labels_frozen": false,
+    "natural_class_claim": false,
+    "recommended_language": "exploratory multidimensional trajectory groups"
+  },
+  "sources": {
+    "clusters": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\typology\\phase2_city_typology_clusters.parquet",
+    "standardized_centroids": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\typology\\phase2_city_typology_standardized_centroids.parquet",
+    "pca_scores": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\typology\\phase2_typology_pca_scores.parquet",
+    "pca_variance": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\typology\\phase2_typology_pca_variance.parquet",
+    "cluster_diagnostics": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\typology\\phase2_typology_cluster_diagnostics.parquet",
+    "cluster_stability": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\typology\\phase2_typology_cluster_stability.parquet",
+    "construction_summary": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\validation\\phase2_typology_construction_summary.json",
+    "structure_summary": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\validation\\phase2_typology_structure_summary.json",
+    "validation_summary": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\validation\\phase2_typology_validation_summary.json"
+  },
+  "outputs": {
+    "png": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_city_typologies.png",
+    "pdf": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_city_typologies.pdf",
+    "svg": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_city_typologies.svg"
+  },
+  "caption": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_caption.txt",
+  "qa": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure06_city_typologies\\Figure_06_QA.parquet"
+}

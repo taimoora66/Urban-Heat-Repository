@@ -1,0 +1,34 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F",
+  "created_utc": "2026-08-23T08:40:20.634960+00:00",
+  "status": "PASS",
+  "audited_gap_statement": "Previous studies have documented long-term European UTCI change and shown that assessments of urban heat can depend on the selected metric. However, the screened literature provides limited evidence on the long-term stability of annual relative classifications across a large, harmonised set of European urban centres. In particular, it remains unclear whether apparent city-level metric disagreement is persistent or episodic, how much ranking uncertainty is introduced by shared reanalysis grids and indicator choice, and whether multimetric trajectory types remain reproducible after accounting for spatial dependence, feature specification, geography and observational error.",
+  "overall_verdict": "CURRENT_GAP_WORDING_EXCEEDS_CURRENTLY_VERIFIED_EVIDENCE",
+  "supported_clauses": [
+    "G01",
+    "G02",
+    "G03",
+    "G08"
+  ],
+  "partially_supported_clauses": [
+    "G05",
+    "G06",
+    "G09"
+  ],
+  "not_tested_clauses": [
+    "G04"
+  ],
+  "wording_too_strong_clauses": [
+    "G07"
+  ],
+  "recommended_action": "Keep the supported core. For every PARTIALLY_SUPPORTED, NOT_TESTED, or WORDING_TOO_STRONG clause, either verify the candidate evidence manually, run one targeted pre-specified analysis, or narrow/remove the clause.",
+  "conservative_gap_wording_if_no_further_analysis": "Previous studies have documented long-term European UTCI change and shown that assessments of urban heat can depend on the selected metric. However, the screened literature provides limited evidence on the long-term stability of annual relative classifications across a large, harmonised set of European urban centres. In particular, it remains unclear whether apparent city-level metric disagreement is persistent or episodic, how strongly relative classifications depend on indicator choice and geographic ranking context, and whether persistent disagreement patterns remain stable across reasonable geographic and modelling sensitivity analyses.",
+  "guardrails": [
+    "Do not claim 'accounting for spatial dependence' from latitude/longitude adjustment alone.",
+    "Do not claim observational-error robustness without explicit error propagation.",
+    "Do not claim trajectory reproducibility merely because trajectory types were generated.",
+    "Do not infer evidence from filenames alone; candidate artifacts require manual validation.",
+    "Do not expand novelty beyond the screened literature and demonstrated analyses."
+  ]
+}

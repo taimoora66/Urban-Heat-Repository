@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-08-22T09:45:31.772042+00:00",
+  "figure": "Figure 5",
+  "scientific_role": "Temporal prevalence, recurrence and persistence of cross-dimensional thermal disagreement",
+  "primary_claim": "C08",
+  "secondary_claims": [
+    "C04",
+    "C05",
+    "C14"
+  ],
+  "new_inferential_analysis": false,
+  "trend": {
+    "slope_percentage_points_per_decade": -0.13241660300483682,
+    "hac_p_value": 0.8729849719569845,
+    "interpretation": "No statistically detectable Europe-wide increase or decrease."
+  },
+  "city_summary": {
+    "cities_ever_high_disagreement": 707,
+    "cities_never_high_disagreement": 393,
+    "median_high_disagreement_summers": 1.0,
+    "maximum_high_disagreement_summers": 35,
+    "median_longest_run": 1.0,
+    "maximum_longest_run": 35
+  },
+  "panel_d_encoding": {
+    "x": "high_disagreement_years",
+    "y": "longest_high_disagreement_run",
+    "bubble_size": "number of cities sharing each coordinate",
+    "colour": "constant observation colour; no variable encoded"
+  },
+  "figure_policy": {
+    "statistical_text_inside_panels": false,
+    "global_title": false,
+    "footer": false,
+    "single_observation_colour": true,
+    "bubble_size_legend": true
+  },
+  "sources": {
+    "city_persistence": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\divergence\\phase2_city_disagreement_persistence.parquet",
+    "europe_year": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\divergence\\phase2_divergence_europe_year_summary.parquet",
+    "europe_trends": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\divergence\\phase2_divergence_europe_trends.parquet"
+  },
+  "outputs": {
+    "png": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\Figure_05_persistent_disagreement.png",
+    "pdf": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\Figure_05_persistent_disagreement.pdf",
+    "svg": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\Figure_05_persistent_disagreement.svg"
+  },
+  "caption": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\Figure_05_caption.txt",
+  "qa": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\Figure_05_QA.parquet"
+}

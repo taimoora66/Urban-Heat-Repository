@@ -1,0 +1,11 @@
+test,observed,expected,pass
+total_rows,3300,3300,True
+utci_cities,1100,1100,True
+t2m_cities,1100,1100,True
+night_cities,1100,1100,True
+three_dimensions,3,3,True
+missing_trends,0,0,True
+common_scale_positive,1.1527854924776346,>0,True
+figure_png_created,True,True,True
+figure_pdf_created,True,True,True
+figure_svg_created,True,True,True

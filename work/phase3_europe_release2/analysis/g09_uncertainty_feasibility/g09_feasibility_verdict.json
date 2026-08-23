@@ -1,0 +1,47 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2F1",
+  "created_utc": "2026-08-23T11:21:31.060205+00:00",
+  "status": "PASS",
+  "g09_current_status": "NOT_YET_DEMONSTRATED",
+  "feasibility_classification": "PARTIAL_PROPAGATION_FEASIBLE",
+  "local_data_chain_status": "PARTIAL_UPSTREAM_DATA_AVAILABLE",
+  "best_metric_sources": {
+    "UTCI": {
+      "path": "work\\phase2_longterm\\processed\\multimetric\\phase2_full_multimetric_city_year_1991_2025.parquet",
+      "column": "utci_mean_c",
+      "full_1100x35": true,
+      "nonmissing": 38500,
+      "nunique": 37314,
+      "min": 4.4051690101623535,
+      "max": 29.565296173095703
+    },
+    "DAY_T2M": null,
+    "NIGHT_T2M": {
+      "path": "work\\phase2_longterm\\processed\\pilot_robustness\\phase2_multimetric_robustness_by_city_year.parquet",
+      "column": "t2m_vs_night_pct_diff",
+      "full_1100x35": false,
+      "nonmissing": 16500,
+      "nunique": 3511,
+      "min": 0.0,
+      "max": 95.5
+    },
+    "T2M_UNSPECIFIED": {
+      "path": "work\\phase2_longterm\\processed\\multimetric\\phase2_full_multimetric_city_year_1991_2025.parquet",
+      "column": "t2m_mean_c",
+      "full_1100x35": true,
+      "nonmissing": 38500,
+      "nunique": 37895,
+      "min": 9.256330490112305,
+      "max": 29.6628360748291
+    }
+  },
+  "core_metrics_full_scope": false,
+  "rank_rebuild_possible": false,
+  "disagreement_rebuild_possible": false,
+  "persistence_rebuild_possible": false,
+  "typology_rebuild_possible": false,
+  "reason": "Some pre-ranking physical-unit variables and ranking logic are available, but the complete three-metric city-year chain is not fully available.",
+  "scientific_boundary": "This audit establishes pipeline and data readiness only. It does not establish an uncertainty distribution and does not demonstrate observational/reanalysis-error robustness.",
+  "next_step": "Perform an external validation-evidence review for UTCI, daytime T2M, and nighttime T2M. Use those sources to define defensible low/central/high uncertainty scenarios and correlated perturbation rules before any simulation."
+}

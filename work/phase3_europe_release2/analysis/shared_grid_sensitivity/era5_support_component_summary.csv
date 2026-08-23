@@ -1,0 +1,5 @@
+overlap_threshold,components,singleton_components,cities_in_non_singleton_components,largest_component,median_component_size
+0.0,784,666,434,27,1.0
+0.25,951,848,252,7,1.0
+0.5,1017,943,157,3,1.0
+0.75,1053,1011,89,3,1.0

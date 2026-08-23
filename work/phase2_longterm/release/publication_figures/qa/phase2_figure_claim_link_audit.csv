@@ -1,0 +1,21 @@
+figure_id,claim_id,claim_exists
+Figure 1,C14,True
+Figure 1,C01,True
+Figure 2,C01,True
+Figure 2,C02,True
+Figure 2,C03,True
+Figure 3,C03,True
+Figure 3,C01,True
+Figure 3,C02,True
+Figure 4,C06,True
+Figure 4,C07,True
+Figure 4,C14,True
+Figure 5,C08,True
+Figure 5,C04,True
+Figure 5,C05,True
+Figure 5,C14,True
+Figure 6,C09,True
+Figure 6,C14,True
+Figure 7,C07,True
+Figure 7,C10,True
+Figure 7,C11,True

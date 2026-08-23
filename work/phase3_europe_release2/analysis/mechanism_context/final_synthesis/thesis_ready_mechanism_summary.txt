@@ -1,0 +1,60 @@
+MECHANISM / CONTEXT ANALYSIS — FROZEN SYNTHESIS
+
+Primary analysis
+----------------
+The strict-profile analysis comprised 87 study cities, of which 68 were
+STRICT_NIGHT_DOMINANT and 19 were STRICT_DAY_DOMINANT. Because the outcome
+and geographic predictors exhibited strong separation, the primary
+multivariable analysis used Firth bias-reduced logistic regression.
+
+In the primary model, which included log1p ocean-coast distance and elevation,
+greater ocean-coast distance was associated with lower odds of belonging to
+the STRICT_NIGHT_DOMINANT group (OR = 0.351,
+95% CI 0.176-0.700).
+Elevation showed a negative association but substantially weaker inferential
+support (OR per 100 m = 0.492,
+95% CI 0.231-1.045).
+
+Robustness
+----------
+The coast-distance association retained its negative direction across
+leave-one-city-out analyses, all leave-one-country-out analyses, all
+leave-one-subregion-out analyses, alternative continuous functional forms,
+broad Köppen-family adjustment, and linear latitude/longitude adjustment.
+After simultaneous latitude and longitude adjustment, the coast odds ratio
+remained 0.375
+(95% CI 0.161-
+0.874).
+
+Geographic qualification
+------------------------
+Geographic portability is not uniform. Excluding Southern Europe retained
+the negative coast-distance direction but attenuated the association and
+substantially reduced precision because most strict-profile cities were
+removed. The result is therefore not attributable to a single country, but
+should not be presented as proven region-independent transportability.
+
+Water-body semantics
+--------------------
+The ocean-coast variable intentionally differs from generic large-water-body
+proximity. A corrected external geographic diagnostic showed that apparent
+non-ocean NIGHT-dominant exceptions such as Caspian- and lake-adjacent cities
+were geographically coherent with major inland-water proximity. This is
+supportive contextual evidence only and does not establish a water-mediated
+causal mechanism.
+
+Interpretation boundary
+-----------------------
+The combined evidence supports a robust observational association between
+persistent NIGHT-dominant cross-metric disagreement and maritime proximity.
+It does not demonstrate that coastal proximity causes the disagreement
+pattern, nor does it establish a specific physical mechanism such as maritime
+thermal inertia, humidity, sea-breeze circulation, or reduced nocturnal
+cooling. Those mechanisms remain hypotheses requiring independent physical
+and meteorological evidence.
+
+STOP RULE
+---------
+No further explanatory covariates should be added to the strict 87-city model
+without a specific pre-stated scientific rationale. The mechanism/context
+analysis is frozen at this point.

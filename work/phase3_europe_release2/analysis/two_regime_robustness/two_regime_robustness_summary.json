@@ -1,0 +1,25 @@
+{
+  "release": "Europe Release 2",
+  "step": "08D",
+  "created_utc": "2026-08-23T00:16:53.550160+00:00",
+  "status": "PASS",
+  "interpretation_scope": "descriptive robustness; not causal",
+  "strict_night": 68,
+  "strict_day": 19,
+  "prespecified_features": [
+    "mean_night_tmin_mean_c",
+    "mean_night_tmin_p95_c",
+    "mean_nights_tmin_ge_20",
+    "mean_night_tmean_mean_c",
+    "mean_nights_tmean_ge_20",
+    "mean_t2m_p99_c",
+    "mean_t2m_max_c",
+    "mean_utci_p99_c",
+    "mean_hours_utci_ge_32"
+  ],
+  "bootstrap_replicates": 10000,
+  "bootstrap_features_ci_excluding_zero": 9,
+  "cities_direction_stable_at_least_75pct_definitions": 58,
+  "cities_ever_switching_to_opposite_direction": 0,
+  "geographically_adjusted_features_ci_excluding_zero": 7
+}

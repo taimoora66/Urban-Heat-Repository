@@ -1,0 +1,37 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F1",
+  "created_utc": "2026-08-23T08:45:39.860196+00:00",
+  "status": "PASS",
+  "overall_verdict": "FULL_GAP_STILL_EXCEEDS_VERIFIED_EVIDENCE",
+  "clause_verdicts": {
+    "G04": "VERIFIED_PARTIAL",
+    "G05": "VERIFIED_SUPPORTED",
+    "G06": "VERIFIED_SUPPORTED",
+    "G07": "VERIFIED_PARTIAL",
+    "G08": "VERIFIED_SUPPORTED",
+    "G09": "VERIFIED_PARTIAL"
+  },
+  "recommended_actions": {
+    "G04": "RUN_TARGETED_SHARED_GRID_ANALYSIS",
+    "G05": "KEEP_AFTER_METHOD_CITATION",
+    "G06": "KEEP_WITH_SCOPE_QUALIFICATION",
+    "G07": "MANUAL_VERIFY_FEATURE_ALTERNATIVES",
+    "G08": "KEEP_WITH_SCOPE_QUALIFICATION",
+    "G09": "REMOVE_OR_RUN_OBSERVATIONAL_ERROR_TEST"
+  },
+  "unresolved_clauses": [
+    "G04",
+    "G07",
+    "G09"
+  ],
+  "interpretation": {
+    "G04": "Shared ERA5 grid support can exist without having yet quantified its effect on rankings. Grid reuse and ranking uncertainty are separate claims.",
+    "G05": "A trajectory typology is not enough; reproducibility requires an explicit stability/re-derivation analysis.",
+    "G06": "Spatial dependence requires more than latitude/longitude or regional stratification.",
+    "G07": "Feature scaling is not the same as robustness to feature specification.",
+    "G08": "Geographic robustness is directly supported for the strict-profile contextual model.",
+    "G09": "Measurement/error language does not establish observational-error propagation."
+  },
+  "decision_rule": "Only VERIFIED_SUPPORTED clauses may be retained unchanged in the final gap. VERIFIED_PARTIAL clauses require method-specific narrowing or one targeted pre-specified analysis. NOT_VERIFIED/NOT_FOUND clauses must be removed unless tested."
+}

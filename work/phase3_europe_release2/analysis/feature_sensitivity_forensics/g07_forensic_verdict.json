@@ -1,0 +1,59 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2E2",
+  "created_utc": "2026-08-23T10:52:26.315547+00:00",
+  "status": "PASS",
+  "g07_status": "FUNDAMENTALLY_SPECIFICATION_SENSITIVE",
+  "classification": "NO_STRONG_CONDITIONAL_FEATURE_ROBUSTNESS",
+  "construct_preserving_specs": [
+    "S01",
+    "S05",
+    "S10",
+    "S11"
+  ],
+  "construct_changing_specs": [
+    "S02",
+    "S03",
+    "S04",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "construct_preserving_median_ari": 0.7556156537915327,
+  "construct_preserving_minimum_ari": 0.2099788592649382,
+  "construct_changing_median_ari": 0.5851635159005423,
+  "stable_core_share": 0.35363636363636364,
+  "boundary_sensitive_share": 0.035454545454545454,
+  "centroid_margin_spearman": 0.025796106267388482,
+  "centroid_margin_spearman_p": 0.39270088730343056,
+  "centroid_margin_supports_boundary_story": false,
+  "robust_scaler_small_cluster_n": 23,
+  "robust_scaler_small_cluster_share": 0.02090909090909091,
+  "robust_scaler_small_cluster_outlier_like": false,
+  "feature_family_separation_ranking": [
+    {
+      "family": "DISAGREEMENT",
+      "between_cluster_eta_squared": 0.7555052411811911
+    },
+    {
+      "family": "RANK_POSITION",
+      "between_cluster_eta_squared": 0.6843776427193761
+    },
+    {
+      "family": "TOP_DECILE_PERSISTENCE",
+      "between_cluster_eta_squared": 0.6450509615953393
+    },
+    {
+      "family": "RANK_VOLATILITY",
+      "between_cluster_eta_squared": 0.6189010179291455
+    },
+    {
+      "family": "TREND",
+      "between_cluster_eta_squared": 0.4466790519469064
+    }
+  ],
+  "scientific_interpretation": "Even mostly construct-preserving perturbations materially alter the partition or the stable-core share is too small to support a robust-core interpretation.",
+  "important_boundary": "High stability within a defined feature construct does not imply that construct-changing ablations such as trend-only should reproduce the same partition.",
+  "prohibited_claim": "The five clusters are unique, natural, or invariant to all feature definitions."
+}

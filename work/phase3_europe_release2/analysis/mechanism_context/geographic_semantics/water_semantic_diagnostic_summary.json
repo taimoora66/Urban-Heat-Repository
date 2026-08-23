@@ -1,0 +1,22 @@
+{
+  "release": "Europe Release 2",
+  "step": "09C4B",
+  "created_utc": "2026-08-23T02:48:16.986061+00:00",
+  "status": "PASS",
+  "major_inland_water_definition": "Natural Earth lake/reservoir polygon with geodesic area >= 100.0 km2",
+  "adjacency_definition": "shoreline distance <= 25.0 km",
+  "study_cities": 87,
+  "night": {
+    "n": 68,
+    "ocean_adjacent_25km": 66,
+    "major_inland_water_adjacent_25km": 2,
+    "adjacent_to_either": 67
+  },
+  "day": {
+    "n": 19,
+    "ocean_adjacent_25km": 0,
+    "major_inland_water_adjacent_25km": 1,
+    "adjacent_to_either": 1
+  },
+  "interpretation_guardrail": "This diagnostic distinguishes ocean proximity from proximity to major inland water bodies. It does not establish a thermal mechanism and does not replace the primary ocean-coast model."
+}

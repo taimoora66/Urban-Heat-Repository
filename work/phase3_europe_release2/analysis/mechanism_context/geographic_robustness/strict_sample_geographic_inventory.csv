@@ -1,0 +1,23 @@
+inventory_level,un_m49_subregion,country,cities,night,day
+subregion,Eastern Europe,,10,9,1
+subregion,Southern Europe,,60,49,11
+subregion,Study exception,,5,0,5
+subregion,Western Europe,,12,10,2
+country,Southern Europe,Albania,1,1,0
+country,Western Europe,Austria,1,0,1
+country,Western Europe,Belgium,2,2,0
+country,Southern Europe,Bosnia and Herzegovina,4,0,4
+country,Southern Europe,Croatia,1,1,0
+country,Western Europe,France,7,6,1
+country,Southern Europe,Greece,1,1,0
+country,Southern Europe,Italy,15,15,0
+country,Study exception,Kosovo,5,0,5
+country,Southern Europe,Malta,1,1,0
+country,Western Europe,Netherlands,1,1,0
+country,Southern Europe,North Macedonia,2,0,2
+country,Southern Europe,Portugal,4,4,0
+country,Eastern Europe,Russia,7,6,1
+country,Southern Europe,Serbia,5,0,5
+country,Southern Europe,Spain,26,26,0
+country,Western Europe,Switzerland,1,1,0
+country,Eastern Europe,Ukraine,3,3,0

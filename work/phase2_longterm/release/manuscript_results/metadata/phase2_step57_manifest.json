@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-08-22T08:30:37.525219+00:00",
+  "step": 57,
+  "status": "PASS",
+  "scientific_state": "READS_FROZEN_STEP56_CLAIMS",
+  "new_inference_performed": false,
+  "working_title": "Beyond a Single Heat Ranking: Longitudinal Stability and Persistent Disagreement Across Three Thermal Dimensions in 1,100 European Cities, 1991–2025",
+  "primary_research_question": "How stable are the relative heat classifications of European cities through time when heat is represented by atmospheric temperature, physiological thermal stress and nocturnal thermal burden?",
+  "core_outputs": {
+    "results_draft": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\manuscript_results\\text\\phase2_results_section_draft.md",
+    "main_results_table": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\manuscript_results\\tables\\phase2_main_results_table.csv",
+    "regional_table": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\manuscript_results\\tables\\phase2_regional_results_table.csv",
+    "city_case_table": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\manuscript_results\\tables\\phase2_city_case_table.csv",
+    "claim_evidence_matrix": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\manuscript_results\\evidence\\phase2_claim_evidence_matrix.csv",
+    "figure_registry": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\manuscript_results\\tables\\phase2_figure_registry.csv",
+    "website_copy": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\manuscript_results\\website\\phase2_website_scientific_copy.md"
+  },
+  "robustness": {
+    "minimum_window_rank_correlation": 0.4989446412498132,
+    "maximum_window_rank_correlation": 0.879724721375482,
+    "minimum_top20_overlap_percent": 40.0,
+    "maximum_top20_overlap_percent": 65.0
+  },
+  "headline_safe_city_examples": [
+    "Lleida",
+    "Gera",
+    "Cherkessk",
+    "Mineralnye Vody"
+  ]
+}

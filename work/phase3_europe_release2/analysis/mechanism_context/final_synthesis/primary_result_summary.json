@@ -1,0 +1,19 @@
+{
+  "sample_n": 87,
+  "night_n": 68,
+  "day_n": 19,
+  "estimator": "Firth bias-reduced logistic regression",
+  "model": "NIGHT vs DAY ~ log1p(distance_to_ocean_coast_km) + elevation_m/100",
+  "coast": {
+    "beta": -1.0460888906679997,
+    "odds_ratio": 0.3513090738597638,
+    "ci_low_or": 0.1763806884636037,
+    "ci_high_or": 0.699725499720296
+  },
+  "elevation": {
+    "beta_per_100m": -0.7098148618245746,
+    "odds_ratio_per_100m": 0.4917352279969951,
+    "ci_low_or": 0.2314096534206601,
+    "ci_high_or": 1.044915503216724
+  }
+}

@@ -1,0 +1,1 @@
+City-level trends in UTCI P95, T2M P95 and nighttime Tmean P95 during 1991–2025. Positive trends are widespread across Europe, while magnitude and HAC-FDR significance vary geographically. Non-significant trends are retained rather than interpreted as evidence of no warming.

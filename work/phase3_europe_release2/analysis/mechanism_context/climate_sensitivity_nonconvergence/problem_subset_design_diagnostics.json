@@ -1,0 +1,21 @@
+{
+  "n_rows": 84,
+  "n_columns": 5,
+  "terms": [
+    "Intercept",
+    "log1p_coast_km",
+    "elevation_100m",
+    "koppen_family_B_vs_C",
+    "koppen_family_D_vs_C"
+  ],
+  "matrix_rank": 5,
+  "full_column_rank": true,
+  "singular_values": [
+    29.655411789550946,
+    8.211687058972318,
+    5.746816414463832,
+    3.461328843762934,
+    1.353755028912615
+  ],
+  "condition_number": 21.90603998226418
+}

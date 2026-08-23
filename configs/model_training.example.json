@@ -1,0 +1,19 @@
+{
+  "data": "work/processed/milan_model_table.parquet",
+  "target": "air_temperature_degC",
+  "features": [
+    "era5_land_t2m_degC",
+    "landsat_lst_degC",
+    "elevation_m",
+    "impervious_fraction",
+    "tree_fraction",
+    "building_height_m",
+    "sky_view_factor",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "models": ["mean_baseline", "ridge", "random_forest", "hist_gradient_boosting"],
+  "block_size_km": 2.0,
+  "spatial_splits": 5,
+  "random_state": 42
+}

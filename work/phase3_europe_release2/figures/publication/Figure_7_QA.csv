@@ -1,0 +1,7 @@
+test,observed,expected,pass
+window_rows,6,6,True
+top20_rows,6,6,True
+primary_coast_or,0.3513090738597638,0.3513090738597638,True
+loo_direction,True,True,True
+country_direction,True,True,True
+subregion_direction,True,True,True

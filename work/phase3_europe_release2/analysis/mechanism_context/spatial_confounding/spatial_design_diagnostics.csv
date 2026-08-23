@@ -1,0 +1,5 @@
+model,n,n_parameters,rank,full_column_rank,condition_number,max_nonintercept_vif,predictors
+M3_PRIMARY_REFIT,87,3,3,True,5.318411762381347,2.8525869066792326,log1p_coast_km + elevation_100m
+S1_LAT,87,4,4,True,5.77296086756223,3.188323898401292,log1p_coast_km + elevation_100m + latitude_z
+S2_LON,87,4,4,True,5.721505375654715,3.050353536954404,log1p_coast_km + elevation_100m + longitude_z
+S3_LAT_LON,87,5,5,True,5.798767721141363,3.2205967933836037,log1p_coast_km + elevation_100m + latitude_z + longitude_z

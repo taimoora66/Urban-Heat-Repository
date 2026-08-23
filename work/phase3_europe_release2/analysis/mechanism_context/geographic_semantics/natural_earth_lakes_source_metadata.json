@@ -1,0 +1,12 @@
+{
+  "dataset": "Natural Earth 1:10m Lakes + Reservoirs",
+  "base_version": "5.0.0",
+  "europe_supplement_version": "5.0.0",
+  "base_url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+  "europe_supplement_url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes_europe.zip",
+  "base_sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+  "europe_supplement_sha256": "c0b1f0da4dce6af3b27c49b3ed11a664d801ff3d140ca5b9814e7e85a35c1de1",
+  "license": "Natural Earth public domain",
+  "europe_supplement_note": "Natural Earth states that its European supplementary lake data derive primarily from the EC JRC Catchment Characterisation and Modelling (CCM) Database 2.1 and were generalized for small-scale cartographic use.",
+  "scientific_use_note": "Used here only for a coarse major-inland-water semantic diagnostic, not for fine-scale shoreline climatology."
+}

@@ -1,0 +1,5 @@
+coast_category,day_cities,night_cities,total_cities,night_share
+LE_10KM,0.0,63.0,63,1.0
+GT10_LE50KM,0.0,3.0,3,1.0
+GT50_LE150KM,8.0,0.0,8,0.0
+GT150KM,11.0,2.0,13,0.15384615384615385

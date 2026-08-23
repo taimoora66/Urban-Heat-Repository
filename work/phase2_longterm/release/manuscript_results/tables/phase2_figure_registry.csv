@@ -1,0 +1,9 @@
+figure,role,scientific_question,main_message,status,source_step
+Figure 1,Study design and spatial coverage,"What cities, years and thermal dimensions are included?","1,100 European urban centres were analysed across 35 JJA seasons using three complementary thermal dimensions.",MAIN PAPER,Study scope / master city data
+Figure 2,City trend maps,Where and how strongly have the three thermal dimensions changed?,"Positive trends are geographically widespread, but magnitude and statistical robustness vary.",MAIN PAPER,Step 44 / Step 50
+Figure 3,Regional heterogeneity,How does warming differ among European subregions?,"Regional ordering differs across UTCI, T2M and nighttime heat.",MAIN PAPER,Step 47
+Figure 4,Longitudinal rank mobility,Do cities maintain the same relative heat position through time?,City heat rankings are not temporally invariant.,CORE MAIN PAPER,Step 46 + Step 55
+Figure 5,Cross-dimensional disagreement and persistence,"Do atmospheric, physiological and nocturnal heat dimensions classify cities consistently?",Disagreement is episodic for many cities but persistent for a subset.,CORE MAIN PAPER,Step 45
+Figure 6,Thermal trajectory archetypes,Are recurring multidimensional city trajectories empirically detectable?,Moderately separated but reproducible empirical trajectory archetypes are detectable.,MAIN OR SUPPLEMENT,Step 48A / Step 48B
+Figure 7,Robustness and ranking sensitivity,Do city-level conclusions survive alternative time windows and influence tests?,"Trend direction is highly robust, whereas exact top-city membership is substantially more sensitive.",CORE MAIN PAPER,Step 55
+Supplementary city cases,Named city trajectories,What do contrasting multidimensional trajectories look like in individual cities?,Selected city cases illustrate distinct thermal trajectories without defining the continental result.,SUPPLEMENT / WEBSITE,Step 53 / Step 54

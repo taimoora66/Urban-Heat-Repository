@@ -1,0 +1,12 @@
+variable,category,night_cities,day_cities,total_cities,perfect_outcome_separation,sparse_total_lt5,sparse_either_outcome_lt2
+koppen_class,Csa,33.0,1.0,34,False,False,True
+koppen_class,Cfa,5.0,14.0,19,False,False,False
+koppen_class,Cfb,8.0,3.0,11,False,False,False
+koppen_class,BSk,10.0,0.0,10,True,False,True
+koppen_class,BSh,7.0,0.0,7,True,False,True
+koppen_class,BWh,3.0,0.0,3,True,True,True
+koppen_class,Dfa,1.0,1.0,2,False,True,True
+koppen_class,Csb,1.0,0.0,1,True,True,True
+koppen_family,C,47.0,18.0,65,False,False,False
+koppen_family,B,20.0,0.0,20,True,False,True
+koppen_family,D,1.0,1.0,2,False,True,True

@@ -1,0 +1,41 @@
+OPTION A — CURRENT FULL GAP
+---------------------------
+Previous studies have documented long-term European UTCI change and shown that assessments of urban heat can depend on the selected metric. However, the screened literature provides limited evidence on the long-term stability of annual relative classifications across a large, harmonised set of European urban centres. In particular, it remains unclear whether apparent city-level metric disagreement is persistent or episodic, how much ranking uncertainty is introduced by shared reanalysis grids and indicator choice, and whether multimetric trajectory types remain reproducible after accounting for spatial dependence, feature specification, geography and observational error.
+
+Use this version only if every clause is ultimately supported or verified.
+
+OPTION B — CONSERVATIVE GAP SUPPORTED BY THE CURRENT FROZEN PHASE-3 EVIDENCE
+----------------------------------------------------------------------------
+Previous studies have documented long-term European UTCI change and shown that assessments of urban heat can depend on the selected metric. However, the screened literature provides limited evidence on the long-term stability of annual relative classifications across a large, harmonised set of European urban centres. In particular, it remains unclear whether apparent city-level metric disagreement is persistent or episodic, how strongly relative classifications depend on indicator choice and geographic ranking context, and whether persistent disagreement patterns remain stable across reasonable geographic and modelling sensitivity analyses.
+
+WHY OPTION B IS SAFER
+---------------------
+It retains the strongest demonstrated contribution:
+- long-term annual relative classification stability;
+- persistent versus episodic disagreement;
+- indicator-choice sensitivity;
+- geographic ranking/context sensitivity;
+- geographic/model robustness of persistent disagreement structure.
+
+It does not automatically claim:
+- explicit shared-grid uncertainty quantification;
+- full spatial-dependence correction;
+- trajectory-type reproducibility;
+- feature-specification robustness;
+- observational-error propagation;
+
+unless those are separately verified in existing project outputs or tested
+with a targeted pre-specified analysis.
+
+NOVELTY BOUNDARY
+----------------
+Do not claim:
+- first European UTCI study;
+- first city ranking;
+- first multi-metric comparison;
+- first ERA5 validation;
+- first heat typology.
+
+The defensible novelty is the integrated longitudinal analysis of relative
+classification stability, disagreement persistence, metric/context sensitivity,
+and robustness structure across a large harmonised European urban sample.

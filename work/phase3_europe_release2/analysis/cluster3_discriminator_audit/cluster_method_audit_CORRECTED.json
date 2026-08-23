@@ -1,0 +1,69 @@
+{
+  "release": "Europe Release 2",
+  "audit_step": "08B1",
+  "created_utc": "2026-08-23T00:08:42.826182+00:00",
+  "status": "PASS",
+  "correction": "Step 08B's automatic recovery rule was overly conservative because raw_kmeans_cluster was not excluded as an identifier. The frozen Figure-6 centroid table contains 15 columns: 2 identifiers plus exactly 13 standardized centroid dimensions.",
+  "clustering_method": {
+    "algorithm": "K-means",
+    "k": 5,
+    "input_representation": "13 standardized retained original city-level evidence features",
+    "pca_role": "Visualization only; not used to assign clusters.",
+    "identifier_columns": [
+      "cluster_id",
+      "raw_kmeans_cluster"
+    ],
+    "exact_standardized_dimensions": [
+      "z_utci_trend",
+      "z_t2m_trend",
+      "z_night_trend",
+      "z_trend_crossmetric_range",
+      "z_high_disagreement_percent",
+      "z_mean_percentile_range",
+      "z_utci_mean_rank",
+      "z_night_mean_rank",
+      "z_utci_rank_sd",
+      "z_night_rank_sd",
+      "z_utci_top_decile_years",
+      "z_t2m_top_decile_years",
+      "z_night_top_decile_years"
+    ],
+    "human_readable_dimensions": {
+      "z_utci_trend": "UTCI long-term trend",
+      "z_t2m_trend": "T2M long-term trend",
+      "z_night_trend": "Nighttime-heat long-term trend",
+      "z_trend_crossmetric_range": "Cross-metric range in long-term trends",
+      "z_high_disagreement_percent": "Percentage/frequency of high cross-metric disagreement",
+      "z_mean_percentile_range": "Mean cross-metric percentile range",
+      "z_utci_mean_rank": "Mean European UTCI rank",
+      "z_night_mean_rank": "Mean European nighttime-heat rank",
+      "z_utci_rank_sd": "UTCI rank variability",
+      "z_night_rank_sd": "Nighttime-heat rank variability",
+      "z_utci_top_decile_years": "Years in UTCI European top decile",
+      "z_t2m_top_decile_years": "Years in T2M European top decile",
+      "z_night_top_decile_years": "Years in nighttime-heat European top decile"
+    }
+  },
+  "source_evidence": {
+    "publication_centroids": "work\\phase2_longterm\\publication\\source_tables\\fig06_centroids.parquet",
+    "visual_centroids": "work\\phase2_longterm\\visual_products\\step50\\source_tables\\fig06_centroids.parquet",
+    "tables_identical": true
+  },
+  "interpretation_warning": "Cluster IDs are statistical identifiers, not natural, causal, hazard, or vulnerability classes. Cross-metric disagreement features are themselves part of the clustering representation, so Cluster 3 cannot be used as independent validation of persistent metric disagreement.",
+  "qa_checks": {
+    "centroid_publication_rows_5": true,
+    "centroid_visual_rows_5": true,
+    "centroid_tables_identical": true,
+    "identifier_columns_present": true,
+    "exactly_13_dimensions_recovered": true,
+    "all_dimensions_standardized_z": true,
+    "cluster_ids_1_to_5": true,
+    "assignment_rows_1100": true,
+    "cluster_counts_preserved": true,
+    "no_reclustering": true,
+    "no_feature_reselection": true,
+    "no_composite_score": true,
+    "no_trend_refitting": true,
+    "no_rank_recomputation": true
+  }
+}

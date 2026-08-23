@@ -1,0 +1,47 @@
+{
+  "release": "Europe Release 2",
+  "step": "09C5A",
+  "created_utc": "2026-08-23T02:59:30.052164+00:00",
+  "status": "PASS",
+  "problem_scenario": "EXCLUDE_MAJOR_INLAND_WATER_ONLY_CASES",
+  "problem_model": "M4_KOPPEN_FAMILY",
+  "sample": {
+    "n": 84,
+    "night": 66,
+    "day": 18
+  },
+  "design": {
+    "full_column_rank": true,
+    "condition_number": 21.90603998226418
+  },
+  "complete_linear_separation_detected": true,
+  "ordinary_logistic": {
+    "success": false,
+    "converged": false,
+    "perfect_separation_warning": true,
+    "exception": "LinAlgError('Singular matrix')"
+  },
+  "adjusted_score_firth": {
+    "converged_with_extended_diagnostic": true,
+    "iterations": 1033,
+    "penalized_loglik": -2.203654003058154
+  },
+  "independent_optimizer": {
+    "any_success": true,
+    "best_penalized_loglik": -2.203654003058153
+  },
+  "solver_agreement": {
+    "max_abs_parameter_difference": 1.1080038220256938e-08,
+    "penalized_loglik_difference": 8.881784197001252e-16,
+    "close_agreement": true
+  },
+  "classification": "COMPLETE_SEPARATION_BUT_FIRTH_ESTIMABLE",
+  "scientific_status": "ESTIMABLE_WITH_INDEPENDENT_SOLVER_CONFIRMATION",
+  "guardrails": [
+    "The failed 09C5 QA is not retroactively changed by this diagnostic.",
+    "The full 87-city climate-adjusted model remains separate from this sensitivity diagnosis.",
+    "No city was removed beyond the predefined major-inland-water-only sensitivity subset.",
+    "No predictors were deleted to improve convergence.",
+    "No causal interpretation is made."
+  ]
+}

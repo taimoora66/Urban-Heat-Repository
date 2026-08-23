@@ -1,0 +1,1 @@
+Robustness of city-level warming classifications and rankings. Rank correlations remain positive under alternative start years, whereas top-20 membership is substantially more sensitive. Selected city cases were additionally audited using estimator agreement, leave-one-year-out tests and HAC-FDR significance.

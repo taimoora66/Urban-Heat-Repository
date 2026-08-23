@@ -1,0 +1,7 @@
+clause_id,short_name,forensic_verdict,verified_method
+G04,shared_reanalysis_grid_uncertainty,VERIFIED_PARTIAL,Shared/duplicated reanalysis grid support detected; maximum observed duplication fraction among inspected cell-like fields was 1.000.
+G05,multimetric_trajectory_reproducibility,VERIFIED_SUPPORTED,Trajectory/cluster solution stability is explicitly evaluated under robustness/resampling/specification procedures.
+G06,spatial_dependence,VERIFIED_SUPPORTED,Explicit spatial-dependence analysis is documented in existing Phase-2 outputs.
+G07,feature_specification,VERIFIED_PARTIAL,Some specification/stability analysis exists.
+G08,geography,VERIFIED_SUPPORTED,"Leave-one-country-out, leave-one-subregion-out, and coordinate-adjusted Firth sensitivity analyses."
+G09,observational_error,VERIFIED_PARTIAL,Measurement/error concepts appear in existing outputs.

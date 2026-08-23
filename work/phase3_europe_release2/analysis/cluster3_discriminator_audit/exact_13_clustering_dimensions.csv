@@ -1,0 +1,14 @@
+order,standardized_dimension,interpretation
+1,z_utci_trend,UTCI long-term trend
+2,z_t2m_trend,T2M long-term trend
+3,z_night_trend,Nighttime-heat long-term trend
+4,z_trend_crossmetric_range,Cross-metric range in long-term trends
+5,z_high_disagreement_percent,Percentage/frequency of high cross-metric disagreement
+6,z_mean_percentile_range,Mean cross-metric percentile range
+7,z_utci_mean_rank,Mean European UTCI rank
+8,z_night_mean_rank,Mean European nighttime-heat rank
+9,z_utci_rank_sd,UTCI rank variability
+10,z_night_rank_sd,Nighttime-heat rank variability
+11,z_utci_top_decile_years,Years in UTCI European top decile
+12,z_t2m_top_decile_years,Years in T2M European top decile
+13,z_night_top_decile_years,Years in nighttime-heat European top decile

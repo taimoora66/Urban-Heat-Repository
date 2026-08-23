@@ -1,0 +1,11 @@
+test,observed,expected,pass
+city_rows,1100,1100,True
+unique_cities,1100,1100,True
+year_rows,35,35,True
+unique_years,35,35,True
+trend_model_resolved,1,1,True
+ever_plus_never_equals_total,1100,1100,True
+longest_run_not_greater_than_frequency,True,True,True
+figure_png_created,True,True,True
+figure_pdf_created,True,True,True
+figure_svg_created,True,True,True

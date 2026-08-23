@@ -1,0 +1,27 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2F3C",
+  "created_utc": "2026-08-23T12:41:30.094814+00:00",
+  "status": "PASS",
+  "g09_final_status": "CONDITIONALLY_ROBUST_WITH_DEPENDENCE_SENSITIVE_MEMBERSHIP",
+  "central_draws_examined": 1200,
+  "baseline_strict_n": 88,
+  "robust_core_all_1200_draws_n": 17,
+  "robust_core_all_1200_draws_share": 0.19318181818181818,
+  "baseline_cities_frequency_ge_095_n": 52,
+  "baseline_cities_frequency_ge_080_n": 74,
+  "baseline_fragile_frequency_lt_050_n": 3,
+  "frequent_nonbaseline_entrants_frequency_ge_050_n": 6,
+  "baseline_margin_vs_central_frequency_spearman": 0.897537375493762,
+  "baseline_margin_vs_central_frequency_p": 2.487096333374721e-32,
+  "s2_mechanism": {
+    "baseline_mean_frequency_independent": 0.8284659090909091,
+    "baseline_mean_frequency_positive_coupling": 0.8656818181818182,
+    "nonbaseline_mean_entry_frequency_independent": 0.08366106719367589,
+    "nonbaseline_mean_entry_frequency_positive_coupling": 0.015622529644268775,
+    "interpretation": "Persistent metric-specific offsets generate cross-metric separation when metric perturbations are independent. Perfect positive coupling largely shifts metrics together, reducing artificial widening of cross-metric percentile ranges."
+  },
+  "scientific_interpretation": "The baseline strict-persistent set contains a substantial uncertainty-robust core, while sensitivity is concentrated among cities closer to the 18-of-35 persistence boundary and under persistent metric-specific spatial offsets. The exact size and membership of the deterministic 88-city set are therefore conditional on the assumed cross-metric dependence structure.",
+  "claim_allowed": "A substantial core of persistent cross-metric disagreement survives central validation-informed uncertainty scenarios, but exact strict-set membership is dependence-sensitive.",
+  "claim_not_allowed": "All 88 cities are uncertainty-invariant, or the 88-city set represents a probabilistically calibrated truth set."
+}

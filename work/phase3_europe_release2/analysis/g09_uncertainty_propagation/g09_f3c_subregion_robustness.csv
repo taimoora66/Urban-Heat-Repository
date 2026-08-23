@@ -1,0 +1,6 @@
+un_m49_subregion,cities_total,baseline_strict_n,baseline_strict_mean_central_frequency,baseline_robust_core_n,baseline_fragile_n,nonbaseline_frequent_entrant_n,nonbaseline_any_entrant_n
+Eastern Europe,412,10,0.8929166666666667,1,0,1,334
+Northern Europe,194,0,,0,0,0,30
+Southern Europe,231,61,0.9144125683060108,15,2,4,74
+Study exception,6,5,0.9385,0,0,0,1
+Western Europe,257,12,0.8669444444444444,1,1,1,231

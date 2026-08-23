@@ -1,0 +1,16 @@
+FIGURE 06 — FROZEN
+Date: 2026-08-22
+
+File:
+work\phase2_longterm\release\publication_figures\rendered\figure06_city_typologies\Figure_06_city_typologies.png
+
+Scientific position:
+- Final typology: k = 5
+- 1,100 cities
+- 13 standardized retained features
+- PCA used for visualization only
+- Moderate cluster separation
+- High resampling stability
+- Cluster IDs are statistical identifiers
+- No substantive natural-class claim
+- No further cosmetic revision required before manuscript assembly

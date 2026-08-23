@@ -1,0 +1,19 @@
+{
+  "strict_sample_n": 87,
+  "night_n": 68,
+  "day_n": 19,
+  "minority_outcome_n": 19,
+  "guardrail_minor_outcome_per_parameter": 8,
+  "conservative_max_free_predictor_parameters": 2,
+  "koppen_subclass_levels_in_strict_sample": 8,
+  "koppen_subclass_dummy_parameters": 7,
+  "koppen_family_levels_in_strict_sample": 3,
+  "koppen_family_dummy_parameters": 2,
+  "two_continuous_predictors_parameters": 2,
+  "subclass_plus_two_continuous_parameters": 9,
+  "family_plus_two_continuous_parameters": 4,
+  "subclass_has_perfect_separation": true,
+  "family_has_perfect_separation": true,
+  "subclass_has_sparse_cells": true,
+  "family_has_sparse_cells": true
+}

@@ -1,0 +1,64 @@
+﻿# ============================================================
+# ORBIDENSE - GitHub exclusions
+# ============================================================
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editors / operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs / temporary files
+*.log
+*.tmp
+*.temp
+
+# Frozen archives and archival folders
+*.zip
+*.7z
+ORBIDENSE_RESEARCH_FREEZE_*/
+PROJECT_FILE_INVENTORY_*.csv
+
+# Large raw climate / geospatial data
+work/raw/
+work/phase2_longterm/raw/
+work/phase2_longterm/interim/
+
+# Phase-3 downloaded covariates
+work/phase3_europe_release2/covariates/**/raw/
+work/phase3_europe_release2/covariates/**/interim/
+
+# Large scientific source formats
+*.nc
+*.grib
+*.grb
+*.grib2
+*.tif
+*.tiff
+
+# Other raw data locations
+data/raw/
+data/downloads/
+
+# Old website/design checkpoints
+website_checkpoints/
+ORBIDENSE_Final_Visual_Update/
+ORBIDENSE_Final_Web_Implementation/
+ORBIDENSE_Final_Web_Redesign/
+ORBIDENSE_Prototype_Matched_Final_UI/
+
+# Build/cache folders
+dist/
+build/
+.cache/
+
+# Large extracted GSHHG source geometry
+work/phase3_europe_release2/covariates/coast_distance/gshhg_v2.3.7_high_L1/

@@ -1,0 +1,17 @@
+ROBUSTSCALER SENSITIVITY — QUALIFIED
+
+The RobustScaler alternative generated a markedly different K=5 partition.
+Diagnostic analysis showed that bounded top-decile persistence variables had
+small interquartile ranges relative to their full ranges, causing very large
+robust-scaled values and disproportionate contributions to Euclidean distance.
+K-means consequently isolated a small group of extreme-persistence cities.
+
+THESIS-SAFE WORDING
+-------------------
+"Robust scaling produced a substantially different clustering because several
+bounded persistence features were strongly amplified relative to their
+interquartile ranges, altering the Euclidean distance geometry. This result is
+reported as preprocessing sensitivity rather than interpreted as evidence that
+the baseline multidimensional structure is absent."
+
+Do not remove the result from the sensitivity analysis.

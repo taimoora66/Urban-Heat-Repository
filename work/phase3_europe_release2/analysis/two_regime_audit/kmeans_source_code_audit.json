@@ -1,0 +1,483 @@
+{
+  "script_matches": [
+    {
+      "path": "scripts\\phase2\\48A_diagnose_city_typology_structure.py",
+      "hits": [
+        {
+          "line": 8,
+          "snippet": "4: \n5: import numpy as np\n6: import pandas as pd\n7: \n8: from sklearn.preprocessing import StandardScaler\n9: from sklearn.decomposition import PCA\n10: from sklearn.cluster import KMeans\n11: from sklearn.metrics import (\n12:     silhouette_score,\n13:     calinski_harabasz_score,\n14:     davies_bouldin_score,\n15:     adjusted_rand_score,\n16: )\n17: from sklearn.neighbors import NearestNeighbors\n18: \n19: "
+        },
+        {
+          "line": 10,
+          "snippet": "6: import pandas as pd\n7: \n8: from sklearn.preprocessing import StandardScaler\n9: from sklearn.decomposition import PCA\n10: from sklearn.cluster import KMeans\n11: from sklearn.metrics import (\n12:     silhouette_score,\n13:     calinski_harabasz_score,\n14:     davies_bouldin_score,\n15:     adjusted_rand_score,\n16: )\n17: from sklearn.neighbors import NearestNeighbors\n18: \n19: \n20: # ============================================================\n21: # ORBIDENSE"
+        },
+        {
+          "line": 821,
+          "snippet": "817:         load_rank_features()\n818:     )\n819: \n820: \n821:     features = (\n822:         trend\n823:         .merge(\n824:             disagreement,\n825:             on=\"city_id\",\n826:             how=\"left\",\n827:             validate=\"one_to_one\",\n828:         )\n829:         .merge(\n830:             rank,\n831:             on=\"city_id\",\n832:             how=\"left\","
+        },
+        {
+          "line": 1085,
+          "snippet": "1081:         dtype=float,\n1082:     )\n1083: \n1084: \n1085:     n_rows, n_features = (\n1086:         X.shape\n1087:     )\n1088: \n1089: \n1090:     sample_size = max(\n1091:         10,\n1092:         int(\n1093:             0.10\n1094:             *\n1095:             n_rows\n1096:         ),"
+        },
+        {
+          "line": 1363,
+          "snippet": "1359: \n1360: \n1361:     for k in K_VALUES:\n1362: \n1363:         model = KMeans(\n1364:             n_clusters=k,\n1365:             n_init=50,\n1366:             random_state=RANDOM_SEED,\n1367:         )\n1368: \n1369: \n1370:         labels = model.fit_predict(\n1371:             X\n1372:         )\n1373: \n1374: "
+        },
+        {
+          "line": 1491,
+          "snippet": "1487: \n1488: \n1489:     for k in K_VALUES:\n1490: \n1491:         reference_model = KMeans(\n1492:             n_clusters=k,\n1493:             n_init=50,\n1494:             random_state=RANDOM_SEED,\n1495:         )\n1496: \n1497: \n1498:         reference_labels = (\n1499:             reference_model.fit_predict(\n1500:                 X\n1501:             )\n1502:         )"
+        },
+        {
+          "line": 1527,
+          "snippet": "1523:                 ]\n1524:             )\n1525: \n1526: \n1527:             model = KMeans(\n1528:                 n_clusters=k,\n1529:                 n_init=25,\n1530:                 random_state=(\n1531:                     RANDOM_SEED\n1532:                     +\n1533:                     1000\n1534:                     *\n1535:                     k\n1536:                     +\n1537:                     repetition\n1538:                 ),"
+        },
+        {
+          "line": 1764,
+          "snippet": "1760:         \"BUILDING CITY-LEVEL TYPOLOGY FEATURES\"\n1761:     )\n1762: \n1763: \n1764:     features = (\n1765:         build_features()\n1766:     )\n1767: \n1768: \n1769:     proposed = [\n1770: \n1771:         column\n1772:         for column in candidate_features()\n1773:         if column in features.columns\n1774: \n1775:     ]"
+        },
+        {
+          "line": 1934,
+          "snippet": "1930:     # ========================================================\n1931:     # STANDARDIZATION\n1932:     # ========================================================\n1933: \n1934:     scaler = StandardScaler()\n1935: \n1936: \n1937:     X = scaler.fit_transform(\n1938:         features[\n1939:             retained\n1940:         ]\n1941:         .to_numpy(\n1942:             dtype=float\n1943:         )\n1944:     )\n1945: "
+        },
+        {
+          "line": 2650,
+          "snippet": "2646:                     retained\n2647:                 )\n2648:             ),\n2649: \n2650:         \"retained_features\":\n2651:             retained,\n2652: \n2653:         \"hopkins_repeats\":\n2654:             HOPKINS_REPEATS,\n2655: \n2656:         \"hopkins_mean\":\n2657:             hopkins_mean,\n2658: \n2659:         \"hopkins_median\":\n2660:             hopkins_median,\n2661: "
+        },
+        {
+          "line": 2755,
+          "snippet": "2751:                 len(\n2752:                     proposed\n2753:                 ),\n2754: \n2755:             \"retained_features\":\n2756:                 len(\n2757:                     retained\n2758:                 ),\n2759: \n2760:             \"best_silhouette_k\":\n2761:                 best_silhouette_k,\n2762: \n2763:             \"best_stability_k\":\n2764:                 best_stability_k,\n2765: \n2766:             \"structure_assessment\":"
+        }
+      ]
+    },
+    {
+      "path": "scripts\\phase2\\48B_construct_robust_city_typology.py",
+      "hits": [
+        {
+          "line": 8,
+          "snippet": "4: \n5: import numpy as np\n6: import pandas as pd\n7: \n8: from sklearn.preprocessing import StandardScaler\n9: from sklearn.decomposition import PCA\n10: from sklearn.cluster import (\n11:     KMeans,\n12:     AgglomerativeClustering,\n13: )\n14: from sklearn.mixture import GaussianMixture\n15: from sklearn.metrics import (\n16:     silhouette_score,\n17:     calinski_harabasz_score,\n18:     davies_bouldin_score,\n19:     adjusted_rand_score,"
+        },
+        {
+          "line": 11,
+          "snippet": "7: \n8: from sklearn.preprocessing import StandardScaler\n9: from sklearn.decomposition import PCA\n10: from sklearn.cluster import (\n11:     KMeans,\n12:     AgglomerativeClustering,\n13: )\n14: from sklearn.mixture import GaussianMixture\n15: from sklearn.metrics import (\n16:     silhouette_score,\n17:     calinski_harabasz_score,\n18:     davies_bouldin_score,\n19:     adjusted_rand_score,\n20: )\n21: \n22: "
+        },
+        {
+          "line": 265,
+          "snippet": "261:         )\n262: \n263: \n264:     retained = summary.get(\n265:         \"retained_features\",\n266:         []\n267:     )\n268: \n269: \n270:     if len(\n271:         retained\n272:     ) < 3:\n273: \n274:         raise RuntimeError(\n275:             \"Step 48A summary does not contain \"\n276:             \"a valid retained-feature set.\""
+        },
+        {
+          "line": 422,
+          "snippet": "418:         )\n419:     )\n420: \n421: \n422:     scaler = StandardScaler()\n423: \n424: \n425:     X_standardized = (\n426:         scaler.fit_transform(\n427:             raw\n428:         )\n429:     )\n430: \n431: \n432:     pca = PCA()\n433: "
+        },
+        {
+          "line": 549,
+          "snippet": "545:     X,\n546:     k,\n547: ):\n548: \n549:     reference = KMeans(\n550: \n551:         n_clusters=k,\n552: \n553:         n_init=100,\n554: \n555:         random_state=RANDOM_SEED,\n556: \n557:     )\n558: \n559: \n560:     reference_labels = ("
+        },
+        {
+          "line": 574,
+          "snippet": "570:     for repetition in range(\n571:         SEED_REPEATS\n572:     ):\n573: \n574:         model = KMeans(\n575: \n576:             n_clusters=k,\n577: \n578:             n_init=20,\n579: \n580:             random_state=(\n581:                 RANDOM_SEED\n582:                 +\n583:                 repetition\n584:                 +\n585:                 k * 1000"
+        },
+        {
+          "line": 672,
+          "snippet": "668:         )\n669:     )\n670: \n671: \n672:     reference = KMeans(\n673: \n674:         n_clusters=k,\n675: \n676:         n_init=100,\n677: \n678:         random_state=RANDOM_SEED,\n679: \n680:     )\n681: \n682: \n683:     reference_labels = ("
+        },
+        {
+          "line": 708,
+          "snippet": "704: \n705:         )\n706: \n707: \n708:         sample_model = KMeans(\n709: \n710:             n_clusters=k,\n711: \n712:             n_init=30,\n713: \n714:             random_state=(\n715:                 RANDOM_SEED\n716:                 +\n717:                 10000\n718:                 +\n719:                 k * 1000"
+        },
+        {
+          "line": 796,
+          "snippet": "792:     X,\n793:     k,\n794: ):\n795: \n796:     kmeans = KMeans(\n797: \n798:         n_clusters=k,\n799: \n800:         n_init=100,\n801: \n802:         random_state=RANDOM_SEED,\n803: \n804:     )\n805: \n806: \n807:     labels_kmeans = ("
+        },
+        {
+          "line": 807,
+          "snippet": "803: \n804:     )\n805: \n806: \n807:     labels_kmeans = (\n808:         kmeans.fit_predict(\n809:             X\n810:         )\n811:     )\n812: \n813: \n814:     ward = AgglomerativeClustering(\n815: \n816:         n_clusters=k,\n817: \n818:         linkage=\"ward\","
+        },
+        {
+          "line": 808,
+          "snippet": "804:     )\n805: \n806: \n807:     labels_kmeans = (\n808:         kmeans.fit_predict(\n809:             X\n810:         )\n811:     )\n812: \n813: \n814:     ward = AgglomerativeClustering(\n815: \n816:         n_clusters=k,\n817: \n818:         linkage=\"ward\",\n819: "
+        },
+        {
+          "line": 852,
+          "snippet": "848: \n849: \n850:     return {\n851: \n852:         \"kmeans_vs_ward_ari\":\n853:             float(\n854:                 adjusted_rand_score(\n855:                     labels_kmeans,\n856:                     labels_ward,\n857:                 )\n858:             ),\n859: \n860:         \"kmeans_vs_gmm_ari\":\n861:             float(\n862:                 adjusted_rand_score(\n863:                     labels_kmeans,"
+        },
+        {
+          "line": 855,
+          "snippet": "851: \n852:         \"kmeans_vs_ward_ari\":\n853:             float(\n854:                 adjusted_rand_score(\n855:                     labels_kmeans,\n856:                     labels_ward,\n857:                 )\n858:             ),\n859: \n860:         \"kmeans_vs_gmm_ari\":\n861:             float(\n862:                 adjusted_rand_score(\n863:                     labels_kmeans,\n864:                     labels_gmm,\n865:                 )\n866:             ),"
+        },
+        {
+          "line": 860,
+          "snippet": "856:                     labels_ward,\n857:                 )\n858:             ),\n859: \n860:         \"kmeans_vs_gmm_ari\":\n861:             float(\n862:                 adjusted_rand_score(\n863:                     labels_kmeans,\n864:                     labels_gmm,\n865:                 )\n866:             ),\n867: \n868:         \"ward_vs_gmm_ari\":\n869:             float(\n870:                 adjusted_rand_score(\n871:                     labels_ward,"
+        },
+        {
+          "line": 863,
+          "snippet": "859: \n860:         \"kmeans_vs_gmm_ari\":\n861:             float(\n862:                 adjusted_rand_score(\n863:                     labels_kmeans,\n864:                     labels_gmm,\n865:                 )\n866:             ),\n867: \n868:         \"ward_vs_gmm_ari\":\n869:             float(\n870:                 adjusted_rand_score(\n871:                     labels_ward,\n872:                     labels_gmm,\n873:                 )\n874:             ),"
+        },
+        {
+          "line": 925,
+          "snippet": "921:                 k\n922:             )\n923: \n924: \n925:             model = KMeans(\n926: \n927:                 n_clusters=k,\n928: \n929:                 n_init=100,\n930: \n931:                 random_state=RANDOM_SEED,\n932: \n933:             )\n934: \n935: \n936:             labels = model.fit_predict("
+        },
+        {
+          "line": 1062,
+          "snippet": "1058:         \"silhouette\",\n1059:         \"calinski_harabasz\",\n1060:         \"seed_mean_ari\",\n1061:         \"subsample_mean_ari\",\n1062:         \"kmeans_vs_ward_ari\",\n1063:         \"kmeans_vs_gmm_ari\",\n1064: \n1065:     ]\n1066: \n1067: \n1068:     lower_better = [\n1069: \n1070:         \"davies_bouldin\",\n1071:         \"gmm_bic\",\n1072: \n1073:     ]"
+        },
+        {
+          "line": 1063,
+          "snippet": "1059:         \"calinski_harabasz\",\n1060:         \"seed_mean_ari\",\n1061:         \"subsample_mean_ari\",\n1062:         \"kmeans_vs_ward_ari\",\n1063:         \"kmeans_vs_gmm_ari\",\n1064: \n1065:     ]\n1066: \n1067: \n1068:     lower_better = [\n1069: \n1070:         \"davies_bouldin\",\n1071:         \"gmm_bic\",\n1072: \n1073:     ]\n1074: "
+        },
+        {
+          "line": 1157,
+          "snippet": "1153:                 \"subsample_p10_ari\",\n1154:                 \"min\",\n1155:             ),\n1156: \n1157:             mean_kmeans_ward_ari=(\n1158:                 \"kmeans_vs_ward_ari\",\n1159:                 \"mean\",\n1160:             ),\n1161: \n1162:             mean_kmeans_gmm_ari=(\n1163:                 \"kmeans_vs_gmm_ari\",\n1164:                 \"mean\",\n1165:             ),\n1166: \n1167:             minimum_cluster_percent=(\n1168:                 \"minimum_cluster_percent\","
+        },
+        {
+          "line": 1158,
+          "snippet": "1154:                 \"min\",\n1155:             ),\n1156: \n1157:             mean_kmeans_ward_ari=(\n1158:                 \"kmeans_vs_ward_ari\",\n1159:                 \"mean\",\n1160:             ),\n1161: \n1162:             mean_kmeans_gmm_ari=(\n1163:                 \"kmeans_vs_gmm_ari\",\n1164:                 \"mean\",\n1165:             ),\n1166: \n1167:             minimum_cluster_percent=(\n1168:                 \"minimum_cluster_percent\",\n1169:                 \"min\","
+        },
+        {
+          "line": 1162,
+          "snippet": "1158:                 \"kmeans_vs_ward_ari\",\n1159:                 \"mean\",\n1160:             ),\n1161: \n1162:             mean_kmeans_gmm_ari=(\n1163:                 \"kmeans_vs_gmm_ari\",\n1164:                 \"mean\",\n1165:             ),\n1166: \n1167:             minimum_cluster_percent=(\n1168:                 \"minimum_cluster_percent\",\n1169:                 \"min\",\n1170:             ),\n1171: \n1172:         )\n1173:     )"
+        },
+        {
+          "line": 1163,
+          "snippet": "1159:                 \"mean\",\n1160:             ),\n1161: \n1162:             mean_kmeans_gmm_ari=(\n1163:                 \"kmeans_vs_gmm_ari\",\n1164:                 \"mean\",\n1165:             ),\n1166: \n1167:             minimum_cluster_percent=(\n1168:                 \"minimum_cluster_percent\",\n1169:                 \"min\",\n1170:             ),\n1171: \n1172:         )\n1173:     )\n1174: "
+        },
+        {
+          "line": 1207,
+          "snippet": "1203:     X,\n1204:     k,\n1205: ):\n1206: \n1207:     model = KMeans(\n1208: \n1209:         n_clusters=k,\n1210: \n1211:         n_init=200,\n1212: \n1213:         random_state=RANDOM_SEED,\n1214: \n1215:     )\n1216: \n1217: \n1218:     labels = model.fit_predict("
+        },
+        {
+          "line": 1615,
+          "snippet": "1611:     # ========================================================\n1612:     # LOAD\n1613:     # ========================================================\n1614: \n1615:     features = load_features(\n1616:         retained\n1617:     )\n1618: \n1619: \n1620:     # ========================================================\n1621:     # REPRESENTATIONS\n1622:     # ========================================================\n1623: \n1624:     (\n1625:         representations,\n1626:         scaler,"
+        },
+        {
+          "line": 1696,
+          "snippet": "1692:                 \"calinski_harabasz\",\n1693:                 \"seed_mean_ari\",\n1694:                 \"subsample_mean_ari\",\n1695:                 \"subsample_p10_ari\",\n1696:                 \"kmeans_vs_ward_ari\",\n1697:                 \"kmeans_vs_gmm_ari\",\n1698:                 \"gmm_bic\",\n1699:                 \"minimum_cluster_percent\",\n1700:                 \"diagnostic_rank_score\",\n1701:             ]\n1702:         ]\n1703:         .to_string(\n1704:             index=False\n1705:         )\n1706:     )\n1707: "
+        },
+        {
+          "line": 1697,
+          "snippet": "1693:                 \"seed_mean_ari\",\n1694:                 \"subsample_mean_ari\",\n1695:                 \"subsample_p10_ari\",\n1696:                 \"kmeans_vs_ward_ari\",\n1697:                 \"kmeans_vs_gmm_ari\",\n1698:                 \"gmm_bic\",\n1699:                 \"minimum_cluster_percent\",\n1700:                 \"diagnostic_rank_score\",\n1701:             ]\n1702:         ]\n1703:         .to_string(\n1704:             index=False\n1705:         )\n1706:     )\n1707: \n1708: "
+        },
+        {
+          "line": 1804,
+          "snippet": "1800:     ] = cluster_numbers\n1801: \n1802: \n1803:     assignments[\n1804:         \"raw_kmeans_cluster\"\n1805:     ] = raw_labels\n1806: \n1807: \n1808:     assignments[\n1809:         \"distance_to_centroid\"\n1810:     ] = centroid_distance\n1811: \n1812: \n1813:     assignments[\n1814:         \"assignment_margin\"\n1815:     ] = assignment_margin"
+        },
+        {
+          "line": 1893,
+          "snippet": "1889:                 int(\n1890:                     stable_id\n1891:                 ),\n1892: \n1893:             \"raw_kmeans_cluster\":\n1894:                 int(\n1895:                     raw_cluster\n1896:                 ),\n1897: \n1898:         }\n1899: \n1900: \n1901:         for feature_index, feature in enumerate(\n1902:             retained\n1903:         ):\n1904: "
+        },
+        {
+          "line": 2201,
+          "snippet": "2197:             ),\n2198: \n2199:         \"algorithms_tested\":\n2200:             [\n2201:                 \"KMeans\",\n2202:                 \"Ward hierarchical\",\n2203:                 \"Gaussian mixture\",\n2204:             ],\n2205: \n2206:         \"seed_repeats\":\n2207:             SEED_REPEATS,\n2208: \n2209:         \"subsample_repeats\":\n2210:             SUBSAMPLE_REPEATS,\n2211: \n2212:         \"subsample_fraction\":"
+        },
+        {
+          "line": 2221,
+          "snippet": "2217: \n2218:         \"final_representation\":\n2219:             \"standardized retained original features\",\n2220: \n2221:         \"retained_features\":\n2222:             retained,\n2223: \n2224:         \"pca90_components\":\n2225:             n_pcs,\n2226: \n2227:         \"final_silhouette\":\n2228:             final_diagnostics[\n2229:                 \"silhouette\"\n2230:             ],\n2231: \n2232:         \"final_calinski_harabasz\":"
+        }
+      ]
+    },
+    {
+      "path": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "hits": [
+        {
+          "line": 249,
+          "snippet": "245:     \"t2m_top_decile_years\",\n246:     \"night_top_decile_years\",\n247: \n248:     \"cluster_id\",\n249:     \"raw_kmeans_cluster\",\n250: \n251:     \"distance_to_centroid\",\n252:     \"assignment_margin\",\n253:     \"assignment_margin_percentile\",\n254:     \"low_assignment_confidence\",\n255: ]\n256: \n257: \n258: profile_required = [\n259:     \"cluster_id\",\n260:     \"cities\","
+        },
+        {
+          "line": 285,
+          "snippet": "281: \n282: \n283: centroid_required = [\n284:     \"cluster_id\",\n285:     \"raw_kmeans_cluster\",\n286: \n287:     \"z_utci_trend\",\n288:     \"z_t2m_trend\",\n289:     \"z_night_trend\",\n290: \n291:     \"z_trend_crossmetric_range\",\n292:     \"z_high_disagreement_percent\",\n293:     \"z_mean_percentile_range\",\n294: \n295:     \"z_utci_mean_rank\",\n296:     \"z_night_mean_rank\","
+        }
+      ]
+    },
+    {
+      "path": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "hits": [
+        {
+          "line": 170,
+          "snippet": "166: # =============================================================================\n167: \n168: EXPECTED_CITIES = 1100\n169: EXPECTED_CLUSTERS = 5\n170: EXPECTED_FEATURES = 13\n171: FINAL_K = 5\n172: \n173: CLUSTER_ORDER = [\n174:     1,\n175:     2,\n176:     3,\n177:     4,\n178:     5,\n179: ]\n180: \n181: FEATURE_ORDER = ["
+        },
+        {
+          "line": 510,
+          "snippet": "506:     ]\n507: )\n508: \n509: \n510: retained_features = list(\n511:     construction_summary[\n512:         \"retained_features\"\n513:     ]\n514: )\n515: \n516: \n517: final_silhouette = float(\n518:     construction_summary[\n519:         \"final_silhouette\"\n520:     ]\n521: )"
+        },
+        {
+          "line": 512,
+          "snippet": "508: \n509: \n510: retained_features = list(\n511:     construction_summary[\n512:         \"retained_features\"\n513:     ]\n514: )\n515: \n516: \n517: final_silhouette = float(\n518:     construction_summary[\n519:         \"final_silhouette\"\n520:     ]\n521: )\n522: \n523: "
+        },
+        {
+          "line": 586,
+          "snippet": "582: \n583: print(\n584:     \"RETAINED FEATURES:\",\n585:     len(\n586:         retained_features\n587:     )\n588: )\n589: \n590: print(\n591:     \"STRUCTURE ASSESSMENT:\",\n592:     structure_assessment\n593: )\n594: \n595: print(\n596:     \"SUBSTANTIVE LABELS FROZEN:\",\n597:     substantive_labels_frozen"
+        },
+        {
+          "line": 610,
+          "snippet": "606:     )\n607: \n608: \n609: if len(\n610:     retained_features\n611: ) != EXPECTED_FEATURES:\n612: \n613:     raise RuntimeError(\n614:         f\"Expected {EXPECTED_FEATURES} retained features.\"\n615:     )\n616: \n617: \n618: if substantive_labels_frozen:\n619: \n620:     raise RuntimeError(\n621:         \"Substantive labels are reported as frozen, but this rendering \""
+        },
+        {
+          "line": 1822,
+          "snippet": "1818: )\n1819: \n1820: \n1821: add_qa(\n1822:     \"retained_features\",\n1823:     len(\n1824:         retained_features\n1825:     ),\n1826:     EXPECTED_FEATURES,\n1827:     (\n1828:         len(\n1829:             retained_features\n1830:         )\n1831:         ==\n1832:         EXPECTED_FEATURES\n1833:     ),"
+        },
+        {
+          "line": 1824,
+          "snippet": "1820: \n1821: add_qa(\n1822:     \"retained_features\",\n1823:     len(\n1824:         retained_features\n1825:     ),\n1826:     EXPECTED_FEATURES,\n1827:     (\n1828:         len(\n1829:             retained_features\n1830:         )\n1831:         ==\n1832:         EXPECTED_FEATURES\n1833:     ),\n1834: )\n1835: "
+        },
+        {
+          "line": 1829,
+          "snippet": "1825:     ),\n1826:     EXPECTED_FEATURES,\n1827:     (\n1828:         len(\n1829:             retained_features\n1830:         )\n1831:         ==\n1832:         EXPECTED_FEATURES\n1833:     ),\n1834: )\n1835: \n1836: \n1837: add_qa(\n1838:     \"centroid_rows\",\n1839:     len(\n1840:         centroid_plot"
+        },
+        {
+          "line": 2036,
+          "snippet": "2032:         final_representation,\n2033: \n2034:     \"retained_feature_count\":\n2035:         len(\n2036:             retained_features\n2037:         ),\n2038: \n2039:     \"retained_features\":\n2040:         retained_features,\n2041: \n2042:     \"cluster_sizes\":\n2043:         {\n2044:             str(\n2045:                 int(\n2046:                     row.cluster_id\n2047:                 )"
+        },
+        {
+          "line": 2039,
+          "snippet": "2035:         len(\n2036:             retained_features\n2037:         ),\n2038: \n2039:     \"retained_features\":\n2040:         retained_features,\n2041: \n2042:     \"cluster_sizes\":\n2043:         {\n2044:             str(\n2045:                 int(\n2046:                     row.cluster_id\n2047:                 )\n2048:             ):\n2049:             int(\n2050:                 row.cities"
+        },
+        {
+          "line": 2040,
+          "snippet": "2036:             retained_features\n2037:         ),\n2038: \n2039:     \"retained_features\":\n2040:         retained_features,\n2041: \n2042:     \"cluster_sizes\":\n2043:         {\n2044:             str(\n2045:                 int(\n2046:                     row.cluster_id\n2047:                 )\n2048:             ):\n2049:             int(\n2050:                 row.cities\n2051:             )"
+        },
+        {
+          "line": 2219,
+          "snippet": "2215: \n2216: print(\n2217:     \"Features:\",\n2218:     len(\n2219:         retained_features\n2220:     )\n2221: )\n2222: \n2223: \n2224: print(\n2225:     \"\\nCLUSTER SIZES\"\n2226: )\n2227: \n2228: print(\n2229:     cluster_sizes.to_string(\n2230:         index=False"
+        }
+      ]
+    },
+    {
+      "path": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "hits": [
+        {
+          "line": 125,
+          "snippet": "121: \n122: # Cluster input-like thermal features available in typology validation.\n123: # We are not assuming these were all retained clustering inputs; this script\n124: # simply profiles the observable thermal variables present in the frozen table.\n125: PROFILE_FEATURES = [\n126:     \"mean_utci_mean_c\",\n127:     \"mean_utci_p95_c\",\n128:     \"mean_utci_p99_c\",\n129:     \"mean_utci_max_c\",\n130:     \"mean_hours_utci_ge_26\",\n131:     \"mean_hours_utci_ge_32\",\n132:     \"mean_hours_utci_ge_38\",\n133: \n134:     \"mean_t2m_mean_c\",\n135:     \"mean_t2m_p95_c\",\n136:     \"mean_t2m_p99_c\","
+        }
+      ]
+    },
+    {
+      "path": "scripts\\phase3\\europe_release2\\08B1_correct_cluster_method_audit.py",
+      "hits": [
+        {
+          "line": 12,
+          "snippet": "8: Correct the overly conservative feature-recovery rule used in Step 08B.\n9: \n10: The frozen Figure-6 centroid table contains:\n11: - cluster_id              : final display cluster identifier\n12: - raw_kmeans_cluster      : original K-means label identifier\n13: - 13 standardized centroid dimensions\n14: \n15: Therefore, if the two frozen centroid tables are identical and all columns\n16: other than those two identifiers are valid standardized dimensions, the\n17: 13-dimensional clustering representation can be recovered exactly from the\n18: frozen publication source.\n19: \n20: This does NOT rerun clustering.\n21: \"\"\"\n22: \n23: from __future__ import annotations"
+        },
+        {
+          "line": 96,
+          "snippet": "92: )\n93: \n94: IDENTIFIER_COLUMNS = [\n95:     \"cluster_id\",\n96:     \"raw_kmeans_cluster\",\n97: ]\n98: \n99: \n100: def main():\n101: \n102:     print(\"=\" * 100)\n103:     print(\"ORBIDENSE / HEAT MODELING\")\n104:     print(\"PHASE 3 \u2014 EUROPE RELEASE 2\")\n105:     print(\"STEP 08B1 \u2014 CORRECTED CLUSTER METHOD AUDIT\")\n106:     print(\"=\" * 100)\n107: "
+        },
+        {
+          "line": 484,
+          "snippet": "480: \n481:         \"correction\":\n482:             (\n483:                 \"Step 08B's automatic recovery rule was overly conservative \"\n484:                 \"because raw_kmeans_cluster was not excluded as an identifier. \"\n485:                 \"The frozen Figure-6 centroid table contains 15 columns: \"\n486:                 \"2 identifiers plus exactly 13 standardized centroid dimensions.\"\n487:             ),\n488: \n489:         \"clustering_method\":\n490:             {\n491:                 \"algorithm\":\n492:                     \"K-means\",\n493: \n494:                 \"k\":\n495:                     5,"
+        }
+      ]
+    },
+    {
+      "path": "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+      "hits": [
+        {
+          "line": 230,
+          "snippet": "226:     # Infer likely retained features conservatively from centroid table.\n227:     # We only call them \"exact retained features\" if a centroid source has\n228:     # exactly 5 rows and 13 numeric feature columns after excluding IDs/labels.\n229:     # ------------------------------------------------------------------\n230:     exact_retained_features = []\n231:     centroid_source = None\n232: \n233:     exclude_tokens = {\n234:         \"cluster_id\", \"cluster\", \"k\", \"n\", \"count\", \"size\",\n235:         \"pc1\", \"pc2\", \"pca1\", \"pca2\", \"label\"\n236:     }\n237: \n238:     for p in CANDIDATE_CENTROIDS:\n239:         if not p.exists():\n240:             continue\n241: "
+        },
+        {
+          "line": 252,
+          "snippet": "248:             and not c.lower().startswith(\"pc\")\n249:         ]\n250: \n251:         if len(x) == 5 and len(numeric_cols) == 13:\n252:             exact_retained_features = numeric_cols\n253:             centroid_source = str(p.relative_to(ROOT))\n254:             break\n255: \n256:     if exact_retained_features:\n257:         print(\"\\nEXACT RETAINED CLUSTERING FEATURES RECOVERED\")\n258:         print(\"-\" * 100)\n259:         for i, f in enumerate(exact_retained_features, 1):\n260:             print(f\"{i:2d}. {f}\")\n261:     else:\n262:         print(\"\\n[CAUTION] Exact 13-feature list was NOT unambiguously recoverable\")\n263:         print(\"from the candidate centroid tables using the strict audit rule.\")"
+        },
+        {
+          "line": 256,
+          "snippet": "252:             exact_retained_features = numeric_cols\n253:             centroid_source = str(p.relative_to(ROOT))\n254:             break\n255: \n256:     if exact_retained_features:\n257:         print(\"\\nEXACT RETAINED CLUSTERING FEATURES RECOVERED\")\n258:         print(\"-\" * 100)\n259:         for i, f in enumerate(exact_retained_features, 1):\n260:             print(f\"{i:2d}. {f}\")\n261:     else:\n262:         print(\"\\n[CAUTION] Exact 13-feature list was NOT unambiguously recoverable\")\n263:         print(\"from the candidate centroid tables using the strict audit rule.\")\n264:         print(\"The script will not guess the final retained feature list.\")\n265: \n266:     # ------------------------------------------------------------------\n267:     # Feature audit CSV"
+        },
+        {
+          "line": 259,
+          "snippet": "255: \n256:     if exact_retained_features:\n257:         print(\"\\nEXACT RETAINED CLUSTERING FEATURES RECOVERED\")\n258:         print(\"-\" * 100)\n259:         for i, f in enumerate(exact_retained_features, 1):\n260:             print(f\"{i:2d}. {f}\")\n261:     else:\n262:         print(\"\\n[CAUTION] Exact 13-feature list was NOT unambiguously recoverable\")\n263:         print(\"from the candidate centroid tables using the strict audit rule.\")\n264:         print(\"The script will not guess the final retained feature list.\")\n265: \n266:     # ------------------------------------------------------------------\n267:     # Feature audit CSV\n268:     # ------------------------------------------------------------------\n269:     all_validation_cols = list(valid.columns)\n270: "
+        },
+        {
+          "line": 284,
+          "snippet": "280:         feature_audit_rows.append({\n281:             \"column\": c,\n282:             \"dtype\": str(valid[c].dtype),\n283:             \"metadata_or_assignment_field\": c in metadata,\n284:             \"exact_retained_kmeans_feature\":\n285:                 c in exact_retained_features if exact_retained_features else False,\n286:         })\n287: \n288:     feature_audit = pd.DataFrame(feature_audit_rows)\n289:     feature_audit.to_csv(FEATURE_AUDIT_OUT, index=False)\n290: \n291:     # ------------------------------------------------------------------\n292:     # C. BUILD CLUSTER-3 COMPARISON POPULATION\n293:     # ------------------------------------------------------------------\n294:     print(\"\\nC. BUILDING CLUSTER-3 86-vs-35 COMPARISON\")\n295:     print(\"-\" * 100)"
+        },
+        {
+          "line": 285,
+          "snippet": "281:             \"column\": c,\n282:             \"dtype\": str(valid[c].dtype),\n283:             \"metadata_or_assignment_field\": c in metadata,\n284:             \"exact_retained_kmeans_feature\":\n285:                 c in exact_retained_features if exact_retained_features else False,\n286:         })\n287: \n288:     feature_audit = pd.DataFrame(feature_audit_rows)\n289:     feature_audit.to_csv(FEATURE_AUDIT_OUT, index=False)\n290: \n291:     # ------------------------------------------------------------------\n292:     # C. BUILD CLUSTER-3 COMPARISON POPULATION\n293:     # ------------------------------------------------------------------\n294:     print(\"\\nC. BUILDING CLUSTER-3 86-vs-35 COMPARISON\")\n295:     print(\"-\" * 100)\n296: "
+        },
+        {
+          "line": 356,
+          "snippet": "352:         \"dominant_direction\", \"dominant_disagreement_pair\",\n353:         \"low_assignment_confidence\",\n354:     }\n355: \n356:     numeric_features = [\n357:         c for c in c3.columns\n358:         if c not in id_exclusions\n359:         and pd.api.types.is_numeric_dtype(c3[c])\n360:     ]\n361: \n362:     effect_rows = []\n363: \n364:     mask = c3[\"strict_persistent_disagreement\"].astype(bool)\n365: \n366:     for feature in numeric_features:\n367: "
+        },
+        {
+          "line": 390,
+          "snippet": "386:                 float(pd.to_numeric(a, errors=\"coerce\").median()\n387:                       - pd.to_numeric(b, errors=\"coerce\").median()),\n388:             \"standardized_mean_difference\": pooled_smd(a, b),\n389:             \"rank_biserial_effect\": rank_biserial(a, b),\n390:             \"was_exact_kmeans_feature\":\n391:                 feature in exact_retained_features if exact_retained_features else False,\n392:         })\n393: \n394:     effects = pd.DataFrame(effect_rows)\n395:     effects[\"abs_smd\"] = effects[\"standardized_mean_difference\"].abs()\n396:     effects = effects.sort_values(\"abs_smd\", ascending=False)\n397: \n398:     effects.to_parquet(C3_COMPARISON_OUT, index=False)\n399: \n400:     print(\n401:         effects["
+        },
+        {
+          "line": 391,
+          "snippet": "387:                       - pd.to_numeric(b, errors=\"coerce\").median()),\n388:             \"standardized_mean_difference\": pooled_smd(a, b),\n389:             \"rank_biserial_effect\": rank_biserial(a, b),\n390:             \"was_exact_kmeans_feature\":\n391:                 feature in exact_retained_features if exact_retained_features else False,\n392:         })\n393: \n394:     effects = pd.DataFrame(effect_rows)\n395:     effects[\"abs_smd\"] = effects[\"standardized_mean_difference\"].abs()\n396:     effects = effects.sort_values(\"abs_smd\", ascending=False)\n397: \n398:     effects.to_parquet(C3_COMPARISON_OUT, index=False)\n399: \n400:     print(\n401:         effects[\n402:             ["
+        },
+        {
+          "line": 408,
+          "snippet": "404:                 \"strict_mean\",\n405:                 \"nonstrict_mean\",\n406:                 \"standardized_mean_difference\",\n407:                 \"rank_biserial_effect\",\n408:                 \"was_exact_kmeans_feature\",\n409:             ]\n410:         ]\n411:         .head(30)\n412:         .to_string(index=False)\n413:     )\n414: \n415:     # ------------------------------------------------------------------\n416:     # E. DIRECTIONALITY CROSSCLASS WITHIN CLUSTER 3\n417:     # ------------------------------------------------------------------\n418:     print(\"\\nE. CLUSTER-3 DIRECTIONALITY CROSS-CLASSIFICATION\")\n419:     print(\"-\" * 100)"
+        },
+        {
+          "line": 460,
+          "snippet": "456:         },\n457:         \"candidate_source_tables_found\": found_sources,\n458:         \"candidate_source_details\": source_details,\n459:         \"exact_retained_feature_list_recovered\":\n460:             bool(exact_retained_features),\n461:         \"centroid_source_if_recovered\": centroid_source,\n462:         \"exact_retained_features\": exact_retained_features,\n463:         \"warning\":\n464:             \"Do not claim any broader validation/profile variable was a K-means \"\n465:             \"input unless it appears in the exact retained feature list.\",\n466:     }\n467: \n468:     METHOD_AUDIT_OUT.write_text(\n469:         json.dumps(method_audit, indent=2),\n470:         encoding=\"utf-8\",\n471:     )"
+        },
+        {
+          "line": 462,
+          "snippet": "458:         \"candidate_source_details\": source_details,\n459:         \"exact_retained_feature_list_recovered\":\n460:             bool(exact_retained_features),\n461:         \"centroid_source_if_recovered\": centroid_source,\n462:         \"exact_retained_features\": exact_retained_features,\n463:         \"warning\":\n464:             \"Do not claim any broader validation/profile variable was a K-means \"\n465:             \"input unless it appears in the exact retained feature list.\",\n466:     }\n467: \n468:     METHOD_AUDIT_OUT.write_text(\n469:         json.dumps(method_audit, indent=2),\n470:         encoding=\"utf-8\",\n471:     )\n472: \n473:     # ------------------------------------------------------------------"
+        }
+      ]
+    },
+    {
+      "path": "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+      "hits": [
+        {
+          "line": 90,
+          "snippet": "86: )\n87: \n88: QA_DIR = P3 / \"qa\"\n89: \n90: SOURCE_AUDIT_OUT = OUT_DIR / \"kmeans_source_code_audit.json\"\n91: REGIME_CITY_OUT = OUT_DIR / \"two_regime_city_profiles.parquet\"\n92: REGIME_EFFECT_OUT = OUT_DIR / \"two_regime_effect_sizes.parquet\"\n93: REGIME_REGION_OUT = OUT_DIR / \"two_regime_geography_summary.parquet\"\n94: REGIME_CLUSTER_OUT = OUT_DIR / \"two_regime_cluster_summary.parquet\"\n95: REGIME_RANK_OUT = OUT_DIR / \"two_regime_rank_signature.parquet\"\n96: QA_OUT = QA_DIR / \"step08C_two_regime_audit_qa.json\"\n97: \n98: EXPECTED_CITIES = 1100\n99: EXPECTED_STRICT = 88\n100: \n101: # Candidate Phase-2 scripts likely to contain typology construction."
+        },
+        {
+          "line": 110,
+          "snippet": "106: \n107: SCRIPT_PATTERNS = [\n108:     \"*typolog*.py\",\n109:     \"*cluster*.py\",\n110:     \"*kmeans*.py\",\n111:     \"*phase2*.py\",\n112: ]\n113: \n114: # Variables for physical/thermal comparison.\n115: THERMAL_FEATURES = [\n116:     \"mean_utci_mean_c\",\n117:     \"mean_utci_p95_c\",\n118:     \"mean_utci_p99_c\",\n119:     \"mean_utci_max_c\",\n120:     \"mean_hours_utci_ge_26\",\n121:     \"mean_hours_utci_ge_32\","
+        },
+        {
+          "line": 115,
+          "snippet": "111:     \"*phase2*.py\",\n112: ]\n113: \n114: # Variables for physical/thermal comparison.\n115: THERMAL_FEATURES = [\n116:     \"mean_utci_mean_c\",\n117:     \"mean_utci_p95_c\",\n118:     \"mean_utci_p99_c\",\n119:     \"mean_utci_max_c\",\n120:     \"mean_hours_utci_ge_26\",\n121:     \"mean_hours_utci_ge_32\",\n122:     \"mean_hours_utci_ge_38\",\n123: \n124:     \"mean_t2m_mean_c\",\n125:     \"mean_t2m_p95_c\",\n126:     \"mean_t2m_p99_c\","
+        },
+        {
+          "line": 148,
+          "snippet": "144:     \"scope_latitude\",\n145:     \"scope_longitude\",\n146: ]\n147: \n148: RANK_FEATURES = [\n149:     \"mean_overall_metric_range_pp\",\n150:     \"UTCI_vs_T2M_mean_abs_pp\",\n151:     \"UTCI_vs_NIGHT_mean_abs_pp\",\n152:     \"T2M_vs_NIGHT_mean_abs_pp\",\n153:     \"UTCI_vs_T2M_mean_signed_pp\",\n154:     \"UTCI_vs_NIGHT_mean_signed_pp\",\n155:     \"T2M_vs_NIGHT_mean_signed_pp\",\n156: ]\n157: \n158: \n159: def pooled_smd(a, b):"
+        },
+        {
+          "line": 237,
+          "snippet": "233: \n234:     return rows\n235: \n236: \n237: def audit_kmeans_source():\n238:     \"\"\"\n239:     Search likely Phase-2 Python scripts and extract snippets surrounding:\n240:       KMeans, StandardScaler, feature lists, retained_features, etc.\n241:     We do not infer exact features unless explicit source code evidence exists.\n242:     \"\"\"\n243:     matches = []\n244:     seen = set()\n245: \n246:     keywords = [\n247:         \"KMeans\",\n248:         \"StandardScaler\","
+        },
+        {
+          "line": 240,
+          "snippet": "236: \n237: def audit_kmeans_source():\n238:     \"\"\"\n239:     Search likely Phase-2 Python scripts and extract snippets surrounding:\n240:       KMeans, StandardScaler, feature lists, retained_features, etc.\n241:     We do not infer exact features unless explicit source code evidence exists.\n242:     \"\"\"\n243:     matches = []\n244:     seen = set()\n245: \n246:     keywords = [\n247:         \"KMeans\",\n248:         \"StandardScaler\",\n249:         \"retained_features\",\n250:         \"feature_cols\",\n251:         \"features =\","
+        },
+        {
+          "line": 247,
+          "snippet": "243:     matches = []\n244:     seen = set()\n245: \n246:     keywords = [\n247:         \"KMeans\",\n248:         \"StandardScaler\",\n249:         \"retained_features\",\n250:         \"feature_cols\",\n251:         \"features =\",\n252:         \"cluster_features\",\n253:         \"n_clusters=5\",\n254:         \"n_clusters = 5\",\n255:     ]\n256: \n257:     feature_literal_candidates = []\n258: "
+        },
+        {
+          "line": 248,
+          "snippet": "244:     seen = set()\n245: \n246:     keywords = [\n247:         \"KMeans\",\n248:         \"StandardScaler\",\n249:         \"retained_features\",\n250:         \"feature_cols\",\n251:         \"features =\",\n252:         \"cluster_features\",\n253:         \"n_clusters=5\",\n254:         \"n_clusters = 5\",\n255:     ]\n256: \n257:     feature_literal_candidates = []\n258: \n259:     for root in SCRIPT_SEARCH_ROOTS:"
+        },
+        {
+          "line": 249,
+          "snippet": "245: \n246:     keywords = [\n247:         \"KMeans\",\n248:         \"StandardScaler\",\n249:         \"retained_features\",\n250:         \"feature_cols\",\n251:         \"features =\",\n252:         \"cluster_features\",\n253:         \"n_clusters=5\",\n254:         \"n_clusters = 5\",\n255:     ]\n256: \n257:     feature_literal_candidates = []\n258: \n259:     for root in SCRIPT_SEARCH_ROOTS:\n260:         if not root.exists():"
+        },
+        {
+          "line": 250,
+          "snippet": "246:     keywords = [\n247:         \"KMeans\",\n248:         \"StandardScaler\",\n249:         \"retained_features\",\n250:         \"feature_cols\",\n251:         \"features =\",\n252:         \"cluster_features\",\n253:         \"n_clusters=5\",\n254:         \"n_clusters = 5\",\n255:     ]\n256: \n257:     feature_literal_candidates = []\n258: \n259:     for root in SCRIPT_SEARCH_ROOTS:\n260:         if not root.exists():\n261:             continue"
+        },
+        {
+          "line": 251,
+          "snippet": "247:         \"KMeans\",\n248:         \"StandardScaler\",\n249:         \"retained_features\",\n250:         \"feature_cols\",\n251:         \"features =\",\n252:         \"cluster_features\",\n253:         \"n_clusters=5\",\n254:         \"n_clusters = 5\",\n255:     ]\n256: \n257:     feature_literal_candidates = []\n258: \n259:     for root in SCRIPT_SEARCH_ROOTS:\n260:         if not root.exists():\n261:             continue\n262: "
+        },
+        {
+          "line": 252,
+          "snippet": "248:         \"StandardScaler\",\n249:         \"retained_features\",\n250:         \"feature_cols\",\n251:         \"features =\",\n252:         \"cluster_features\",\n253:         \"n_clusters=5\",\n254:         \"n_clusters = 5\",\n255:     ]\n256: \n257:     feature_literal_candidates = []\n258: \n259:     for root in SCRIPT_SEARCH_ROOTS:\n260:         if not root.exists():\n261:             continue\n262: \n263:         for pattern in SCRIPT_PATTERNS:"
+        },
+        {
+          "line": 253,
+          "snippet": "249:         \"retained_features\",\n250:         \"feature_cols\",\n251:         \"features =\",\n252:         \"cluster_features\",\n253:         \"n_clusters=5\",\n254:         \"n_clusters = 5\",\n255:     ]\n256: \n257:     feature_literal_candidates = []\n258: \n259:     for root in SCRIPT_SEARCH_ROOTS:\n260:         if not root.exists():\n261:             continue\n262: \n263:         for pattern in SCRIPT_PATTERNS:\n264:             for p in root.rglob(pattern):"
+        },
+        {
+          "line": 254,
+          "snippet": "250:         \"feature_cols\",\n251:         \"features =\",\n252:         \"cluster_features\",\n253:         \"n_clusters=5\",\n254:         \"n_clusters = 5\",\n255:     ]\n256: \n257:     feature_literal_candidates = []\n258: \n259:     for root in SCRIPT_SEARCH_ROOTS:\n260:         if not root.exists():\n261:             continue\n262: \n263:         for pattern in SCRIPT_PATTERNS:\n264:             for p in root.rglob(pattern):\n265:                 if not p.is_file():"
+        },
+        {
+          "line": 305,
+          "snippet": "301:                         })\n302: \n303:                 # Extract obvious Python list assignments that might represent features.\n304:                 pattern = re.compile(\n305:                     r'(?P<name>[A-Za-z_][A-Za-z0-9_]*(?:features|feature_cols|retained_features)[A-Za-z0-9_]*)\\s*=\\s*\\[(?P<body>.*?)\\]',\n306:                     re.DOTALL | re.IGNORECASE,\n307:                 )\n308: \n309:                 for m in pattern.finditer(text):\n310:                     body = m.group(\"body\")\n311:                     strings = re.findall(r'[\"\\']([^\"\\']+)[\"\\']', body)\n312: \n313:                     if strings:\n314:                         feature_literal_candidates.append({\n315:                             \"path\": str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p),\n316:                             \"variable_name\": m.group(\"name\"),"
+        },
+        {
+          "line": 371,
+          "snippet": "367:     # ------------------------------------------------------------------\n368:     print(\"\\nA. K-MEANS SOURCE-CODE AUDIT\")\n369:     print(\"-\" * 100)\n370: \n371:     source_audit = audit_kmeans_source()\n372: \n373:     print(\n374:         f\"Candidate scripts with clustering-related code: \"\n375:         f\"{len(source_audit['script_matches'])}\"\n376:     )\n377: \n378:     print(\n379:         f\"Candidate explicit 13-feature lists found: \"\n380:         f\"{len(source_audit['exact_13_feature_candidates'])}\"\n381:     )\n382: "
+        },
+        {
+          "line": 538,
+          "snippet": "534:             \"STRICT_DAY_DOMINANT\",\n535:         ),\n536:     ]\n537: \n538:     analysis_features = (\n539:         THERMAL_FEATURES\n540:         + [\n541:             \"distance_to_centroid\",\n542:             \"assignment_margin\",\n543:             \"assignment_margin_percentile\",\n544:         ]\n545:     )\n546: \n547:     for comp_name, a, b in comparisons:\n548:         effect_rows.extend(\n549:             compare_groups("
+        },
+        {
+          "line": 763,
+          "snippet": "759:         \"source_audit_exact_13_feature_candidate_found\":\n760:             bool(source_audit[\"exact_13_feature_source_found\"]),\n761:         \"qa_checks\": {k: bool(v) for k,v in qa_checks.items()},\n762:         \"outputs\": {\n763:             \"kmeans_source_code_audit\":\n764:                 str(SOURCE_AUDIT_OUT.relative_to(ROOT)),\n765:             \"two_regime_city_profiles\":\n766:                 str(REGIME_CITY_OUT.relative_to(ROOT)),\n767:             \"two_regime_effect_sizes\":\n768:                 str(REGIME_EFFECT_OUT.relative_to(ROOT)),\n769:             \"two_regime_geography\":\n770:                 str(REGIME_REGION_OUT.relative_to(ROOT)),\n771:             \"two_regime_cluster_summary\":\n772:                 str(REGIME_CLUSTER_OUT.relative_to(ROOT)),\n773:             \"two_regime_rank_signature\":\n774:                 str(REGIME_RANK_OUT.relative_to(ROOT)),"
+        }
+      ]
+    }
+  ],
+  "feature_literal_candidates": [
+    {
+      "path": "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+      "variable_name": "PROFILE_FEATURES",
+      "features": [
+        "mean_utci_mean_c",
+        "mean_utci_p95_c",
+        "mean_utci_p99_c",
+        "mean_utci_max_c",
+        "mean_hours_utci_ge_26",
+        "mean_hours_utci_ge_32",
+        "mean_hours_utci_ge_38",
+        "mean_t2m_mean_c",
+        "mean_t2m_p95_c",
+        "mean_t2m_p99_c",
+        "mean_t2m_max_c",
+        "mean_hours_ge_25",
+        "mean_hours_ge_30",
+        "mean_hours_ge_35",
+        "mean_hours_ge_40",
+        "mean_night_tmean_mean_c",
+        "mean_night_tmean_p95_c",
+        "mean_night_tmean_p99_c",
+        "mean_night_tmin_mean_c",
+        "mean_night_tmin_p95_c",
+        "mean_nights_tmean_ge_20",
+        "mean_nights_tmean_ge_22",
+        "mean_nights_tmin_ge_20",
+        "mean_nights_tmin_ge_22"
+      ],
+      "n_features": 24
+    },
+    {
+      "path": "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+      "variable_name": "THERMAL_FEATURES",
+      "features": [
+        "mean_utci_mean_c",
+        "mean_utci_p95_c",
+        "mean_utci_p99_c",
+        "mean_utci_max_c",
+        "mean_hours_utci_ge_26",
+        "mean_hours_utci_ge_32",
+        "mean_hours_utci_ge_38",
+        "mean_t2m_mean_c",
+        "mean_t2m_p95_c",
+        "mean_t2m_p99_c",
+        "mean_t2m_max_c",
+        "mean_hours_ge_25",
+        "mean_hours_ge_30",
+        "mean_hours_ge_35",
+        "mean_hours_ge_40",
+        "mean_night_tmean_mean_c",
+        "mean_night_tmean_p95_c",
+        "mean_night_tmean_p99_c",
+        "mean_night_tmin_mean_c",
+        "mean_night_tmin_p95_c",
+        "mean_nights_tmean_ge_20",
+        "mean_nights_tmean_ge_22",
+        "mean_nights_tmin_ge_20",
+        "mean_nights_tmin_ge_22",
+        "population_2025",
+        "scope_latitude",
+        "scope_longitude"
+      ],
+      "n_features": 27
+    },
+    {
+      "path": "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+      "variable_name": "RANK_FEATURES",
+      "features": [
+        "mean_overall_metric_range_pp",
+        "UTCI_vs_T2M_mean_abs_pp",
+        "UTCI_vs_NIGHT_mean_abs_pp",
+        "T2M_vs_NIGHT_mean_abs_pp",
+        "UTCI_vs_T2M_mean_signed_pp",
+        "UTCI_vs_NIGHT_mean_signed_pp",
+        "T2M_vs_NIGHT_mean_signed_pp"
+      ],
+      "n_features": 7
+    }
+  ],
+  "exact_13_feature_candidates": [],
+  "exact_13_feature_source_found": false
+}

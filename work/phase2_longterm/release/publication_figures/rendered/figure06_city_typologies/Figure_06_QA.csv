@@ -1,0 +1,14 @@
+test,observed,expected,pass
+city_assignments,1100,1100,True
+unique_city_ids,1100,1100,True
+cluster_count,5,5,True
+selected_k,5,5,True
+retained_features,13,13,True
+centroid_rows,5,5,True
+pca_rows,1100,1100,True
+candidate_k_rows,7,7,True
+substantive_labels_not_frozen,False,False,True
+low_confidence_assignment_count,110,110,True
+figure_png_created,True,True,True
+figure_pdf_created,True,True,True
+figure_svg_created,True,True,True

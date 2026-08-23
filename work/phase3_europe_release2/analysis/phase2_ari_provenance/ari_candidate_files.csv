@@ -1,0 +1,222 @@
+path,suffix,matched_terms,size_bytes
+work\phase2_longterm\config\era5_heat_utci_schema.json,.json,ari,1095
+work\phase2_longterm\config\era5_t2m_schema.json,.json,ari,528
+work\phase2_longterm\config\phase2_full_study_protocol.json,.json,ari,4231
+work\phase2_longterm\metadata\era5_heat_utci_smoke_request.json,.json,ari,411
+work\phase2_longterm\metadata\era5_t2m_smoke_request.json,.json,ari,917
+work\phase2_longterm\metadata\phase2_input_audit.txt,.txt,ari,5502
+work\phase2_longterm\metadata\utci_full_download_log.json,.json,ari,84025
+work\phase2_longterm\validation\era5_arco_equivalence_summary.json,.json,ari,656
+work\phase2_longterm\validation\phase2_full_storage_estimate.json,.json,ari,1380
+work\phase2_longterm\validation\phase2_longterm_trend_summary.json,.json,ari,11566
+work\phase2_longterm\validation\phase2_regional_heterogeneity_summary.json,.json,bootstrap,8831
+work\phase2_longterm\validation\phase2_typology_construction_summary.json,.json,kmeans | pca,1447
+work\phase2_longterm\validation\phase2_typology_structure_summary.json,.json,ari | pca,2913
+work\phase2_longterm\validation\phase2_typology_validation_summary.json,.json,ari,1824
+work\phase2_longterm\validation\utci_smoke_validation.txt,.txt,ari,764
+work\phase2_longterm\visual_products\step54_55_city_results\tables\phase2_city_publication_results.csv,.csv,ari,417150
+work\phase2_longterm\visual_products\step50\captions\fig06_caption.txt,.txt,ari,1756
+work\phase2_longterm\visual_products\step50\captions\fig07_caption.txt,.txt,ari,1452
+work\phase2_longterm\visual_products\step50\metadata\subregion_trends_schema.json,.json,bootstrap,1929
+work\phase2_longterm\visual_products\step50\metadata\typology_centroids_schema.json,.json,kmeans,1052
+work\phase2_longterm\visual_products\step50\metadata\typology_clusters_schema.json,.json,kmeans,1643
+work\phase2_longterm\visual_products\step50\qa\step50D_figure03_qa.json,.json,bootstrap,5460
+work\phase2_longterm\visual_products\step50\qa\step50H_figure07_qa.json,.json,ari,7396
+work\phase2_longterm\visual_products\step50\source_tables\fig02_source.csv,.csv,ari,760085
+work\phase2_longterm\visual_products\step50\source_tables\fig03_source.csv,.csv,bootstrap,6201
+work\phase2_longterm\visual_products\step50\source_tables\fig05_source.csv,.csv,ari,1056724
+work\phase2_longterm\visual_products\step50\source_tables\fig06_representative_cities.csv,.csv,ari,5391
+work\phase2_longterm\visual_products\step50\source_tables\fig07_validation_summary.csv,.csv,ari,1107
+work\phase2_longterm\requests\full\t2m_full_manifest.json,.json,ari,478383
+work\phase2_longterm\requests\full\utci_full_manifest.json,.json,ari,483519
+work\phase2_longterm\requests\utci\pilot\utci_pilot_manifest.json,.json,ari,87159
+work\phase2_longterm\requests\t2m\pilot\t2m_pilot_manifest.json,.json,ari,120063
+work\phase2_longterm\release\publication_figures\phase2_final_publication_figure_registry.csv,.csv,ari,5987
+work\phase2_longterm\release\scientific_claim_freeze\phase2_final_paper_definition.json,.json,ari,896
+work\phase2_longterm\release\scientific_claim_freeze\phase2_final_scientific_claim_registry.csv,.csv,ari | resampling,5234
+work\phase2_longterm\release\publication_figures\captions\Figure_4_caption.txt,.txt,ari,299
+work\phase2_longterm\release\publication_figures\captions\Figure_6_caption.txt,.txt,ari,299
+work\phase2_longterm\release\publication_figures\captions\phase2_all_figure_captions.csv,.csv,ari,2178
+work\phase2_longterm\release\publication_figures\frozen\Figure_06_FROZEN.txt,.txt,resampling | pca,492
+work\phase2_longterm\release\publication_figures\main\main_paper_figure_plan.csv,.csv,ari,5987
+work\phase2_longterm\release\publication_figures\metadata\phase2_step58_source_reconciliation.json,.json,ari | pca,1476
+work\phase2_longterm\release\publication_figures\supplementary\supplementary_figure_plan.csv,.csv,pca,608
+work\phase2_longterm\release\publication_figures\rendered\figure04_rank_mobility\figure04_rank_mobility_source.csv,.csv,ari,176501
+work\phase2_longterm\release\publication_figures\rendered\figure04_rank_mobility\Figure_04_caption.txt,.txt,ari,874
+work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_city_persistence_source.csv,.csv,ari,61867
+work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_disagreement_persistence_source.csv,.csv,ari,44919
+work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_frequency_persistence_relationship_source.csv,.csv,ari,61867
+work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\Figure_05_caption.txt,.txt,ari,879
+work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\Figure_05_metadata.json,.json,ari,2978
+work\phase2_longterm\release\publication_figures\rendered\figure06_city_typologies\figure06_cluster_diagnostics_source.csv,.csv,ari,458
+work\phase2_longterm\release\publication_figures\rendered\figure06_city_typologies\figure06_pca_projection_source.csv,.csv,pca,57581
+work\phase2_longterm\release\publication_figures\rendered\figure06_city_typologies\Figure_06_caption.txt,.txt,adjusted rand | ari | resampling | pca,1083
+work\phase2_longterm\release\publication_figures\rendered\figure06_city_typologies\Figure_06_metadata.json,.json,mean_resampling_ari | resampling_ari | ari | resampling | pca,4446
+work\phase2_longterm\release\publication_figures\rendered\figure06_city_typologies\Figure_06_QA.csv,.csv,pca,444
+work\phase2_longterm\release\publication_figures\rendered\figure07_robustness\figure07_rank_stability_source.csv,.csv,ari,280
+work\phase2_longterm\release\publication_figures\rendered\figure07_robustness\figure07_top20_overlap_source.csv,.csv,ari,171
+work\phase2_longterm\release\publication_figures\rendered\figure07_robustness\figure07_top20_stability_source.csv,.csv,ari,200
+work\phase2_longterm\release\publication_figures\rendered\figure07_robustness\figure07_window_rank_source.csv,.csv,ari,251
+work\phase2_longterm\release\publication_figures\rendered\figure07_robustness\Figure_07_QA.csv,.csv,ari,386
+work\phase2_longterm\release\manuscript_results\evidence\phase2_claim_evidence_matrix.csv,.csv,ari | resampling,5691
+work\phase2_longterm\release\manuscript_results\metadata\phase2_paper_definition_frozen.json,.json,ari,896
+work\phase2_longterm\release\manuscript_results\tables\phase2_figure_registry.csv,.csv,ari,1898
+work\phase2_longterm\release\manuscript_results\text\phase2_results_section_draft.md,.md,ari | resampling,7049
+work\phase2_longterm\release\manuscript_results\website\phase2_website_scientific_copy.md,.md,ari,2285
+work\phase2_longterm\publication\captions\fig02_caption.txt,.txt,ari,1115
+work\phase2_longterm\publication\captions\fig03_caption.txt,.txt,bootstrap,806
+work\phase2_longterm\publication\captions\fig06_caption.txt,.txt,ari,853
+work\phase2_longterm\publication\captions\fig07_caption.txt,.txt,ari,979
+work\phase2_longterm\publication\qa\step51B_figure02_qa.json,.json,ari,3177
+work\phase2_longterm\publication\qa\step51C_figure03_qa.json,.json,bootstrap,6861
+work\phase2_longterm\publication\qa\step51F_figure06_qa.json,.json,ari,6971
+work\phase2_longterm\publication\qa\step51G_figure07_qa.json,.json,ari,1420
+scripts\analyse_europe_scope_v2_multimetric_heat_2024_jja.py,.py,ari,27359
+scripts\analyse_europe_scope_v2_utci_vs_t2m_2024_jja.py,.py,ari,18796
+scripts\build_city_utci_pilot.py,.py,ari,25584
+scripts\build_city_utci_visuals.py,.py,ari,10123
+scripts\build_europe_app_data.py,.py,ari,33230
+scripts\build_europe_city_air_temperature_2024_jja.py,.py,ari,28205
+scripts\build_europe_city_utci_2024_jja.py,.py,ari,12314
+scripts\build_europe_heat_observatory_2024.py,.py,ari,20997
+scripts\build_europe_scope_v2_city_air_temperature_2024_jja.py,.py,ari,29130
+scripts\build_europe_scope_v2_cross_metric_visual_products.py,.py,ari,33137
+scripts\build_europe_scope_v2_era5_requirements.py,.py,ari,21710
+scripts\build_europe_scope_v2_night_heat_2024_jja.py,.py,ari,28667
+scripts\build_pilot_manifest.py,.py,ari,3837
+scripts\build_world_heat_table.py,.py,ari,2528
+scripts\combine_era5_heat_month.py,.py,ari,2821
+scripts\create_demo_data.py,.py,ari | predict,1548
+scripts\diagnose_europe_era5_weight_coverage.py,.py,ari,11024
+scripts\download_europe_era5_air_temperature_2024_jja.py,.py,ari,14515
+scripts\download_europe_scope_v2_era5_supplements_2024_jja.py,.py,ari,15211
+scripts\download_europe_utci_2024_jja.py,.py,ari,9123
+scripts\europe_scope_un_m49.csv,.csv,ari,2296
+scripts\inspect_europe_era5_air_temperature_test.py,.py,ari,9140
+scripts\inspect_europe_utci_point.py,.py,ari,4800
+scripts\inspect_netcdf.py,.py,ari,333
+scripts\plan_europe_utci_requests.py,.py,ari,8507
+scripts\prepare_ghsl.py,.py,ari,1065
+scripts\prepare_ghsl_cities.py,.py,ari,5881
+scripts\qa_europe_city_results.py,.py,ari,5108
+scripts\qa_europe_era5_air_temperature_2024_jja.py,.py,ari,11722
+scripts\qa_europe_scope_v2_era5_complete_coverage_2024_jja.py,.py,ari,22751
+scripts\qa_europe_utci_batch.py,.py,ari,4083
+scripts\summarize_validation.py,.py,ari | predict,361
+scripts\test_era5_heat_timeseries_api.py,.py,ari,8643
+scripts\test_era5_heat_zarr.py,.py,ari,9319
+scripts\test_europe_era5_air_temperature_region.py,.py,ari,6226
+scripts\train_heat_models.py,.py,standardscaler | scaler | predict,2842
+scripts\phase2\06_smoke_test_era5_t2m.py,.py,ari,7013
+scripts\phase2\07_validate_era5_t2m_smoke_test.py,.py,ari,15760
+scripts\phase2\08_freeze_era5_t2m_schema.py,.py,ari,3875
+scripts\phase2\09_build_t2m_pilot_manifest.py,.py,ari,6673
+scripts\phase2\11_validate_t2m_pilot.py,.py,ari,23016
+scripts\phase2\12_smoke_test_utci.py,.py,ari,8177
+scripts\phase2\13_validate_and_freeze_utci_schema.py,.py,ari,18161
+scripts\phase2\14_test_utci_area_subset.py,.py,ari,20081
+scripts\phase2\15_test_utci_month_request.py,.py,ari,8927
+scripts\phase2\16_build_utci_pilot_manifest.py,.py,ari,8294
+scripts\phase2\18_validate_utci_pilot.py,.py,ari,41077
+scripts\phase2\19_diagnose_utci_pilot_nan_cells.py,.py,ari,25686
+scripts\phase2\20_diagnose_utci_city_hour_coverage.py,.py,ari,21932
+scripts\phase2\22_process_utci_pilot_city_hour.py,.py,ari,34195
+scripts\phase2\24_validate_t2m_pilot.py,.py,ari,27007
+scripts\phase2\25_process_t2m_pilot_city_hour.py,.py,ari,28233
+scripts\phase2\30_test_multimetric_robustness.py,.py,ari,35547
+scripts\phase2\31_freeze_full_study_protocol.py,.py,ari,18392
+scripts\phase2\32_build_full_acquisition_manifests.py,.py,ari,24405
+scripts\phase2\33_estimate_full_study_storage.py,.py,ari,18903
+scripts\phase2\34A_test_era5_arco_equivalence.py,.py,ari,17276
+scripts\phase2\34_download_full_t2m.py,.py,ari,18201
+scripts\phase2\35R_repair_missing_utci.py,.py,ari,17829
+scripts\phase2\35_download_full_utci.py,.py,ari,13914
+scripts\phase2\37_process_full_utci_city_hour.py,.py,ari,64990
+scripts\phase2\39_process_full_t2m_city_hour.py,.py,ari,35438
+scripts\phase2\41_process_full_night_heat.py,.py,ari,44209
+scripts\phase2\42_build_full_multimetric_panel.py,.py,ari,27640
+scripts\phase2\43_validate_analysis_ready_panel.py,.py,ari,30227
+scripts\phase2\44_estimate_longterm_heat_trends.py,.py,ari | predict,45689
+scripts\phase2\45_analyze_metric_divergence.py,.py,ari | predict,40917
+scripts\phase2\46_analyze_city_rank_mobility.py,.py,ari,40805
+scripts\phase2\47_analyze_regional_heterogeneity.py,.py,ari | bootstrap,33264
+scripts\phase2\48A_diagnose_city_typology_structure.py,.py,adjusted_rand_score | adjusted_rand | ari | kmeans | pca | standardscaler | scaler | fit_predict | predict,53769
+scripts\phase2\48B_construct_robust_city_typology.py,.py,adjusted_rand_score | adjusted_rand | ari | kmeans | pca | standardscaler | scaler | fit_predict | predict,45033
+scripts\phase2\49_validate_and_interpret_city_typology.py,.py,ari,52693
+scripts\phase2\50A_freeze_visualisation_spec.py,.py,ari,15826
+scripts\phase2\50B_build_europe_historical_trends.py,.py,ari,18843
+scripts\phase2\50D_build_regional_heterogeneity.py,.py,bootstrap,17295
+scripts\phase2\50E_build_metric_disagreement.py,.py,ari,19955
+scripts\phase2\50F_build_city_rank_mobility.py,.py,ari,35599
+scripts\phase2\50G_build_heat_typologies.py,.py,ari | kmeans,29419
+scripts\phase2\50H_build_typology_validation.py,.py,ari,38538
+scripts\phase2\52_analyze_city_thermal_trajectory_extremes.py,.py,ari,28266
+scripts\phase2\53_build_city_thermal_profiles.py,.py,ari,15037
+scripts\phase2\54_55_build_city_results_and_robustness.py,.py,ari,69009
+scripts\phase2\56_freeze_final_scientific_claims.py,.py,ari | resampling,27758
+scripts\phase2\57_build_manuscript_results_package.py,.py,ari | resampling,41535
+scripts\phase2\58_freeze_publication_figure_architecture.py,.py,ari | pca,41597
+scripts\phase2\59A_render_figure04_rank_mobility.py,.py,ari,34199
+scripts\phase2\59B_render_figure05_persistent_disagreement.py,.py,ari,34655
+scripts\phase2\59C_render_figure07_robustness.py,.py,ari,30515
+scripts\phase2\59D_render_figure06_city_typologies.py,.py,mean_resampling_ari | resampling_ari | ari | resampling | pca,39355
+scripts\web\01_build_web_data.py,.py,ari,27803
+scripts\web\05_build_visual_assets.py,.py,ari,3525
+scripts\web\06_qa_visual_update.py,.py,ari,2355
+scripts\phase3\europe_release2\03B_contextual_ranking_robustness.py,.py,ari,16271
+scripts\phase3\europe_release2\03_compute_contextual_rankings.py,.py,ari,28930
+scripts\phase3\europe_release2\04B_multi_axis_robustness_decomposition.py,.py,ari,19787
+scripts\phase3\europe_release2\05_build_city_evidence_profiles.py,.py,ari,37507
+scripts\phase3\europe_release2\06_disagreement_classification_robustness.py,.py,ari,21742
+scripts\phase3\europe_release2\07_decompose_metric_disagreement.py,.py,ari,31324
+scripts\phase3\europe_release2\08A_directionality_cluster3_audit.py,.py,ari,27758
+scripts\phase3\europe_release2\08B1_correct_cluster_method_audit.py,.py,ari | kmeans | pca,14455
+scripts\phase3\europe_release2\08B_cluster3_discriminator_and_cluster_method_audit.py,.py,ari | kmeans | pca,18137
+scripts\phase3\europe_release2\08C_two_regime_and_kmeans_source_audit.py,.py,ari | kmeans | standardscaler | scaler,23092
+scripts\phase3\europe_release2\08D_two_regime_robustness.py,.py,ari | bootstrap,16165
+scripts\phase3\europe_release2\09A_external_covariate_source_audit.py,.py,ari,18156
+scripts\phase3\europe_release2\09B01_corrected_covariate_content_matcher.py,.py,ari,15459
+scripts\phase3\europe_release2\09B0_strict_existing_covariate_content_audit.py,.py,ari,15747
+scripts\phase3\europe_release2\09B1A_copernicus_dem_acquisition_preflight.py,.py,ari,15764
+scripts\phase3\europe_release2\09B1B_test_copernicus_dem_access.py,.py,ari | resampling,19853
+scripts\phase3\europe_release2\09B1C_extract_all_city_elevations.py,.py,ari,20376
+scripts\phase3\europe_release2\09B1D_elevation_scientific_qa.py,.py,ari,14494
+scripts\phase3\europe_release2\09B2A_gshhg_coastline_preflight.py,.py,ari,14533
+scripts\phase3\europe_release2\09B2B1_correct_gshhg_validation.py,.py,ari,11218
+scripts\phase3\europe_release2\09B2B_download_validate_gshhg.py,.py,ari,20233
+scripts\phase3\europe_release2\09B2C_validate_coast_distance_known_cities.py,.py,ari,17019
+scripts\phase3\europe_release2\09B2D1_finalize_coast_distance_after_dtype_fix.py,.py,ari,13633
+scripts\phase3\europe_release2\09B2D_extract_all_city_coast_distances.py,.py,ari,25506
+scripts\phase3\europe_release2\09B2E_coast_distance_scientific_qa.py,.py,ari | bootstrap,19763
+scripts\phase3\europe_release2\09B3A_koppen_geiger_source_preflight.py,.py,ari,10508
+scripts\phase3\europe_release2\09B3B1_fix_figshare_download_and_validate.py,.py,ari,27095
+scripts\phase3\europe_release2\09B3B2_correct_koppen_crs_validation.py,.py,ari,16289
+scripts\phase3\europe_release2\09B3B_download_validate_koppen_geiger.py,.py,ari,24409
+scripts\phase3\europe_release2\09B3C1_audit_koppen_nodata_boundary_cases.py,.py,ari,27184
+scripts\phase3\europe_release2\09B3C2_finalize_koppen_city_land_classes.py,.py,ari,16825
+scripts\phase3\europe_release2\09B3C_assign_koppen_geiger_city_classes.py,.py,ari,27693
+scripts\phase3\europe_release2\09C1_pre_model_mechanism_audit.py,.py,ari | predict,30507
+scripts\phase3\europe_release2\09C2_separation_aware_context_models.py,.py,ari | predict,36830
+scripts\phase3\europe_release2\09C3_influence_geographic_semantic_robustness.py,.py,ari,36292
+scripts\phase3\europe_release2\09C4B_major_inland_water_semantic_diagnostic.py,.py,ari,30324
+scripts\phase3\europe_release2\09C4_coast_functional_form_robustness.py,.py,ari | predict,30117
+scripts\phase3\europe_release2\09C5A_diagnose_firth_nonconvergence.py,.py,ari | predict,34821
+scripts\phase3\europe_release2\09C5_koppen_family_penalized_sensitivity.py,.py,ari | predict,37418
+scripts\phase3\europe_release2\09C6_geographic_leave_region_country_out_robustness.py,.py,ari,42773
+scripts\phase3\europe_release2\09C7_spatial_coordinate_confounding_robustness.py,.py,ari | predict,37220
+scripts\phase3\europe_release2\09D_freeze_mechanism_evidence_synthesis.py,.py,ari | predict,35459
+scripts\phase3\europe_release2\09E_phase3_scientific_synthesis.py,.py,ari,28432
+scripts\phase3\europe_release2\09F1_forensic_verify_gap_evidence.py,.py,adjusted rand | ari | resampling | bootstrap | kmeans,53987
+scripts\phase3\europe_release2\09F2A1_fix_pair_join_and_rank_aliases.py,.py,ari | bootstrap,76543
+scripts\phase3\europe_release2\09F2A_shared_grid_support_and_ranking_sensitivity.py,.py,ari | bootstrap,70216
+scripts\phase3\europe_release2\09F2B_forensic_phase2_repro_spatial_feature_audit.py,.py,resampling_ari | adjusted rand | adjusted_rand | ari | resample | resampling | bootstrap | kmeans,43605
+scripts\phase3\europe_release2\09F2C1_correct_ari_value_extraction.py,.py,mean_resampling_ari | resampling_ari | adjusted_rand_score | adjusted rand | adjusted_rand | ari | resample | resampling | bootstrap | kmeans | pca | standardscaler | scaler | fit_predict | predict,38099
+scripts\phase3\europe_release2\09F2C_trace_phase2_resampling_ari_provenance.py,.py,mean_resampling_ari | resampling_ari | adjusted_rand_score | adjusted rand | adjusted_rand | ari | resample | resampling | bootstrap | kmeans | pca | standardscaler | scaler | fit_predict | predict,33182
+scripts\phase3\europe_release2\09F_gap_to_evidence_audit.py,.py,ari | resample | resampling | bootstrap,46705
+scripts\phase2\publication\51A_build_figure01.py,.py,ari,30748
+scripts\phase2\publication\51B_build_figure02.py,.py,ari,32926
+scripts\phase2\publication\51C_build_figure03.py,.py,ari | bootstrap,27905
+scripts\phase2\publication\51E_build_figure05.py,.py,ari,29541
+scripts\phase2\publication\51F_build_figure06.py,.py,ari | kmeans,43715
+scripts\phase2\publication\51G_build_figure07.py,.py,ari,29752
+scripts\phase2\publication\publication_style.py,.py,ari,6923

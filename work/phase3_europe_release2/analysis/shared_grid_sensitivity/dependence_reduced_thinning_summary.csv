@@ -1,0 +1,3 @@
+overlap_threshold,replicates,median_retained_cities,retained_cities_p025,retained_cities_p975,baseline_strict_persistent_share,median_strict_persistent_share,strict_share_p025,strict_share_p975,baseline_night_share_among_strict_regimes,median_night_share_among_strict_regimes,night_share_p025,night_share_p975
+0.25,500,967.0,964.0,971.0,0.08,0.08091286307053942,0.07950235716296088,0.08281573498964803,0.7816091954022989,0.7564102564102564,0.7532467532467533,0.759493670886076
+0.5,500,1019.0,1017.0,1020.0,0.08,0.07948969578017664,0.07941176470588235,0.07964601769911504,0.7816091954022989,0.7625,0.7625,0.7625

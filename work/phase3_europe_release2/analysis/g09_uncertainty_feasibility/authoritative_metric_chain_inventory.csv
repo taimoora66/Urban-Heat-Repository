@@ -1,0 +1,4 @@
+metric,column,exists_in_authoritative_panel,nonmissing,complete_38500,unique_values,min,mean,median,max,physical_unit,frozen_role,direct_source_exists
+UTCI,utci_p95_c,True,38500,True,37385,15.365323066711426,30.351468057769434,30.497448348999026,42.50875606536865,degC,annual UTCI P95 ranking metric,True
+T2M,t2m_p95_c,True,38500,True,38002,13.06587519645691,27.211313765847965,27.25831451416016,39.34771041870117,degC,annual daytime/all-JJA T2M P95 ranking metric,True
+NIGHT,night_tmean_p95_c,True,38500,True,37890,10.396170616149902,21.099723775747087,20.743876457214355,31.178327560424805,degC,annual local-civil-time nighttime Tmean P95 ranking metric,True

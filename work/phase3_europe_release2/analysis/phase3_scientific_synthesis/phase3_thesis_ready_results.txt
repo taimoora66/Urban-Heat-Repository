@@ -1,0 +1,66 @@
+PHASE 3 — SCIENTIFIC SYNTHESIS
+
+Across 1,100 study cities and 35 study years, sensitivity to metric choice
+and sensitivity to geographic ranking context emerged as related but distinct
+dimensions. At the 20-percentage-point threshold,
+22.9% of city-years were sensitive
+to metric choice and 71.4% were
+sensitive to geographic ranking context, while
+18.9% were sensitive on both axes.
+At the European level, the continuous association between these dimensions
+was weak (Spearman rho = 0.118),
+indicating that they should not be treated as interchangeable measures.
+
+A stricter persistence analysis identified 88 cities with
+persistent cross-metric disagreement. Of these, 87 could be assigned to the
+strict DAY- or NIGHT-dominant mechanism/context analysis:
+68 were NIGHT-dominant and 19 were DAY-dominant. The persistence
+pattern was not merely episodic: 22 strict persistent cities exhibited
+disagreement in all 35 study years.
+
+The clearest contextual distinction involved maritime proximity. In the
+primary Firth bias-reduced logistic model, greater log-transformed
+ocean-coast distance was associated with lower odds of STRICT_NIGHT_DOMINANT
+status (OR = 0.351,
+95% CI 0.176-
+0.700) after adjustment for elevation.
+The result was robust to influential-city removal, all leave-one-country-out
+analyses, alternative continuous coast-distance functional forms,
+broad Köppen-family adjustment, and simple latitude/longitude controls.
+After simultaneous latitude and longitude adjustment, the coast association
+remained OR = 0.375
+(95% CI 0.161-
+0.874).
+
+Geographic portability nevertheless requires qualification. Excluding
+Southern Europe retained the negative coast-distance direction but attenuated
+the estimate and substantially reduced precision because most strict-profile
+cities were removed. The result is therefore not attributable to any single
+country, but it should not be presented as universally region-independent.
+
+A corrected water-body semantic diagnostic further showed that
+68/68 NIGHT-dominant cities were within 25 km of either
+the ocean or a predefined major inland water body, compared with
+1/19 DAY-dominant cities. This finding provides a coherent
+geographic clue but is not an independent causal test.
+
+Elevation showed a negative association in the primary model
+(OR per 100 m = 0.492,
+95% CI 0.231-
+1.045), but its magnitude and interval
+support were substantially less stable across climate, geographic, and
+spatial sensitivity analyses. Elevation should therefore be treated as a
+secondary contextual correlate rather than a primary explanatory result.
+
+Overall, Phase 3 supports a robust observational conclusion: persistent
+NIGHT-dominant cross-metric disagreement is strongly associated with maritime
+proximity in the strict-profile study sample. The analysis does not establish
+that coastal proximity causes the disagreement pattern, nor does it identify
+sea-breeze circulation, humidity, maritime thermal inertia, or reduced
+nocturnal cooling as the demonstrated physical mechanism. Those remain
+hypotheses for subsequent physical investigation.
+
+PHASE-3 STOP RULE
+-----------------
+No additional explanatory covariates should be added to the strict-profile
+model without a new, pre-stated scientific question.

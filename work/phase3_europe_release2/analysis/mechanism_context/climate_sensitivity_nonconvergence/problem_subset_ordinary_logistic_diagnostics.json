@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "converged": false,
+  "perfect_separation_warning": true,
+  "exception": "LinAlgError('Singular matrix')"
+}

@@ -1,0 +1,32 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2F1A",
+  "created_utc": "2026-08-23T11:28:56.906382+00:00",
+  "status": "PASS",
+  "previous_09F2F1_feasibility": "PARTIAL_PROPAGATION_FEASIBLE",
+  "previous_false_negative_explanation": [
+    "Nighttime naming convention uses night_tmean_* rather than night_t2m_*.",
+    "Generic source selector chose mean variables although frozen annual rankings use P95."
+  ],
+  "authoritative_panel": "work\\phase2_longterm\\processed\\multimetric\\phase2_full_multimetric_city_year_1991_2025.parquet",
+  "authoritative_metric_mapping": {
+    "UTCI": "utci_p95_c",
+    "T2M": "t2m_p95_c",
+    "NIGHT": "night_tmean_p95_c"
+  },
+  "all_three_metrics_present": true,
+  "all_three_metrics_complete_38500": true,
+  "direct_annual_sources_exist": true,
+  "direct_columns_exist": true,
+  "direct_sources_match_integrated_panel": true,
+  "ranking_logic_traceable": true,
+  "disagreement_logic_traceable": true,
+  "persistence_logic_traceable": true,
+  "typology_logic_traceable": true,
+  "local_data_chain_status": "FULL_PHYSICAL_TO_TYPOLOGY_CHAIN_AVAILABLE",
+  "feasibility_classification": "SCENARIO_PROPAGATION_ONLY",
+  "g09_current_evidence_status": "NOT_YET_DEMONSTRATED",
+  "reason": "The authoritative 38,500-row multimetric panel contains the exact physical-unit P95 variables used by the frozen annual ranking design: UTCI P95, T2M P95, and local-civil-time nighttime Tmean P95. Downstream ranking, disagreement, persistence, and typology-feature logic are traceable. The remaining barrier is not local data availability but the absence of an externally validated joint uncertainty model. Therefore validation-informed scenario propagation is scientifically defensible now; full probabilistic Monte Carlo requires a separate evidence-based error/dependence model.",
+  "next_scientific_step": "Conduct an external validation-evidence review to define defensible UTCI P95, T2M P95, and nighttime Tmean P95 uncertainty scenarios, including spatial/temporal dependence. Then propagate those scenarios through the frozen annual ranking/disagreement/persistence chain.",
+  "scientific_boundary": "Full local reconstructability does not itself establish observational-error robustness. G09 remains un-demonstrated until uncertainty is propagated."
+}

@@ -1,0 +1,33 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2D2B",
+  "created_utc": "2026-08-23T09:51:08.429112+00:00",
+  "status": "PASS",
+  "authoritative_persistence_source": "work\\phase3_europe_release2\\analysis\\city_evidence_profiles\\city_disagreement_persistence.parquet",
+  "strict_persistent_source": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\strict_persistent_disagreement_cities.parquet",
+  "study_cities": 1100,
+  "strict_persistent_cities": 88,
+  "baseline_strict_persistent_share": 0.08,
+  "primary_outcome_definition": "Fraction of 1991-2025 study years in which the existing cross-metric percentile range is >=20 percentage points.",
+  "sensitivity_outcomes": [
+    "disagreement_share_ge_30pp",
+    "longest_disagreement_run_ge_20pp",
+    "mean_metric_percentile_range_pp"
+  ],
+  "g06_status": "SUPPORTED_WITH_QUALIFICATION",
+  "classification": "SPATIAL_AUTOCORRELATION_PRESENT_BUT_HEADLINE_CONCLUSIONS_ROBUST",
+  "primary_outcome": "disagreement_share_ge_20pp",
+  "primary_morans_i_all_positive": true,
+  "primary_morans_i_all_p_lt_0p05": true,
+  "primary_median_morans_i": 0.4225951414625291,
+  "maximum_strict_prevalence_median_shift": 0.0012588229320062982,
+  "strict_prevalence_practical_threshold": 0.01,
+  "headline_strict_prevalence_robust": true,
+  "maximum_primary_mean_median_shift": 0.0006095828725148911,
+  "primary_mean_practical_threshold": 0.02,
+  "primary_mean_robust": true,
+  "scientific_interpretation": "Cross-metric disagreement persistence is spatially structured, but spatial block resampling does not materially change either the headline strict-persistent prevalence or the average primary persistence outcome. G06 is therefore supported as a robustness finding, with the qualification that spatial dependence is present rather than eliminated.",
+  "allowed_thesis_claim": "Broader spatial autocorrelation was explicitly evaluated using multiple spatial-weight specifications and spatial block resampling; headline persistence conclusions were robust if the pre-specified practical robustness criteria were met.",
+  "prohibited_thesis_claim": "Spatial dependence was eliminated, fully controlled, or shown to be irrelevant.",
+  "relationship_to_g04": "G04 tested dependence arising specifically from shared ERA5 meteorological support. G06 tests broader geographic spatial autocorrelation of the resulting city-level persistence outcomes."
+}

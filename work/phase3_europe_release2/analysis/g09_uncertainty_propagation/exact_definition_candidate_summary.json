@@ -1,0 +1,2196 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2F3A1",
+  "created_utc": "2026-08-23T12:11:41.531048+00:00",
+  "status": "PASS",
+  "strict_file": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\strict_persistent_disagreement_cities.parquet",
+  "strict_unique_cities": 88,
+  "strict_file_columns": [
+    "city_id",
+    "city_name",
+    "country",
+    "un_m49_subregion",
+    "magnitude_threshold_pp",
+    "persistent_share_threshold",
+    "recurrent_share_threshold",
+    "disagreement_years",
+    "disagreement_share",
+    "longest_run",
+    "classification"
+  ],
+  "direct_definition_columns_in_strict_file": [
+    "magnitude_threshold_pp",
+    "persistent_share_threshold",
+    "recurrent_share_threshold",
+    "disagreement_years",
+    "disagreement_share",
+    "longest_run",
+    "classification"
+  ],
+  "exact_writer_scripts": [
+    "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+    "scripts\\phase3\\europe_release2\\07_decompose_metric_disagreement.py",
+    "scripts\\phase3\\europe_release2\\08A_directionality_cluster3_audit.py",
+    "scripts\\phase3\\europe_release2\\08B_cluster3_discriminator_and_cluster_method_audit.py",
+    "scripts\\phase3\\europe_release2\\08C_two_regime_and_kmeans_source_audit.py",
+    "scripts\\phase3\\europe_release2\\09E_phase3_scientific_synthesis.py",
+    "scripts\\phase3\\europe_release2\\09F2A1_fix_pair_join_and_rank_aliases.py",
+    "scripts\\phase3\\europe_release2\\09F2A_shared_grid_support_and_ranking_sensitivity.py",
+    "scripts\\phase3\\europe_release2\\09F2D1_fix_persistence_input_discovery.py",
+    "scripts\\phase3\\europe_release2\\09F2D2A_trace_persistence_source_and_definition.py",
+    "scripts\\phase3\\europe_release2\\09F2D2B_authoritative_spatial_dependence_analysis.py",
+    "scripts\\phase3\\europe_release2\\09F2D_spatial_dependence_diagnostic.py",
+    "scripts\\phase3\\europe_release2\\09F2F3A1_trace_exact_strict_persistence_definition.py",
+    "scripts\\phase3\\europe_release2\\09F2F3A_g09_baseline_reconstruction_and_engine_validation.py"
+  ],
+  "strict_script_hit_count": 982,
+  "persistence_script_hit_count": 474,
+  "ranking_script_hit_count": 517,
+  "top_persistence_candidate_tables": [
+    {
+      "path": "work\\phase3_europe_release2\\foundation\\city_crossmetric_evidence.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "persistent_disagreement_night_endpoint_rank_change | persistent_disagreement_t2m_endpoint_rank_change | persistent_disagreement_utci_endpoint_rank_change | persistent_disagreement_night_endpoint_absolute_rank_change | persistent_disagreement_t2m_endpoint_absolute_rank_change | persistent_disagreement_utci_endpoint_absolute_rank_change | persistent_disagreement_night_mean_rank | persistent_disagreement_t2m_mean_rank | persistent_disagreement_utci_mean_rank | persistent_disagreement_night_rank_sd | persistent_disagreement_t2m_rank_sd | persistent_disagreement_utci_rank_sd | persistent_disagreement_night_rank_range | persistent_disagreement_t2m_rank_range | persistent_disagreement_utci_rank_range | persistent_disagreement_night_mean_annual_absolute_rank_change | persistent_disagreement_t2m_mean_annual_absolute_rank_change | persistent_disagreement_utci_mean_annual_absolute_rank_change | persistent_disagreement_night_top_decile_years | persistent_disagreement_t2m_top_decile_years | persistent_disagreement_utci_top_decile_years | persistent_disagreement_night_longest_top_decile_run | persistent_disagreement_t2m_longest_top_decile_run | persistent_disagreement_utci_longest_top_decile_run | persistent_disagreement_night_mean_percentile | persistent_disagreement_t2m_mean_percentile | persistent_disagreement_utci_mean_percentile | persistent_disagreement_night_percentile_sd | persistent_disagreement_t2m_percentile_sd | persistent_disagreement_utci_percentile_sd | persistent_disagreement_night_percentile_range | persistent_disagreement_t2m_percentile_range | persistent_disagreement_utci_percentile_range | persistent_disagreement_endpoint_change_range_across_metrics | persistent_disagreement_rank_sd_range_across_metrics | persistent_disagreement_mean_rank_range_across_metrics | persistent_disagreement_top_decile_year_range_across_metrics | persistent_disagreement_figure_id",
+      "score": 430
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\city_evidence_profiles\\city_evidence_profiles.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "disagreement_years_ge_20pp | disagreement_share_ge_20pp | longest_disagreement_run_ge_20pp | disagreement_years_ge_30pp | disagreement_share_ge_30pp | longest_disagreement_run_ge_30pp | cross_metric_disagreement_persistence_class | persistent_class_20",
+      "score": 130
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\city_evidence_profiles\\city_disagreement_persistence.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "disagreement_years_ge_20pp | disagreement_share_ge_20pp | longest_disagreement_run_ge_20pp | disagreement_years_ge_30pp | disagreement_share_ge_30pp | longest_disagreement_run_ge_30pp | cross_metric_disagreement_persistence_class",
+      "score": 120
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_stability.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "n_persistent_specs | persistent_in_all_specs | persistent_in_no_specs | persistent_in_at_least_half_specs",
+      "score": 90
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\contextual_rankings_robustness\\persistent_contextual_reversals.parquet",
+      "rows": 6600,
+      "unique_cities": 1100.0,
+      "relevant_columns": "persistent_5plus_years | persistent_10plus_years | persistent_half_of_years",
+      "score": 80
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\directionality_cluster3_audit\\strict_vs_cluster3_crossclassification.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "strict_persistent_disagreement",
+      "score": 80
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\figure05_city_persistence_source.csv",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "longest_high_disagreement_run | high_disagreement_percent",
+      "score": 70
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\figure05_city_persistence_source.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "longest_high_disagreement_run | high_disagreement_percent",
+      "score": 70
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\figure05_disagreement_persistence_source.csv",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "longest_high_disagreement_run | high_disagreement_percent",
+      "score": 70
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\figure05_disagreement_persistence_source.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "longest_high_disagreement_run | high_disagreement_percent",
+      "score": 70
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\figure05_frequency_persistence_relationship_source.csv",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "high_disagreement_percent | longest_high_disagreement_run",
+      "score": 70
+    },
+    {
+      "path": "work\\phase2_longterm\\release\\publication_figures\\rendered\\figure05_persistent_disagreement\\figure05_frequency_persistence_relationship_source.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "high_disagreement_percent | longest_high_disagreement_run",
+      "score": 70
+    },
+    {
+      "path": "work\\phase2_longterm\\analysis\\divergence\\phase2_city_disagreement_persistence.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "high_disagreement_percent | longest_high_disagreement_run",
+      "score": 70
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\strict_persistent_disagreement_cities.parquet",
+      "rows": 88,
+      "unique_cities": 88.0,
+      "relevant_columns": "persistent_share_threshold",
+      "score": 70
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_decomposition\\strict_city_thermal_profiles.parquet",
+      "rows": 88,
+      "unique_cities": 88.0,
+      "relevant_columns": "strict_persistent_disagreement",
+      "score": 70
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "rows": 27500,
+      "unique_cities": 1100.0,
+      "relevant_columns": "persistent_share_threshold",
+      "score": 60
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\directionality_cluster3_audit\\city_directionality_profiles.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "strict_persistent_disagreement",
+      "score": 60
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_decomposition\\city_pairwise_disagreement_profiles.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "strict_persistent_disagreement",
+      "score": 60
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\multi_axis_sensitivity_robustness\\city_persistent_multi_axis_categories.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "persistent_class_20",
+      "score": 60
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\two_regime_audit\\two_regime_city_profiles.parquet",
+      "rows": 1100,
+      "unique_cities": 1100.0,
+      "relevant_columns": "strict_persistent_disagreement",
+      "score": 60
+    }
+  ],
+  "strict_threshold_source_lines": [
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "01446: # ============================================================"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "01448: # ============================================================"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "01520: ]"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "01530:"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "01532: # ============================================================"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "01534: # ============================================================"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "01620:         \"different thermal dimensions.\""
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "01630:     encoding=\"utf-8\","
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "01634: # ============================================================"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "01636: # ============================================================"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_utci_vs_t2m_2024_jja.py",
+      "source_line": "00998: # ============================================================"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_utci_vs_t2m_2024_jja.py",
+      "source_line": "01000: # ============================================================"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_utci_vs_t2m_2024_jja.py",
+      "source_line": "01020:"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_utci_vs_t2m_2024_jja.py",
+      "source_line": "01091: # ============================================================"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_utci_vs_t2m_2024_jja.py",
+      "source_line": "01093: # ============================================================"
+    },
+    {
+      "script": "scripts\\apply_europe_scope.py",
+      "source_line": "00330:     # -----------------------------------------------------"
+    },
+    {
+      "script": "scripts\\audit_europe_city_geographic_scope.py",
+      "source_line": "00710:     \"south_of_30\","
+    },
+    {
+      "script": "scripts\\audit_europe_city_geographic_scope.py",
+      "source_line": "00720:     output_columns"
+    },
+    {
+      "script": "scripts\\audit_europe_city_geographic_scope.py",
+      "source_line": "00728: # ============================================================"
+    },
+    {
+      "script": "scripts\\audit_europe_city_geographic_scope.py",
+      "source_line": "00730: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_city_utci_pilot.py",
+      "source_line": "00720:     ] = ("
+    },
+    {
+      "script": "scripts\\build_city_utci_pilot.py",
+      "source_line": "00723:         ] < 0.99"
+    },
+    {
+      "script": "scripts\\build_city_utci_pilot.py",
+      "source_line": "00730:"
+    },
+    {
+      "script": "scripts\\build_city_utci_pilot.py",
+      "source_line": "00930:     if len(hourly) != expected_rows:"
+    },
+    {
+      "script": "scripts\\build_city_utci_pilot.py",
+      "source_line": "00931:         raise RuntimeError("
+    },
+    {
+      "script": "scripts\\build_city_utci_visuals.py",
+      "source_line": "00397:     # ====================================================="
+    },
+    {
+      "script": "scripts\\build_city_utci_visuals.py",
+      "source_line": "00399:     # ====================================================="
+    },
+    {
+      "script": "scripts\\build_europe_city_air_temperature_2024_jja.py",
+      "source_line": "01520:         \"SUMMARY PARQUET:\""
+    },
+    {
+      "script": "scripts\\build_europe_city_utci_2024_jja.py",
+      "source_line": "00520:     # Save summary"
+    },
+    {
+      "script": "scripts\\build_europe_city_utci_2024_jja.py",
+      "source_line": "00530:         OUTPUT_CSV,"
+    },
+    {
+      "script": "scripts\\build_europe_city_utci_2024_jja.py",
+      "source_line": "00539:         \"\\nTOP 20 CITIES BY P95 UTCI\""
+    },
+    {
+      "script": "scripts\\build_europe_geographic_scope_v2.py",
+      "source_line": "00376: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_geographic_scope_v2.py",
+      "source_line": "00378: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_geographic_scope_v2.py",
+      "source_line": "00391: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_geographic_scope_v2.py",
+      "source_line": "00393: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_geographic_scope_v2.py",
+      "source_line": "00404: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_geographic_scope_v2.py",
+      "source_line": "00406: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_geographic_scope_v2.py",
+      "source_line": "00420:         ["
+    },
+    {
+      "script": "scripts\\build_europe_geographic_scope_v2.py",
+      "source_line": "00430:"
+    },
+    {
+      "script": "scripts\\build_europe_geographic_scope_v2.py",
+      "source_line": "00438: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_geographic_scope_v2.py",
+      "source_line": "00440: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_heat_observatory_2024.py",
+      "source_line": "01160: </div>"
+    },
+    {
+      "script": "scripts\\build_europe_heat_observatory_2024.py",
+      "source_line": "01163: </div>"
+    },
+    {
+      "script": "scripts\\build_europe_heat_observatory_2024.py",
+      "source_line": "01165: </body>"
+    },
+    {
+      "script": "scripts\\build_europe_heat_observatory_2024.py",
+      "source_line": "01167: </html>"
+    },
+    {
+      "script": "scripts\\build_europe_heat_observatory_2024.py",
+      "source_line": "01177: # ========================================================="
+    },
+    {
+      "script": "scripts\\build_europe_heat_observatory_2024.py",
+      "source_line": "01179: # ========================================================="
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_city_air_temperature_2024_jja.py",
+      "source_line": "01330:         )"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_cross_metric_visual_products.py",
+      "source_line": "00220:         return None"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_cross_metric_visual_products.py",
+      "source_line": "00230:     frame.to_csv("
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_cross_metric_visual_products.py",
+      "source_line": "01630:         ("
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_cross_metric_visual_products.py",
+      "source_line": "01653: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00487: if bad_weight_count > 0:"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00489:     raise RuntimeError("
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00494: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00496: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00586: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00588: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00730: )"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00744: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00746: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00828:         \"population_2025\","
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00830:         \"scope_longitude\","
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00844: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "00846: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "01071: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_era5_requirements.py",
+      "source_line": "01073: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "00451:         raise RuntimeError("
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "00465: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "00467: # ============================================================"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01191:         raise RuntimeError("
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01200:     # WRITE"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01201:     # --------------------------------------------------------"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01202:"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01203:     night.to_parquet("
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01204:         NIGHT_HOURLY_OUTPUT,"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01205:         index=False,"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01206:     )"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01207:"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01208:     daily.to_parquet("
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01209:         NIGHT_DAILY_OUTPUT,"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01220:         index=False,"
+    },
+    {
+      "script": "scripts\\build_europe_scope_v2_night_heat_2024_jja.py",
+      "source_line": "01230:     print(\"TOP 20 CITIES BY NIGHTTIME P95\")"
+    },
+    {
+      "script": "scripts\\build_release.py",
+      "source_line": "00019:           \"synthetic\":a.status==\"synthetic-demo\",\"files\":files,"
+    },
+    {
+      "script": "scripts\\build_release.py",
+      "source_line": "00020:           \"limitations\":[\"Synthetic releases are for software testing only.\" if a.status==\"synthetic-demo\" else \"Candidate outputs require scientific review before publication.\","
+    },
+    {
+      "script": "scripts\\build_world_heat_table.py",
+      "source_line": "00030: pts=gpd.GeoDataFrame(flat,geometry=gpd.points_from_xy(flat.lon,flat.lat),crs=4326)"
+    },
+    {
+      "script": "scripts\\build_world_heat_table.py",
+      "source_line": "00043: print(out.head(20).to_string(index=False)); print(\"WORLD TABLE COMPLETE:\",len(out),\"cities\")"
+    },
+    {
+      "script": "scripts\\consolidate_europe_utci_2024_jja.py",
+      "source_line": "00420:     # -----------------------------------------------------"
+    },
+    {
+      "script": "scripts\\consolidate_europe_utci_2024_jja.py",
+      "source_line": "00465:                         (x >= 38).sum()"
+    },
+    {
+      "script": "scripts\\create_demo_data.py",
+      "source_line": "00012: n=30"
+    },
+    {
+      "script": "scripts\\create_demo_data.py",
+      "source_line": "00017:     city[name]=30+shift+2*base+rng.normal(0,1.5,n)"
+    },
+    {
+      "script": "scripts\\create_demo_data.py",
+      "source_line": "00020: for model,noise in [(\"mean_baseline\",2.8),(\"ridge\",1.8),(\"random_forest\",1.4),(\"hist_gradient_boosting\",1.3)]:"
+    },
+    {
+      "script": "scripts\\create_demo_data.py",
+      "source_line": "00021:     obs=rng.normal(30,4,120); pred=obs+rng.normal(0,noise,120)"
+    },
+    {
+      "script": "scripts\\download_europe_era5_air_temperature_2024_jja.py",
+      "source_line": "00265: # ============================================================"
+    },
+    {
+      "script": "scripts\\download_europe_era5_air_temperature_2024_jja.py",
+      "source_line": "00267: # ============================================================"
+    },
+    {
+      "script": "scripts\\download_europe_scope_v2_era5_supplements_2024_jja.py",
+      "source_line": "00366: # ============================================================"
+    },
+    {
+      "script": "scripts\\download_europe_scope_v2_era5_supplements_2024_jja.py",
+      "source_line": "00368: # ============================================================"
+    },
+    {
+      "script": "scripts\\fix_observatory_utf8.py",
+      "source_line": "00013:     \"\\u00e2\\u20ac\\u201c\": \"\\u2013\",   # \u2013"
+    },
+    {
+      "script": "scripts\\fix_observatory_utf8.py",
+      "source_line": "00020:"
+    },
+    {
+      "script": "scripts\\plan_europe_utci_requests.py",
+      "source_line": "00305:"
+    },
+    {
+      "script": "scripts\\plan_europe_utci_requests.py",
+      "source_line": "00306:"
+    },
+    {
+      "script": "scripts\\plan_europe_utci_requests.py",
+      "source_line": "00307:     # -----------------------------------------------------"
+    },
+    {
+      "script": "scripts\\plan_europe_utci_requests.py",
+      "source_line": "00308:     # SAVE REQUEST PLAN"
+    },
+    {
+      "script": "scripts\\plan_europe_utci_requests.py",
+      "source_line": "00309:     # -----------------------------------------------------"
+    },
+    {
+      "script": "scripts\\plan_europe_utci_requests.py",
+      "source_line": "00320:     )"
+    },
+    {
+      "script": "scripts\\plan_europe_utci_requests.py",
+      "source_line": "00329:             \"Europe UTCI Summer 2024\","
+    },
+    {
+      "script": "scripts\\qa_europe_scope_v2_era5_complete_coverage_2024_jja.py",
+      "source_line": "01164: # ============================================================"
+    },
+    {
+      "script": "scripts\\qa_europe_scope_v2_era5_complete_coverage_2024_jja.py",
+      "source_line": "01166: # ============================================================"
+    },
+    {
+      "script": "scripts\\qa_europe_scope_v2_era5_complete_coverage_2024_jja.py",
+      "source_line": "01180: # ============================================================"
+    },
+    {
+      "script": "scripts\\qa_europe_scope_v2_era5_complete_coverage_2024_jja.py",
+      "source_line": "01182: # ============================================================"
+    },
+    {
+      "script": "scripts\\qa_europe_scope_v2_era5_complete_coverage_2024_jja.py",
+      "source_line": "01230:         ),"
+    },
+    {
+      "script": "scripts\\qa_europe_scope_v2_era5_complete_coverage_2024_jja.py",
+      "source_line": "01248: # ============================================================"
+    },
+    {
+      "script": "scripts\\qa_europe_scope_v2_era5_complete_coverage_2024_jja.py",
+      "source_line": "01250: # ============================================================"
+    },
+    {
+      "script": "scripts\\qa_europe_utci_batch.py",
+      "source_line": "00153:     print(\"\\n====================================\")"
+    },
+    {
+      "script": "scripts\\qa_europe_utci_batch.py",
+      "source_line": "00155:     print(\"====================================\")"
+    },
+    {
+      "script": "scripts\\qa_europe_utci_full.py",
+      "source_line": "00187:         (qa[\"missing\"] > 0).sum()"
+    },
+    {
+      "script": "scripts\\train_heat_models.py",
+      "source_line": "00030:     for name in cfg[\"models\"]:"
+    },
+    {
+      "script": "scripts\\train_heat_models.py",
+      "source_line": "00035:     tr=d[\"_summer\"]!=yr; te=d[\"_summer\"]==yr"
+    },
+    {
+      "script": "scripts\\train_heat_models.py",
+      "source_line": "00036:     if tr.sum()==0 or te.sum()==0: continue"
+    },
+    {
+      "script": "scripts\\phase2\\05_build_phase2_optimized_acquisition_plan.py",
+      "source_line": "00720:             \"region_id\","
+    },
+    {
+      "script": "scripts\\phase2\\05_build_phase2_optimized_acquisition_plan.py",
+      "source_line": "00730:     )"
+    },
+    {
+      "script": "scripts\\phase2\\11_validate_t2m_pilot.py",
+      "source_line": "01020:             \"overall_pass\""
+    },
+    {
+      "script": "scripts\\phase2\\13_validate_and_freeze_utci_schema.py",
+      "source_line": "01020:         \"\","
+    },
+    {
+      "script": "scripts\\phase2\\13_validate_and_freeze_utci_schema.py",
+      "source_line": "01030:"
+    },
+    {
+      "script": "scripts\\phase2\\14_test_utci_area_subset.py",
+      "source_line": "01130:"
+    },
+    {
+      "script": "scripts\\phase2\\18_validate_utci_pilot.py",
+      "source_line": "01551:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\18_validate_utci_pilot.py",
+      "source_line": "01575:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\18_validate_utci_pilot.py",
+      "source_line": "01577:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\18_validate_utci_pilot.py",
+      "source_line": "01815:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\18_validate_utci_pilot.py",
+      "source_line": "01817:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\19_diagnose_utci_pilot_nan_cells.py",
+      "source_line": "00872:         raise RuntimeError("
+    },
+    {
+      "script": "scripts\\phase2\\19_diagnose_utci_pilot_nan_cells.py",
+      "source_line": "00884:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\19_diagnose_utci_pilot_nan_cells.py",
+      "source_line": "00886:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\19_diagnose_utci_pilot_nan_cells.py",
+      "source_line": "01087:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\19_diagnose_utci_pilot_nan_cells.py",
+      "source_line": "01089:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\20_diagnose_utci_city_hour_coverage.py",
+      "source_line": "00886:     thresholds = ["
+    },
+    {
+      "script": "scripts\\phase2\\20_diagnose_utci_city_hour_coverage.py",
+      "source_line": "00930:                         .sum()"
+    },
+    {
+      "script": "scripts\\phase2\\20_diagnose_utci_city_hour_coverage.py",
+      "source_line": "00947:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\20_diagnose_utci_city_hour_coverage.py",
+      "source_line": "00949:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\22_process_utci_pilot_city_hour.py",
+      "source_line": "01820:             )"
+    },
+    {
+      "script": "scripts\\phase2\\22_process_utci_pilot_city_hour.py",
+      "source_line": "01830:         SUMMARY_OUTPUT,"
+    },
+    {
+      "script": "scripts\\phase2\\23_build_utci_pilot_city_year.py",
+      "source_line": "00791:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\23_build_utci_pilot_city_year.py",
+      "source_line": "00793:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\24_validate_t2m_pilot.py",
+      "source_line": "01077:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\24_validate_t2m_pilot.py",
+      "source_line": "01079:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\25_process_t2m_pilot_city_hour.py",
+      "source_line": "01420:         f\"t2m_city_hour_{year}_jja.parquet\""
+    },
+    {
+      "script": "scripts\\phase2\\25_process_t2m_pilot_city_hour.py",
+      "source_line": "01430:     summary = {"
+    },
+    {
+      "script": "scripts\\phase2\\26_build_t2m_pilot_city_year.py",
+      "source_line": "00620:"
+    },
+    {
+      "script": "scripts\\phase2\\26_build_t2m_pilot_city_year.py",
+      "source_line": "00630:     )"
+    },
+    {
+      "script": "scripts\\phase2\\26_build_t2m_pilot_city_year.py",
+      "source_line": "00655:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\26_build_t2m_pilot_city_year.py",
+      "source_line": "00657:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\27_build_night_heat_pilot.py",
+      "source_line": "00322:         raise RuntimeError("
+    },
+    {
+      "script": "scripts\\phase2\\27_build_night_heat_pilot.py",
+      "source_line": "00330:     )"
+    },
+    {
+      "script": "scripts\\phase2\\27_build_night_heat_pilot.py",
+      "source_line": "00342: # ============================================================"
+    },
+    {
+      "script": "scripts\\phase2\\27_build_night_heat_pilot.py",
+      "source_line": "00344: # ============================================================"
+    },
+    {
+      "script": "scripts\\phase2\\27_build_night_heat_pilot.py",
+      "source_line": "01116:         >="
+    },
+    {
+      "script": "scripts\\phase2\\27_build_night_heat_pilot.py",
+      "source_line": "01120:"
+    },
+    {
+      "script": "scripts\\phase2\\27_build_night_heat_pilot.py",
+      "source_line": "01127:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\27_build_night_heat_pilot.py",
+      "source_line": "01129:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\27_build_night_heat_pilot.py",
+      "source_line": "01130:"
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01200:             \"year\","
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01201:             \"city_id\","
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01202:         ]"
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01203:     )"
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01204:"
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01205:"
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01206:     merged.to_parquet("
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01207:         OUTPUT_FILE,"
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01208:         index=False,"
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01209:     )"
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01220:             ["
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01250:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\28_build_multimetric_pilot.py",
+      "source_line": "01252:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\29_analyse_temporal_rank_stability.py",
+      "source_line": "00222:             city[\"disagreement_change_1991_2020\"] > 10,"
+    },
+    {
+      "script": "scripts\\phase2\\29_analyse_temporal_rank_stability.py",
+      "source_line": "00223:             city[\"disagreement_change_1991_2020\"] < -10,"
+    },
+    {
+      "script": "scripts\\phase2\\29_analyse_temporal_rank_stability.py",
+      "source_line": "00230:     )"
+    },
+    {
+      "script": "scripts\\phase2\\29_analyse_temporal_rank_stability.py",
+      "source_line": "00326:                             == \"highly_mobile\""
+    },
+    {
+      "script": "scripts\\phase2\\29_analyse_temporal_rank_stability.py",
+      "source_line": "00330:         ]"
+    },
+    {
+      "script": "scripts\\phase2\\30_test_multimetric_robustness.py",
+      "source_line": "01520:         CITY_OUTPUT,"
+    },
+    {
+      "script": "scripts\\phase2\\30_test_multimetric_robustness.py",
+      "source_line": "01530:"
+    },
+    {
+      "script": "scripts\\phase2\\30_test_multimetric_robustness.py",
+      "source_line": "01584:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\30_test_multimetric_robustness.py",
+      "source_line": "01586:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\32_build_full_acquisition_manifests.py",
+      "source_line": "01027:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\32_build_full_acquisition_manifests.py",
+      "source_line": "01029:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\32_build_full_acquisition_manifests.py",
+      "source_line": "01030:"
+    },
+    {
+      "script": "scripts\\phase2\\33_estimate_full_study_storage.py",
+      "source_line": "00882:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\33_estimate_full_study_storage.py",
+      "source_line": "00884:     # ========================================================"
+    },
+    {
+      "script": "scripts\\phase2\\34C_benchmark_arco_full_cells_one_year.py",
+      "source_line": "00479:         raise RuntimeError("
+    },
+    {
+      "script": "scripts\\phase2\\34D_extract_full_t2m_arco.py",
+      "source_line": "00892:         raise RuntimeError("
+    },
+    {
+      "script": "scripts\\phase2\\34D_extract_full_t2m_arco.py",
+      "source_line": "01396:     valid_years = int("
+    },
+    {
+      "script": "scripts\\phase2\\36_finalize_full_utci_qa.py",
+      "source_line": "00183:         (qa[\"source\"] == \"full\").sum()"
+    },
+    {
+      "script": "scripts\\phase2\\36_finalize_full_utci_qa.py",
+      "source_line": "00187:         (qa[\"source\"] == \"pilot\").sum()"
+    },
+    {
+      "script": "scripts\\phase2\\36_finalize_full_utci_qa.py",
+      "source_line": "00190:     if years != EXPECTED_YEARS:"
+    },
+    {
+      "script": "scripts\\phase2\\36_finalize_full_utci_qa.py",
+      "source_line": "00191:         raise RuntimeError("
+    },
+    {
+      "script": "scripts\\phase2\\36_finalize_full_utci_qa.py",
+      "source_line": "00200:     summary = {"
+    },
+    {
+      "script": "scripts\\phase2\\36_finalize_full_utci_qa.py",
+      "source_line": "00201:         \"created_utc\": datetime.now(timezone.utc).isoformat(),"
+    },
+    {
+      "script": "scripts\\phase2\\36_finalize_full_utci_qa.py",
+      "source_line": "00202:         \"manifest_requests\": len(manifest),"
+    },
+    {
+      "script": "scripts\\phase2\\36_finalize_full_utci_qa.py",
+      "source_line": "00203:         \"valid_archives\": valid_count,"
+    },
+    {
+      "script": "scripts\\phase2\\36_finalize_full_utci_qa.py",
+      "source_line": "00204:         \"invalid_archives\": invalid_count,"
+    },
+    {
+      "script": "scripts\\phase2\\36_finalize_full_utci_qa.py",
+      "source_line": "00205:         \"years\": years,"
+    }
+  ],
+  "persistence_threshold_source_lines": [
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "00030: - night-heat-sensitive cities"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "00032: - moderate-day / persistent-night cities"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "00039:     europe_scope_v2_multimetric_heat_2024_jja.parquet"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "00040:     europe_scope_v2_multimetric_heat_2024_jja.csv"
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "00884:         <="
+    },
+    {
+      "script": "scripts\\analyse_europe_scope_v2_multimetric_heat_2024_jja.py",
+      "source_line": "00894:     \"Persistent nighttime heat\","
+    },
+    {
+      "script": "scripts\\phase2\\45_analyze_metric_divergence.py",
+      "source_line": "00669:                         =="
+    },
+    {
+      "script": "scripts\\phase2\\45_analyze_metric_divergence.py",
+      "source_line": "00681:                         =="
+    },
+    {
+      "script": "scripts\\phase2\\45_analyze_metric_divergence.py",
+      "source_line": "00817:             \"high disagreement share\","
+    },
+    {
+      "script": "scripts\\phase2\\45_analyze_metric_divergence.py",
+      "source_line": "00820:             \"high agreement share\","
+    },
+    {
+      "script": "scripts\\phase2\\45_analyze_metric_divergence.py",
+      "source_line": "01219:             \"high_disagreement_years\":"
+    },
+    {
+      "script": "scripts\\phase2\\45_analyze_metric_divergence.py",
+      "source_line": "01220:                 int("
+    },
+    {
+      "script": "scripts\\phase2\\45_analyze_metric_divergence.py",
+      "source_line": "01230:"
+    },
+    {
+      "script": "scripts\\phase2\\45_analyze_metric_divergence.py",
+      "source_line": "01231:             \"moderate_disagreement_years\":"
+    },
+    {
+      "script": "scripts\\phase2\\45_analyze_metric_divergence.py",
+      "source_line": "01236:             \"high_agreement_years\":"
+    },
+    {
+      "script": "scripts\\phase2\\45_analyze_metric_divergence.py",
+      "source_line": "01241:             \"longest_high_disagreement_run\":"
+    },
+    {
+      "script": "scripts\\phase2\\48A_diagnose_city_typology_structure.py",
+      "source_line": "00559:         \"high_disagreement_years\","
+    },
+    {
+      "script": "scripts\\phase2\\48A_diagnose_city_typology_structure.py",
+      "source_line": "00561:         \"longest_high_disagreement_run\","
+    },
+    {
+      "script": "scripts\\phase2\\48A_diagnose_city_typology_structure.py",
+      "source_line": "00893:         \"longest_high_disagreement_run\","
+    },
+    {
+      "script": "scripts\\phase2\\48B_construct_robust_city_typology.py",
+      "source_line": "02407:         \"mean_utci_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\48B_construct_robust_city_typology.py",
+      "source_line": "02408:         \"mean_t2m_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\50E_build_metric_disagreement.py",
+      "source_line": "00300:             f\"Missing annual column: {col}\""
+    },
+    {
+      "script": "scripts\\phase2\\50E_build_metric_disagreement.py",
+      "source_line": "00520:"
+    },
+    {
+      "script": "scripts\\phase2\\50E_build_metric_disagreement.py",
+      "source_line": "00705:     == \"high_disagreement_percent\""
+    },
+    {
+      "script": "scripts\\phase2\\50F_build_city_rank_mobility.py",
+      "source_line": "01269:         summary[\"dimension\"] == metric"
+    },
+    {
+      "script": "scripts\\phase2\\50F_build_city_rank_mobility.py",
+      "source_line": "01277:             f\"{int(row['always_top_decile_cities'])} persistent\""
+    },
+    {
+      "script": "scripts\\phase2\\50F_build_city_rank_mobility.py",
+      "source_line": "01806:         f\"persistent top decile \""
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00226:     \"population_2025\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00230:     \"utci_trend\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00244:     \"utci_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00245:     \"t2m_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00277:     \"mean_utci_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00278:     \"mean_t2m_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00300:"
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00301:     \"z_utci_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00302:     \"z_t2m_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00720:     profiles["
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00730:             \"mean_night_rank_sd\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00738: # ============================================================"
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00868:     \"z_utci_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00869:     \"z_t2m_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\50G_build_heat_typologies.py",
+      "source_line": "00870:     \"z_night_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\56_freeze_final_scientific_claims.py",
+      "source_line": "00741:     \"persistent disagreement\","
+    },
+    {
+      "script": "scripts\\phase2\\56_freeze_final_scientific_claims.py",
+      "source_line": "00747:         \"persistent for a subset, allowing disagreement persistence to be \""
+    },
+    {
+      "script": "scripts\\phase2\\56_freeze_final_scientific_claims.py",
+      "source_line": "00753:         \"shares and longest runs across 35 summers.\""
+    },
+    {
+      "script": "scripts\\phase2\\56_freeze_final_scientific_claims.py",
+      "source_line": "01069: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\56_freeze_final_scientific_claims.py",
+      "source_line": "01071: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\56_freeze_final_scientific_claims.py",
+      "source_line": "01078:             \"Persistent Disagreement Across Three Thermal Dimensions in \""
+    },
+    {
+      "script": "scripts\\phase2\\56_freeze_final_scientific_claims.py",
+      "source_line": "01079:             \"1,100 European Cities, 1991\u20132025\""
+    },
+    {
+      "script": "scripts\\phase2\\56_freeze_final_scientific_claims.py",
+      "source_line": "01093:             \"Which cities exhibit persistent rather than episodic \""
+    },
+    {
+      "script": "scripts\\phase2\\57_build_manuscript_results_package.py",
+      "source_line": "01043:                     \"persistent for a subset.\""
+    },
+    {
+      "script": "scripts\\phase2\\57_build_manuscript_results_package.py",
+      "source_line": "01220: to zero and was not statistically distinguishable from zero in the"
+    },
+    {
+      "script": "scripts\\phase2\\57_build_manuscript_results_package.py",
+      "source_line": "01223: The continental result is therefore one of persistent multidimensionality"
+    },
+    {
+      "script": "scripts\\phase2\\57_build_manuscript_results_package.py",
+      "source_line": "01230: ## 3.4 Longitudinal mobility of city heat classifications"
+    },
+    {
+      "script": "scripts\\phase2\\57_build_manuscript_results_package.py",
+      "source_line": "01240: Spearman rank correlations between the full 1991\u20132025 trend ranking and"
+    },
+    {
+      "script": "scripts\\phase2\\57_build_manuscript_results_package.py",
+      "source_line": "01245: {minimum_top20_overlap:.0f}\u2013{maximum_top20_overlap:.0f}% of the top 20"
+    },
+    {
+      "script": "scripts\\phase2\\57_build_manuscript_results_package.py",
+      "source_line": "01248: Thus, broad spatial patterns of relative warming contain persistent"
+    },
+    {
+      "script": "scripts\\phase2\\57_build_manuscript_results_package.py",
+      "source_line": "01256: cities or years. Many cities experienced disagreement episodically,"
+    },
+    {
+      "script": "scripts\\phase2\\57_build_manuscript_results_package.py",
+      "source_line": "01260: This distinction between episodic and persistent disagreement provides a"
+    },
+    {
+      "script": "scripts\\phase2\\57_build_manuscript_results_package.py",
+      "source_line": "01270: multidimensional thermal change. Four selected cities passed the strict"
+    },
+    {
+      "script": "scripts\\phase2\\58_freeze_publication_figure_architecture.py",
+      "source_line": "00992:             \"persistent_disagreement\","
+    },
+    {
+      "script": "scripts\\phase2\\58_freeze_publication_figure_architecture.py",
+      "source_line": "01002:                 \"Is cross-dimensional disagreement episodic or persistent \""
+    },
+    {
+      "script": "scripts\\phase2\\58_freeze_publication_figure_architecture.py",
+      "source_line": "01945:         \"Figure 5 \u2014 persistent disagreement\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00020: #   1. changing systematically through time across Europe;"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00022: #   3. persistent across consecutive summers;"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00030: # C. Longest consecutive high-disagreement episode experienced by each city."
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00127: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00129: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00130:"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00135:     / \"figure05_persistent_disagreement\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00144: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00482:         \"n_high_disagreement_years\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00483:         \"years_high_disagreement\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00488: longest_run_column = resolve_column("
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00491:         \"longest_high_disagreement_run\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00492:         \"maximum_high_disagreement_run\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00493:         \"max_high_disagreement_run\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00494:         \"longest_disagreement_run\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00503:         \"high_disagreement_share\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00511:     \"HIGH-DISAGREEMENT YEARS:\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00512:     high_years_column"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00558:     high_years_column:"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00559:         \"high_disagreement_years\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00561:     longest_run_column:"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00562:         \"longest_high_disagreement_run\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00613:     \"high_disagreement_years\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00616:         \"high_disagreement_years\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00620:"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00623:     \"longest_high_disagreement_run\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00626:         \"longest_high_disagreement_run\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00630:"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00640:             \"high_disagreement_years\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00643:         EXPECTED_YEARS"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00666:     \"high_disagreement_years\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00669:     raise RuntimeError("
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00675:     \"longest_high_disagreement_run\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00678:     raise RuntimeError("
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00679:         \"Missing longest-run values.\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00683: valid_run_relation = bool("
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00686:             \"longest_high_disagreement_run\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00688:         <="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00690:             \"high_disagreement_years\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00730:     ["
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00736: share_column = resolve_column("
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00739:         \"high_disagreement_share\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "00750:             share_column,"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01031: maximum_high_years = int("
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01033:         \"high_disagreement_years\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01039: median_longest_run = float("
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01041:         \"longest_high_disagreement_run\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01047: maximum_longest_run = int("
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01049:         \"longest_high_disagreement_run\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01055: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01058: # Several cities may share identical:"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01065: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01071:             \"high_disagreement_years\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01072:             \"longest_high_disagreement_run\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01298: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01300: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01301:"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01302: run_values = ("
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01303:     city_source["
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01304:         \"longest_high_disagreement_run\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01305:     ]"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01306:     .astype(int)"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01307: )"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01308:"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01309:"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01310: run_counts = ("
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01311:     run_values"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01358: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01360: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01364:         \"high_disagreement_years\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01367:         \"longest_high_disagreement_run\""
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01514:     \"Figure_05_persistent_disagreement\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01520: )"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01523: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01845:         \"maximum_longest_run\":"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01846:             maximum_longest_run,"
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01851:             \"high_disagreement_years\","
+    },
+    {
+      "script": "scripts\\phase2\\59B_render_figure05_persistent_disagreement.py",
+      "source_line": "01854:             \"longest_high_disagreement_run\","
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00192:     \"z_utci_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00193:     \"z_t2m_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00194:     \"z_night_top_decile_years\","
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00200:"
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00201:     \"z_t2m_trend\":"
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00202:         \"T2M trend\","
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00203:"
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00204:     \"z_night_trend\":"
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00205:         \"Night trend\","
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00206:"
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00207:     \"z_trend_crossmetric_range\":"
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00208:         \"Trend\\nrange\","
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00209:"
+    },
+    {
+      "script": "scripts\\phase2\\59D_render_figure06_city_typologies.py",
+      "source_line": "00220:         \"Night\\nmean rank\","
+    },
+    {
+      "script": "scripts\\web\\01_build_web_data.py",
+      "source_line": "00353:         \"data\": \"<p>The historical release uses the validated Phase-2 European urban-centre products. The principal annual source is the aligned 38,500-row city-year panel covering 1,100 cities and 35 JJA seasons.</p>\","
+    },
+    {
+      "script": "scripts\\web\\01_build_web_data.py",
+      "source_line": "00354:         \"scope\": \"<p>The study uses the fixed Europe Scope V2 sample of 1,100 GHSL urban centres. The six 'Study exception' cities remain a coding exception and are not interpreted as a fifth comparable European macroregion.</p>\","
+    },
+    {
+      "script": "scripts\\web\\01_build_web_data.py",
+      "source_line": "00355:         \"metrics\": \"<p><b>UTCI P95</b> represents high-end thermal stress; <b>T2M P95</b> represents high-end 2 m air temperature; <b>Nighttime P95</b> represents high-end local-civil-time nighttime air temperature.</p>\","
+    },
+    {
+      "script": "scripts\\web\\01_build_web_data.py",
+      "source_line": "00425:             \"region\": clean(city[\"un_m49_subregion\"]), \"population\": clean(city[\"population_2025\"]),"
+    },
+    {
+      "script": "scripts\\web\\01_build_web_data.py",
+      "source_line": "00430:             \"trend_crossmetric_range\": clean(city.get(\"trend_crossmetric_range\")),"
+    },
+    {
+      "script": "scripts\\web\\01_build_web_data.py",
+      "source_line": "00481:             \"longitude\": clean(city[\"scope_longitude\"]), \"population\": clean(city[\"population_2025\"]),"
+    },
+    {
+      "script": "scripts\\web\\01_build_web_data.py",
+      "source_line": "00491:     dump_json(OUT / \"metadata.json\", {\"release\": \"Research release v0.1\", \"study_period\": \"1991\u20132025 (JJA)\", \"city_count\": EXPECTED_CITIES, \"metrics\": [\"UTCI P95\", \"T2M P95\", \"Nighttime P95\"], \"scientific_recalculation\": False})"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\01_build_evidence_foundation.py",
+      "source_line": "00778:             \"persistent_disagreement_\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\01_build_evidence_foundation.py",
+      "source_line": "00809:         if c == \"city_id\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\01_build_evidence_foundation.py",
+      "source_line": "00811:             \"persistent_disagreement_\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\01_build_evidence_foundation.py",
+      "source_line": "00820:         how=\"left\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\01_build_evidence_foundation.py",
+      "source_line": "00968:         \"persistent_disagreement_merge_complete\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\01_build_evidence_foundation.py",
+      "source_line": "00970:                 regex=r\"^persistent_disagreement_\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\01_build_evidence_foundation.py",
+      "source_line": "01106:         prefix=\"persistent_disagreement_\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\01_build_evidence_foundation.py",
+      "source_line": "01178:             \"persistent_disagreement\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00013: 1. Country-vs-Europe shifts after minimum country-group thresholds: >=1, >=5,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00014:    >=10, >=20 cities."
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00015: 2. Subregion-vs-Europe shifts after minimum subregion-group thresholds:"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00016:    >=1, >=20, >=50, >=100 cities."
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00018: 4. Persistent contextual reversals across years."
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00020: 6. Compare ordinary contextual shifts with LOO contextual shifts."
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00028: - Does not rerun clustering."
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00051: THRESHOLD_OUT = OUT_DIR / \"contextual_shift_threshold_sensitivity.parquet\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00054: REVERSAL_OUT = OUT_DIR / \"persistent_contextual_reversals.parquet\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00055: REVERSAL_SUMMARY_OUT = OUT_DIR / \"persistent_contextual_reversal_summary.parquet\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00065:     if ok.sum() < 3 or x[ok].nunique() < 2 or y[ok].nunique() < 2:"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00253:                 \"loo_share_abs_ge_30pp\": float((loo_abs >= 30).mean()),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00263:     # 4. PERSISTENT CONTEXTUAL REVERSALS"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00265:     print(\"\\n4. PERSISTENT CONTEXTUAL REVERSALS\")"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00271:     # Europe >=75th percentile but local <=50th, OR Europe <=50th but local >=75th."
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00317:                     \"n_years\": int(n),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00318:                     \"europe_high_local_not_years\": count_a,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00319:                     \"local_high_europe_not_years\": count_b,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00320:                     \"any_reversal_years\": count_any,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00321:                     \"any_reversal_share\": float(count_any / n),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00322:                     \"longest_consecutive_reversal_run\": int(longest),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00324:                     \"persistent_5plus_years\": bool(count_any >= 5),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00325:                     \"persistent_10plus_years\": bool(count_any >= 10),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00326:                     \"persistent_half_of_years\": bool(count_any >= np.ceil(n / 2)),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00330:     reversal_df.to_parquet(REVERSAL_OUT, index=False)"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00337:             cities_5plus_reversal_years=(\"persistent_5plus_years\", \"sum\"),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00338:             cities_10plus_reversal_years=(\"persistent_10plus_years\", \"sum\"),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00339:             cities_reversal_half_years=(\"persistent_half_of_years\", \"sum\"),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00340:             median_reversal_years=(\"any_reversal_years\", \"median\"),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00341:             max_reversal_years=(\"any_reversal_years\", \"max\"),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00342:             max_consecutive_reversal_run=(\"longest_consecutive_reversal_run\", \"max\"),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00346:     rev_summary[\"share_cities_5plus\"] = ("
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00347:         rev_summary[\"cities_5plus_reversal_years\"] / rev_summary[\"cities\"]"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00349:     rev_summary[\"share_cities_10plus\"] = ("
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00400:             \"Europe >=75th percentile and local <=50th, or Europe <=50th and local >=75th.\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00403:             \"threshold_sensitivity\": str(THRESHOLD_OUT.relative_to(ROOT)),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00406:             \"persistent_reversals\": str(REVERSAL_OUT.relative_to(ROOT)),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00407:             \"persistent_reversal_summary\": str(REVERSAL_SUMMARY_OUT.relative_to(ROOT)),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\03B_contextual_ranking_robustness.py",
+      "source_line": "00411:             \"narrative until threshold, group-size, leave-one-out and persistence \""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00015: 3. Are conclusions stable across descriptive thresholds from 10 to 30 pp?"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00016: 4. Which cities are persistently metric-sensitive, context-sensitive, both,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00020: ------"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00068: THRESHOLD_OUT = OUT_DIR / \"multi_axis_threshold_sensitivity.parquet\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00070: CITY_OUT = OUT_DIR / \"city_persistent_multi_axis_categories.parquet\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00076: EXPECTED_YEARS = 35"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00079: THRESHOLDS = [10.0, 15.0, 20.0, 25.0, 30.0]"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00383:         mshare = float(mflag.mean())"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00384:         cshare = float(cflag.mean())"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00385:         bshare = float(bflag.mean())"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00387:         # Long-run classification deliberately based on majority of years."
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00388:         if bshare >= 0.50:"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00389:             persistent_class = \"persistently_both\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00390:         elif mshare >= 0.50 and cshare < 0.50:"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00391:             persistent_class = \"persistently_metric_only\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00392:         elif cshare >= 0.50 and mshare < 0.50:"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00393:             persistent_class = \"persistently_context_only\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00394:         elif mshare < 0.50 and cshare < 0.50:"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00395:             persistent_class = \"mostly_stable\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00397:             persistent_class = \"mixed\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00404:             \"n_years\": n,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00448:             \"persistent_class_20\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00449:                 persistent_class,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00455:         city[\"persistent_class_20\"]"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00457:         .rename_axis(\"persistent_class\")"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00520:         \"city_unique\": city[\"city_id\"].is_unique,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00526:             d[\"robust_sensitivity_category_20\"].notna().all(),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00528:             set(d[\"robust_sensitivity_category_20\"].unique())"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00529:             <= {\"both\", \"metric_only\", \"context_only\", \"neither\"},"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00530:         \"persistent_class_complete\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00531:             city[\"persistent_class_20\"].notna().all(),"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00535:         \"no_clustering_rerun\": True,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\04B_multi_axis_robustness_decomposition.py",
+      "source_line": "00540:         raise RuntimeError("
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00004: STEP 05 \u2014 PERSISTENT DISAGREEMENT & CITY EVIDENCE PROFILES"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00092:     / \"city_persistent_multi_axis_categories.parquet\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00268: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00270: # ============================================================================="
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00272: def main() -> None:"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00277:     print(\"STEP 05 \u2014 PERSISTENT DISAGREEMENT & CITY EVIDENCE PROFILES\")"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00544:                 f\"longest_disagreement_run_ge_{tag}pp\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00545:             ] = longest_true_run("
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00551:         share20 = row["
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00552:             \"disagreement_share_ge_20pp\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00555:         if share20 >= 0.50:"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00557:                 \"persistent_cross_metric_disagreement\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "00559:         elif share20 >= 0.20:"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01016:                 \"persistent_class_20\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01020:             )"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01021:             if \"persistent_class_20\" in g.columns"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01030:                     \"Missing\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01049:             \"share_persistent_cross_metric_disagreement\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01052:                         \"persistent_cross_metric_disagreement\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01057:             \"share_recurrent_cross_metric_disagreement\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01065:             \"share_mostly_cross_metric_concordant\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01073:             \"share_persistently_context_only\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01076:                         \"persistently_context_only\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01081:             \"share_persistently_metric_only\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01084:                         \"persistently_metric_only\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01089:             \"share_persistently_both\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01092:                         \"persistently_both\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01097:             \"share_mostly_stable\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01285:             == {1, 2, 3, 4, 5},"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01289:             == EXPECTED_YEARS,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01298:         \"dominant_dimension_share_bounded\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01300:                 \"dominant_relative_heat_dimension_share\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01301:             ]"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01302:             .dropna()"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01303:             .between("
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01380:         \"descriptive_disagreement_thresholds_pp\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01381:             DISAGREEMENT_THRESHOLDS,"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01385:                 \"persistent_cross_metric_disagreement\":"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01386:                     \"metric percentile range >=20 pp in at least 50% of years\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01389:                     \"metric percentile range >=20 pp in at least 20% but less than 50% of years\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01392:                     \"metric percentile range >=20 pp in less than 20% of years\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01482:         \"share\""
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01520:                 \"un_m49_subregion\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01523:                 \"share_persistent_cross_metric_disagreement\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01524:                 \"share_recurrent_cross_metric_disagreement\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01525:                 \"share_persistently_context_only\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01526:                 \"share_persistently_metric_only\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01527:                 \"share_persistently_both\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01528:                 \"share_mostly_stable\","
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\05_build_city_evidence_profiles.py",
+      "source_line": "01530:         ]"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "source_line": "00011: - magnitude threshold: >=20 percentile points"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "source_line": "00012: - recurrent persistence: >=20% of years"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "source_line": "00013: - persistent persistence: >=50% of years"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "source_line": "00016: A. disagreement magnitude threshold: 10, 15, 20, 25, 30 pp"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "source_line": "00017: B. persistence share threshold: 10%, 20%, 30%, 40%, 50%"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "source_line": "00020: - classification counts"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "source_line": "00025: - which cities remain persistent under stricter definitions"
+    },
+    {
+      "script": "scripts\\phase3\\europe_release2\\06_disagreement_classification_robustness.py",
+      "source_line": "00030:"
+    }
+  ],
+  "scientific_boundary": "No threshold has been inferred from the target count of 88. Only existing project tables and source-code provenance are reported."
+}

@@ -1,0 +1,4 @@
+metric,project_column,low_envelope_degC,central_envelope_degC,stress_envelope_degC,evidence_basis,interpretation,is_standard_deviation
+UTCI,utci_p95_c,1.0,2.5,5.0,E01 + E05,Sensitivity amplitudes; 5 °C approximates station-scale ERA5-HEAT RMSE order of magnitude.,False
+T2M,t2m_p95_c,0.5,1.0,2.0,E02 + E03,Sensitivity amplitudes consistent with European near-surface/extreme-temperature validation order of magnitude.,False
+NIGHT,night_tmean_p95_c,0.5,1.0,1.5,E02 + E03,Sensitivity amplitudes; intentionally slightly tighter upper envelope than daytime T2M.,False

@@ -1,0 +1,57 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2F3B",
+  "created_utc": "2026-08-23T12:35:49.893987+00:00",
+  "status": "PASS",
+  "scientific_name": "validation-informed reanalysis and spatial-representativeness uncertainty sensitivity",
+  "g09_status": "ROBUST_UNDER_CENTRAL_VALIDATION_INFORMED_SCENARIOS",
+  "n_draws_per_stochastic_combination": 200,
+  "total_stochastic_draws": 3600,
+  "region_grouping": "un_m49_subregion",
+  "n_regions": 5,
+  "dependence_structures": [
+    "INDEPENDENT_METRICS",
+    "PERFECT_POSITIVE_COUPLING"
+  ],
+  "common_mode_control": {
+    "pass": true,
+    "one_rank_step_pp": 0.09090909090909091,
+    "maximum_allowed_numerical_rank_drift_pp": 0.18181818191818183,
+    "maximum_observed_rank_drift_pp": 0.1363636363636367,
+    "maximum_observed_rank_drift_steps": 1.5000000000000036,
+    "annual_strict_flag_changes_total": 0,
+    "strict_city_membership_changes_total": 0
+  },
+  "component_budgets": {
+    "S2_PERSISTENT_SPATIAL": {
+      "B": 1.0,
+      "R": 0.0,
+      "E": 0.0
+    },
+    "S3_SPATIOTEMPORAL": {
+      "B": 0.0,
+      "R": 0.5,
+      "E": 0.5
+    },
+    "S4_COMBINED_STRESS": {
+      "B": 0.3333333333333333,
+      "R": 0.3333333333333333,
+      "E": 0.3333333333333333
+    }
+  },
+  "central_results": {
+    "median_of_scenario_median_strict_jaccard": 0.8209147295281749,
+    "worst_scenario_p05_strict_jaccard": 0.38295547029415183,
+    "median_of_scenario_median_baseline_strict_retention": 0.9261363636363635,
+    "worst_scenario_p05_baseline_strict_retention": 0.7613636363636364,
+    "median_of_scenario_median_annual_classification_agreement": 0.9538376623376623
+  },
+  "stress_results": {
+    "median_of_scenario_median_strict_jaccard": 0.6781451221417492,
+    "median_of_scenario_median_baseline_strict_retention": 0.8977272727272727
+  },
+  "scientific_interpretation": "The headline strict persistent-disagreement result remains substantially stable under the central validation-informed structured uncertainty scenarios. This is conditional sensitivity robustness, not proof of true observational accuracy.",
+  "important_boundary": "The draw frequencies are sensitivity-ensemble frequencies, not posterior probabilities. The frozen envelope amplitudes are not empirical annual-P95 standard deviations.",
+  "primary_claim_allowed": "Sensitivity of annual relative classifications and persistent cross-metric disagreement to validation-informed, structured reanalysis/representativeness uncertainty.",
+  "claim_not_allowed": "True observational-error probability for each city or exact ERA5 annual-P95 uncertainty distribution."
+}

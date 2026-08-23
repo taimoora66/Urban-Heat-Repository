@@ -1,0 +1,80 @@
+{
+  "small_raw_cluster_id": "2",
+  "small_cluster_n": 23,
+  "small_cluster_share": 0.02090909090909091,
+  "max_abs_robust_scaled_q95_all_cities": 34.0,
+  "max_abs_robust_scaled_q99_all_cities": 35.0,
+  "small_cluster_median_max_abs_robust_scaled": 33.0,
+  "other_cities_median_max_abs_robust_scaled": 1.4304507860738054,
+  "small_cluster_share_above_global_q95": 0.4782608695652174,
+  "small_cluster_share_above_global_q99": 0.2608695652173913,
+  "mapping_to_baseline": {
+    "2": "1",
+    "3": "2",
+    "1": "3",
+    "0": "4",
+    "4": "5"
+  },
+  "top_feature_contrasts": [
+    {
+      "feature": "utci_top_decile_years",
+      "small_cluster_mean_robust_scaled": 30.73913043478261,
+      "other_cities_mean_robust_scaled": 2.9182915506035285,
+      "absolute_mean_difference": 27.820838884179082
+    },
+    {
+      "feature": "night_top_decile_years",
+      "small_cluster_mean_robust_scaled": 21.347826086956523,
+      "other_cities_mean_robust_scaled": 3.1197771587743732,
+      "absolute_mean_difference": 18.22804892818215
+    },
+    {
+      "feature": "t2m_top_decile_years",
+      "small_cluster_mean_robust_scaled": 6.521739130434782,
+      "other_cities_mean_robust_scaled": 3.4354688950789227,
+      "absolute_mean_difference": 3.0862702353558595
+    },
+    {
+      "feature": "utci_mean_rank",
+      "small_cluster_mean_robust_scaled": -1.0145211455213639,
+      "other_cities_mean_robust_scaled": 0.02545200137632389,
+      "absolute_mean_difference": 1.0399731468976878
+    },
+    {
+      "feature": "night_mean_rank",
+      "small_cluster_mean_robust_scaled": -1.0598076364568207,
+      "other_cities_mean_robust_scaled": -0.04937974764362198,
+      "absolute_mean_difference": 1.0104278888131988
+    },
+    {
+      "feature": "night_rank_sd",
+      "small_cluster_mean_robust_scaled": -0.9957502644426471,
+      "other_cities_mean_robust_scaled": -0.08755725299939594,
+      "absolute_mean_difference": 0.9081930114432512
+    },
+    {
+      "feature": "high_disagreement_percent",
+      "small_cluster_mean_robust_scaled": -0.026086956521739143,
+      "other_cities_mean_robust_scaled": 0.873351903435469,
+      "absolute_mean_difference": 0.8994388599572081
+    },
+    {
+      "feature": "utci_rank_sd",
+      "small_cluster_mean_robust_scaled": -0.913331452141382,
+      "other_cities_mean_robust_scaled": -0.0568703624960252,
+      "absolute_mean_difference": 0.8564610896453568
+    },
+    {
+      "feature": "night_trend",
+      "small_cluster_mean_robust_scaled": 0.45341551081370235,
+      "other_cities_mean_robust_scaled": 0.005837520660381203,
+      "absolute_mean_difference": 0.44757799015332117
+    },
+    {
+      "feature": "trend_crossmetric_range",
+      "small_cluster_mean_robust_scaled": -0.11838564946993886,
+      "other_cities_mean_robust_scaled": 0.22985908535323865,
+      "absolute_mean_difference": 0.3482447348231775
+    }
+  ]
+}

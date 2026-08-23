@@ -1,0 +1,14 @@
+{
+  "status": "POSSIBLE_RECONSTRUCTION_SOURCE",
+  "recommended_path": "work\\phase3_europe_release2\\analysis\\contextual_rankings\\annual_contextual_rankings.parquet",
+  "rows": 38500,
+  "unique_cities": 1100,
+  "unique_years": 35,
+  "year_column": "year",
+  "disagreement_like_columns": [],
+  "script_definition_evidence_found": true,
+  "reason": "Best available full city-year table based on exact scope/year coverage and disagreement-related schema.",
+  "release": "Europe Release 2",
+  "step": "09F2D2A",
+  "created_utc": "2026-08-23T09:38:02.981754+00:00"
+}

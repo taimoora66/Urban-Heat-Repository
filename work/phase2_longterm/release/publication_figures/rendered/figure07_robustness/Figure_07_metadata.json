@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-08-22T10:04:48.512048+00:00",
+  "figure": "Figure 7",
+  "scientific_role": "Temporal robustness and spatial dependence of extreme city rankings",
+  "new_inferential_analysis": false,
+  "temporal_robustness": {
+    "minimum_rank_correlation": 0.4989446412498132,
+    "maximum_rank_correlation": 0.879724721375482,
+    "minimum_top20_overlap_percent": 40.0,
+    "maximum_top20_overlap_percent": 65.0
+  },
+  "spatial_robustness": {
+    "minimum_pairs_within_100km_percent": 7.368421052631578,
+    "maximum_pairs_within_100km_percent": 18.947368421052634,
+    "minimum_same_country_pair_percent": 25.789473684210527,
+    "maximum_same_country_pair_percent": 64.21052631578948
+  },
+  "panel_meaning": {
+    "A": "Broad ranking stability under alternative analysis windows.",
+    "B": "Exact extreme-city membership stability under alternative analysis windows.",
+    "C": "Local spatial clustering among top-ranked cities.",
+    "D": "National concentration among top-ranked cities."
+  },
+  "sources": {
+    "window_rank": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\visual_products\\step54_55_city_results\\robustness\\phase2_window_rank_correlations.parquet",
+    "top20_overlap": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\visual_products\\step54_55_city_results\\robustness\\phase2_top20_window_overlap.parquet",
+    "spatial_audit": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\visual_products\\step54_55_city_results\\robustness\\phase2_top20_spatial_concentration_audit.parquet"
+  },
+  "outputs": {
+    "png": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure07_robustness\\Figure_07_robustness.png",
+    "pdf": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure07_robustness\\Figure_07_robustness.pdf",
+    "svg": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure07_robustness\\Figure_07_robustness.svg"
+  },
+  "caption": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure07_robustness\\Figure_07_caption.txt",
+  "qa": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\rendered\\figure07_robustness\\Figure_07_QA.parquet"
+}

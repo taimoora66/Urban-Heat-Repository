@@ -1,0 +1,48 @@
+09F1 — FORENSIC GAP-EVIDENCE SUMMARY
+
+G04 — shared_reanalysis_grid_uncertainty
+Verdict: VERIFIED_PARTIAL
+Why: Existing ERA5-weight/grid artifacts verify that city records reuse or share grid/cell support, but no direct uncertainty analysis was verified that quantifies how this shared support changes rankings.
+Verified method: Shared/duplicated reanalysis grid support detected; maximum observed duplication fraction among inspected cell-like fields was 1.000.
+Still needed: Quantify ranking/classification uncertainty under shared grid support, for example by grouping cities by unique ERA5 support/cell pattern and re-running sensitivity or by grid-cluster resampling.
+Action: RUN_TARGETED_SHARED_GRID_ANALYSIS
+
+G05 — multimetric_trajectory_reproducibility
+Verdict: VERIFIED_SUPPORTED
+Why: Existing Phase-2/Phase-3 artifacts contain explicit trajectory/cluster stability or reproducibility procedures, not merely one-time typology generation.
+Verified method: Trajectory/cluster solution stability is explicitly evaluated under robustness/resampling/specification procedures.
+Still needed: In the thesis, cite the exact robustness method and statistic rather than using generic 'reproducible' language.
+Action: KEEP_AFTER_METHOD_CITATION
+
+G06 — spatial_dependence
+Verdict: VERIFIED_SUPPORTED
+Why: Existing artifacts explicitly document spatial-dependence diagnostics or spatially structured robustness beyond simple latitude/longitude adjustment.
+Verified method: Explicit spatial-dependence analysis is documented in existing Phase-2 outputs.
+Still needed: Verify that this method applies to the trajectory/classification result invoked in the final gap wording.
+Action: KEEP_WITH_SCOPE_QUALIFICATION
+
+G07 — feature_specification
+Verdict: VERIFIED_PARTIAL
+Why: Specification-related evidence exists, but the forensic scan cannot confirm that materially different feature sets—not only scaling or standardization—were tested.
+Verified method: Some specification/stability analysis exists.
+Still needed: Manually verify whether alternative feature sets or definitions were actually tested.
+Action: MANUAL_VERIFY_FEATURE_ALTERNATIVES
+
+G08 — geography
+Verdict: VERIFIED_SUPPORTED
+Why: Existing Phase-3 outputs directly implement leave-one-country, leave-one-subregion, and latitude/longitude sensitivity analyses.
+Verified method: Leave-one-country-out, leave-one-subregion-out, and coordinate-adjusted Firth sensitivity analyses.
+Still needed: Scope the claim to the strict-profile contextual model unless equivalent geographic robustness was also applied at the trajectory stage.
+Action: KEEP_WITH_SCOPE_QUALIFICATION
+
+G09 — observational_error
+Verdict: VERIFIED_PARTIAL
+Why: Measurement/error language is present, but no defensible uncertainty propagation through final classifications was verified.
+Verified method: Measurement/error concepts appear in existing outputs.
+Still needed: Explicitly perturb or propagate observational/reanalysis uncertainty through the classification/trajectory analysis, or remove the clause.
+Action: REMOVE_OR_RUN_OBSERVATIONAL_ERROR_TEST
+
+OVERALL
+FULL_GAP_STILL_EXCEEDS_VERIFIED_EVIDENCE
+
+Do not restore the full gap wording unless every remaining clause has either VERIFIED_SUPPORTED evidence or a new targeted analysis.

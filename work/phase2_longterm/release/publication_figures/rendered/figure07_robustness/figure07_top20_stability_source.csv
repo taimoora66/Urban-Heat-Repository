@@ -1,0 +1,7 @@
+dimension,comparison_window,overlap_percent,_dimension_order
+UTCI,1995_2025,45.0,0
+UTCI,2000_2025,50.0,0
+T2M,1995_2025,60.0,1
+T2M,2000_2025,65.0,1
+NIGHT,1995_2025,55.0,2
+NIGHT,2000_2025,40.0,2

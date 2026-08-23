@@ -1,0 +1,12 @@
+path,column,dtype,nonmissing,nunique,min,max,mean
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,city_id,str,88,88,,,
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,city_name,str,88,88,,,
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,country,str,88,18,,,
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,un_m49_subregion,str,88,4,,,
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,magnitude_threshold_pp,float64,88,1,30.0,30.0,30.0
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,persistent_share_threshold,float64,88,1,0.5,0.5,0.5
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,recurrent_share_threshold,float64,88,1,0.2,0.2,0.19999999999999998
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,disagreement_years,int64,88,18,18.0,35.0,28.727272727272727
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,disagreement_share,float64,88,18,0.5142857142857142,1.0,0.8207792207792207
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,longest_run,int64,88,21,3.0,35.0,18.443181818181817
+work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet,classification,str,88,1,,,

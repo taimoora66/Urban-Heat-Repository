@@ -1,0 +1,191 @@
+{
+  "clause_id": "G07",
+  "forensic_verdict": "VERIFIED_PARTIAL",
+  "reason": "Some feature-related robustness evidence exists, but the 25-specification set itself was not verified as a feature-set sensitivity design.",
+  "specification_tables": {
+    "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_stability.parquet": {
+      "specification_column": "n_specifications",
+      "n_unique_specifications": 1,
+      "specifications_preview": [
+        "25"
+      ],
+      "columns": [
+        "city_id",
+        "city_name",
+        "country",
+        "un_m49_subregion",
+        "n_specifications",
+        "modal_classification",
+        "modal_classification_share",
+        "classification_entropy",
+        "n_persistent_specs",
+        "n_recurrent_specs",
+        "n_low_frequency_specs",
+        "persistent_in_all_specs",
+        "persistent_in_no_specs",
+        "persistent_in_at_least_half_specs",
+        "stable_modal_ge_80pct"
+      ]
+    }
+  },
+  "feature_related_evidence": [
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\two_regime_audit\\kmeans_source_code_audit.json",
+      "column": "text",
+      "evidence": "\\n267: )\\n268: \\n269: \\n270: if len(\\n271: retained\\n272: ) < 3:\\n273: \\n274: raise RuntimeError(\\n275: \\\"Step 48A summary does not contain \\\"\\n276: \\\"a valid retained-feature set.\\\"\" }, { \"line\": 422, \"snippet\": \"418: )\\n419: )\\n420: \\n421: \\n422: scaler = StandardScaler()\\n423: \\n424: \\n425: X_standardized = (\\n426: scaler.fit_"
+    }
+  ],
+  "threshold_rule_evidence": [
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "SCHEMA: city_id | city_name | country | un_m49_subregion | magnitude_threshold_pp | persistent_share_threshold | recurrent_share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_thre"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "SCHEMA: city_id | city_name | country | un_m49_subregion | magnitude_threshold_pp | persistent_share_threshold | recurrent_share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5]"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "SCHEMA: city_id | city_name | country | un_m49_subregion | magnitude_threshold_pp | persistent_share_threshold | recurrent_share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5] || recurrent_share_threshold"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "ty_id | city_name | country | un_m49_subregion | magnitude_threshold_pp | persistent_share_threshold | recurrent_share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5] || recurrent_share_threshold=[0.1, 0.2] || disagreement_share=[0.02857142857142857, 0.6857142857142857, 1.0, 0.5428571428571428,"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "hold_pp | persistent_share_threshold | recurrent_share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5] || recurrent_share_threshold=[0.1, 0.2] || disagreement_share=[0.02857142857142857, 0.6857142857142857, 1.0, 0.5428571428571428, 0.6, 0.9428571428571428, 0.7142857142857143, 0.6571428571428571,"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5] || recurrent_share_threshold=[0.1, 0.2] || disagreement_share=[0.02857142857142857, 0.6857142857142857, 1.0, 0.5428571428571428, 0.6, 0.9428571428571428, 0.7142857142857143, 0.6571428571428571, 0.0, 0.5714285714285714, 0.7714285714285715, 0.4, 0.05"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "SCHEMA: city_id | city_name | country | un_m49_subregion | magnitude_threshold_pp | persistent_share_threshold | recurrent_share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5] || recurrent_share_threshold=[0.1, 0.2] || disagreement_share=[0.02857142857142857,"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "SCHEMA: city_id | city_name | country | un_m49_subregion | magnitude_threshold_pp | persistent_share_threshold | recurrent_share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3,"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "SCHEMA: city_id | city_name | country | un_m49_subregion | magnitude_threshold_pp | persistent_share_threshold | recurrent_share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5] || recurrent_share"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "SCHEMA: city_id | city_name | country | un_m49_subregion | magnitude_threshold_pp | persistent_share_threshold | recurrent_share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5] || recurrent_share_threshold=[0.1, 0.2] || disagreement_share=[0.02857"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "_threshold_pp | persistent_share_threshold | recurrent_share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5] || recurrent_share_threshold=[0.1, 0.2] || disagreement_share=[0.02857142857142857, 0.6857142857142857, 1.0, 0.5428571428571428, 0.6, 0.9428571428571428, 0.7142857142857143, 0.6571428"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "share_threshold | disagreement_years | disagreement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5] || recurrent_share_threshold=[0.1, 0.2] || disagreement_share=[0.02857142857142857, 0.6857142857142857, 1.0, 0.5428571428571428, 0.6, 0.9428571428571428, 0.7142857142857143, 0.6571428571428571, 0.0, 0.5714285714285714, 0.7714285714285715,"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_by_specification.parquet",
+      "column": "text",
+      "evidence": "greement_share | longest_run | classification VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5] || recurrent_share_threshold=[0.1, 0.2] || disagreement_share=[0.02857142857142857, 0.6857142857142857, 1.0, 0.5428571428571428, 0.6, 0.9428571428571428, 0.7142857142857143, 0.6571428571428571, 0.0, 0.5714285714285714, 0.7714285714285715, 0.4, 0.05714285714285714, 0.62857142857142"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\city_classification_stability.parquet",
+      "column": "modal_classification_share"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\qa\\step06_disagreement_classification_robustness_qa.json",
+      "column": "text",
+      "evidence": "ated_utc\": \"2026-08-22T23:39:18.620919+00:00\", \"status\": \"PASS\", \"purpose\": \"Adversarial robustness audit of Step-05 cross-metric disagreement persistence classifications.\", \"baseline_definition\": { \"magnitude_threshold_pp\": 20.0, \"recurrent_share_threshold\": 0.2, \"persistent_share_threshold\": 0.5 }, \"tested_magnitude_thresholds_pp\": [ 10.0, 15.0, 20.0, 25.0, 30.0 ], \"tested_persistence_thresholds\":"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\qa\\step06_disagreement_classification_robustness_qa.json",
+      "column": "text",
+      "evidence": "00\", \"status\": \"PASS\", \"purpose\": \"Adversarial robustness audit of Step-05 cross-metric disagreement persistence classifications.\", \"baseline_definition\": { \"magnitude_threshold_pp\": 20.0, \"recurrent_share_threshold\": 0.2, \"persistent_share_threshold\": 0.5 }, \"tested_magnitude_thresholds_pp\": [ 10.0, 15.0, 20.0, 25.0, 30.0 ], \"tested_persistence_thresholds\": [ 0.1, 0.2, 0.3, 0.4,"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\qa\\step06_disagreement_classification_robustness_qa.json",
+      "column": "text",
+      "evidence": "Adversarial robustness audit of Step-05 cross-metric disagreement persistence classifications.\", \"baseline_definition\": { \"magnitude_threshold_pp\": 20.0, \"recurrent_share_threshold\": 0.2, \"persistent_share_threshold\": 0.5 }, \"tested_magnitude_thresholds_pp\": [ 10.0, 15.0, 20.0, 25.0, 30.0 ], \"tested_persistence_thresholds\": [ 0.1, 0.2, 0.3, 0.4, 0.5 ], \"boundary_definition\": \"With"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\qa\\step06_disagreement_classification_robustness_qa.json",
+      "column": "text",
+      "evidence": "ross-metric disagreement persistence classifications.\", \"baseline_definition\": { \"magnitude_threshold_pp\": 20.0, \"recurrent_share_threshold\": 0.2, \"persistent_share_threshold\": 0.5 }, \"tested_magnitude_thresholds_pp\": [ 10.0, 15.0, 20.0, 25.0, 30.0 ], \"tested_persistence_thresholds\": [ 0.1, 0.2, 0.3, 0.4, 0.5 ], \"boundary_definition\": \"Within 0.05 of the recurrent or persistent ye"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\qa\\step06_disagreement_classification_robustness_qa.json",
+      "column": "text",
+      "evidence": "ude_threshold_pp\": 20.0, \"recurrent_share_threshold\": 0.2, \"persistent_share_threshold\": 0.5 }, \"tested_magnitude_thresholds_pp\": [ 10.0, 15.0, 20.0, 25.0, 30.0 ], \"tested_persistence_thresholds\": [ 0.1, 0.2, 0.3, 0.4, 0.5 ], \"boundary_definition\": \"Within 0.05 of the recurrent or persistent year-share boundary.\", \"strict_persistent_definition\": \">=30 percentile-point disagreement in"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\qa\\step06_disagreement_classification_robustness_qa.json",
+      "column": "text",
+      "evidence": "{ \"release\": \"Europe Release 2\", \"step\": \"06\", \"created_utc\": \"2026-08-22T23:39:18.620919+00:00\", \"status\": \"PASS\", \"purpose\": \"Adversarial robustness audit of Step-05 cross-metric disagreement persistence classifications.\", \"baseline_definition\": { \"magnitude_threshold_pp\": 20.0, \"recurrent_share_threshold\": 0.2, \"persistent_share_threshold\": 0.5 }, \"tested_magnitude_thresholds_pp\": [ 10.0, 15.0"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\qa\\step06_disagreement_classification_robustness_qa.json",
+      "column": "text",
+      "evidence": "\"magnitude_threshold_pp\": 20.0, \"recurrent_share_threshold\": 0.2, \"persistent_share_threshold\": 0.5 }, \"tested_magnitude_thresholds_pp\": [ 10.0, 15.0, 20.0, 25.0, 30.0 ], \"tested_persistence_thresholds\": [ 0.1, 0.2, 0.3, 0.4, 0.5 ], \"boundary_definition\": \"Within 0.05 of the recurrent or persistent year-share boundary.\", \"strict_persistent_definition\": \">=30 percentile-point disagr"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\qa\\step06_disagreement_classification_robustness_qa.json",
+      "column": "text",
+      "evidence": "19+00:00\", \"status\": \"PASS\", \"purpose\": \"Adversarial robustness audit of Step-05 cross-metric disagreement persistence classifications.\", \"baseline_definition\": { \"magnitude_threshold_pp\": 20.0, \"recurrent_share_threshold\": 0.2, \"persistent_share_threshold\": 0.5 }, \"tested_magnitude_thresholds_pp\": [ 10.0, 15.0, 20.0, 25.0, 30.0 ], \"tested_persistence_thresholds\": [ 0.1, 0.2, 0.3,"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\qa\\step06_disagreement_classification_robustness_qa.json",
+      "column": "text",
+      "evidence": "se\": \"Adversarial robustness audit of Step-05 cross-metric disagreement persistence classifications.\", \"baseline_definition\": { \"magnitude_threshold_pp\": 20.0, \"recurrent_share_threshold\": 0.2, \"persistent_share_threshold\": 0.5 }, \"tested_magnitude_thresholds_pp\": [ 10.0, 15.0, 20.0, 25.0, 30.0 ], \"tested_persistence_thresholds\": [ 0.1, 0.2, 0.3, 0.4, 0.5 ], \"boundary_definiti"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\qa\\step06_disagreement_classification_robustness_qa.json",
+      "column": "text",
+      "evidence": "p\": [ 10.0, 15.0, 20.0, 25.0, 30.0 ], \"tested_persistence_thresholds\": [ 0.1, 0.2, 0.3, 0.4, 0.5 ], \"boundary_definition\": \"Within 0.05 of the recurrent or persistent year-share boundary.\", \"strict_persistent_definition\": \">=30 percentile-point disagreement in >=50% of years.\", \"qa_checks\": { \"annual_rows_38500\": true, \"annual_cities_1100\": true, \"annual_years_35\": true, \"ba"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\baseline_boundary_audit.parquet",
+      "column": "text",
+      "evidence": "SCHEMA: city_id | city_name | country | un_m49_subregion | disagreement_share_20 | disagreement_years_20 | mean_metric_range | median_metric_range | cross_metric_disagreement_persistence_class | distance_to_recurrent_boundary | distance_to_persistent_boundary | near_recurrent_boundary_5pp_share | near_persistent_boundary_5pp_share | near_any_baseline_boundary VALUES: disagreement_share_20=[0.0, 0.285714"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\baseline_boundary_audit.parquet",
+      "column": "text",
+      "evidence": "SCHEMA: city_id | city_name | country | un_m49_subregion | disagreement_share_20 | disagreement_years_20 | mean_metric_range | median_metric_range | cross_metric_disagreement_persistence_class | distance_to_recurrent_boundary | distance_to_persistent_boundary | near_recurrent_boundary_5pp_share |"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\baseline_boundary_audit.parquet",
+      "column": "text",
+      "evidence": "t_share_20 | disagreement_years_20 | mean_metric_range | median_metric_range | cross_metric_disagreement_persistence_class | distance_to_recurrent_boundary | distance_to_persistent_boundary | near_recurrent_boundary_5pp_share | near_persistent_boundary_5pp_share | near_any_baseline_boundary VALUES: disagreement_share_20=[0.0, 0.2857142857142857, 0.9428571428571428, 0.05714285714285714, 0.6571428571428571, 0.22857142857142856, 0.2, 0.31428571"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\baseline_boundary_audit.parquet",
+      "column": "text",
+      "evidence": "mean_metric_range | median_metric_range | cross_metric_disagreement_persistence_class | distance_to_recurrent_boundary | distance_to_persistent_boundary | near_recurrent_boundary_5pp_share | near_persistent_boundary_5pp_share | near_any_baseline_boundary VALUES: disagreement_share_20=[0.0, 0.2857142857142857, 0.9428571428571428, 0.05714285714285714, 0.6571428571428571, 0.22857142857142856, 0.2, 0.3142857142857143, 0.02857142857142857, 0.8285"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\baseline_boundary_audit.parquet",
+      "column": "text",
+      "evidence": "isagreement_persistence_class | distance_to_recurrent_boundary | distance_to_persistent_boundary | near_recurrent_boundary_5pp_share | near_persistent_boundary_5pp_share | near_any_baseline_boundary VALUES: disagreement_share_20=[0.0, 0.2857142857142857, 0.9428571428571428, 0.05714285714285714, 0.6571428571428571, 0.22857142857142856, 0.2, 0.3142857142857143, 0.02857142857142857, 0.8285714285714286, 0.8571428571428571, 0.14285714285714285, 0"
+    },
+    {
+      "path": "work\\phase3_europe_release2\\analysis\\disagreement_classification_robustness\\baseline_transition_matrix.parquet",
+      "column": "text",
+      "evidence": "SCHEMA: step05_class | classification | cities | magnitude_threshold_pp | persistent_share_threshold VALUES: magnitude_threshold_pp=[10.0, 15.0, 20.0, 25.0, 30.0] || persistent_share_threshold=[0.1, 0.2, 0.3, 0.4, 0.5]"
+    }
+  ],
+  "scaling_evidence": [],
+  "recommended_action": "NARROW_TO_TESTED_FEATURE_VARIANTS"
+}

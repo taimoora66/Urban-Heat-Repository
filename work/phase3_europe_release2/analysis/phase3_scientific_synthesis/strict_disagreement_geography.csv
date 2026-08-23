@@ -1,0 +1,21 @@
+un_m49_subregion,country,regime,cities
+Eastern Europe,Russia,STRICT_DAY_DOMINANT,1
+Eastern Europe,Russia,STRICT_NIGHT_DOMINANT,6
+Eastern Europe,Ukraine,STRICT_NIGHT_DOMINANT,3
+Southern Europe,Albania,STRICT_NIGHT_DOMINANT,1
+Southern Europe,Bosnia and Herzegovina,STRICT_DAY_DOMINANT,4
+Southern Europe,Croatia,STRICT_NIGHT_DOMINANT,1
+Southern Europe,Greece,STRICT_NIGHT_DOMINANT,1
+Southern Europe,Italy,STRICT_NIGHT_DOMINANT,15
+Southern Europe,Malta,STRICT_NIGHT_DOMINANT,1
+Southern Europe,North Macedonia,STRICT_DAY_DOMINANT,2
+Southern Europe,Portugal,STRICT_NIGHT_DOMINANT,4
+Southern Europe,Serbia,STRICT_DAY_DOMINANT,5
+Southern Europe,Spain,STRICT_NIGHT_DOMINANT,26
+Study exception,Kosovo,STRICT_DAY_DOMINANT,5
+Western Europe,Austria,STRICT_DAY_DOMINANT,1
+Western Europe,Belgium,STRICT_NIGHT_DOMINANT,2
+Western Europe,France,STRICT_DAY_DOMINANT,1
+Western Europe,France,STRICT_NIGHT_DOMINANT,6
+Western Europe,Netherlands,STRICT_NIGHT_DOMINANT,1
+Western Europe,Switzerland,STRICT_NIGHT_DOMINANT,1

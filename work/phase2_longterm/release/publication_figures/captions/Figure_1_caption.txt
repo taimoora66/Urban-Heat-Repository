@@ -1,0 +1,1 @@
+Study design and analytical framework. The analysis covers 1,100 European urban centres over 35 JJA seasons (1991–2025) and compares three complementary thermal dimensions: UTCI P95, T2M P95 and nighttime Tmean P95. These represent physiological thermal stress, near-surface atmospheric heat and nocturnal thermal burden, respectively.

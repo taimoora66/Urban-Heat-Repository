@@ -1,0 +1,44 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2F2",
+  "created_utc": "2026-08-23T12:01:35.831268+00:00",
+  "status": "PASS",
+  "g09_evidence_status": "VALIDATION_INFORMED_SCENARIO_PROPAGATION_JUSTIFIED",
+  "direct_annual_jja_p95_error_distribution_available": false,
+  "full_probabilistic_error_model_justified": false,
+  "scenario_propagation_justified": true,
+  "frozen_metric_envelopes_degC": {
+    "UTCI": {
+      "LOW": 1.0,
+      "CENTRAL": 2.5,
+      "STRESS": 5.0
+    },
+    "T2M": {
+      "LOW": 0.5,
+      "CENTRAL": 1.0,
+      "STRESS": 2.0
+    },
+    "NIGHT": {
+      "LOW": 0.5,
+      "CENTRAL": 1.0,
+      "STRESS": 1.5
+    }
+  },
+  "primary_uncertainty_components": [
+    "persistent_city_grid",
+    "regional_shared",
+    "year_specific_residual"
+  ],
+  "primary_outcomes": [
+    "annual_percentile_rank_displacement",
+    "same_annual_disagreement_classification",
+    "persistent_disagreement_retention",
+    "strict_persistent_set_size",
+    "strict_persistent_prevalence",
+    "strict_set_jaccard_vs_baseline",
+    "city_scenario_persistence_frequency"
+  ],
+  "scientific_conclusion": "The literature is sufficient to justify a structured, validation-informed scenario sensitivity analysis, but not a claimed probability distribution for the true annual JJA P95 error of every city-year.",
+  "next_step": "09F2F3 propagation engine",
+  "g09_current_robustness_status": "NOT_YET_DEMONSTRATED"
+}

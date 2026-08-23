@@ -1,0 +1,12 @@
+{
+  "period": "matched multi-summer hot-day composite",
+  "metrics": [
+    {
+      "name": "LST",
+      "path": "work/processed/lst_hotday_composite.tif",
+      "unit": "degC",
+      "source_id": "usgs-landsat-c2-st",
+      "evidence_status": "observed"
+    }
+  ]
+}

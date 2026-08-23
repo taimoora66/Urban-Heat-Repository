@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-08-22T08:38:30.157333+00:00",
+  "step": 58,
+  "status": "PASS",
+  "new_scientific_inference": false,
+  "main_figures": 7,
+  "resolved_rank_source": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\rank_mobility\\phase2_city_metric_rank_mobility.parquet",
+  "resolved_typology_assignment_source": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\analysis\\typology\\phase2_city_typology_clusters.parquet",
+  "core_novelty_figures": [
+    "Figure 4 — rank mobility",
+    "Figure 5 — persistent disagreement"
+  ],
+  "core_defense_figure": "Figure 7 — robustness",
+  "registry": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\phase2_final_publication_figure_registry.csv",
+  "captions": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\captions\\phase2_all_figure_captions.csv",
+  "source_audit": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\qa\\phase2_figure_source_file_audit.csv",
+  "claim_link_audit": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\qa\\phase2_figure_claim_link_audit.csv",
+  "source_reconciliation": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\release\\publication_figures\\metadata\\phase2_step58_source_reconciliation.json",
+  "qa": "C:\\Users\\Admin\\Documents\\HEAT Modeling\\HEAT_Modeling_Research_Starter_v2\\work\\phase2_longterm\\validation\\phase2_step58_publication_figure_architecture_qa.parquet"
+}

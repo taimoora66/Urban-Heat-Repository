@@ -1,0 +1,54 @@
+{
+  "outcome": {
+    "name": "outcome_night",
+    "coding": "1 = STRICT_NIGHT_DOMINANT; 0 = STRICT_DAY_DOMINANT"
+  },
+  "primary_unpenalized_model": {
+    "candidate_predictors": [
+      "log1p(distance_to_coast_km)",
+      "elevation_m scaled per 100 m"
+    ],
+    "free_slope_parameters": 2,
+    "reason": "The strict sample contains only 19 DAY-dominant cities. A two-continuous-predictor model is the most defensible low-dimensional primary specification under the predeclared minority-outcome parameter budget.",
+    "causal_interpretation": "not permitted"
+  },
+  "climate_adjustment": {
+    "primary_role": "sensitivity / penalized model, not unrestricted primary model",
+    "preferred_coding": "K\u00f6ppen family before subclass",
+    "subclass_unrestricted_primary_rejected": true,
+    "family_unrestricted_primary_rejected": true,
+    "reason": "K\u00f6ppen subclass has sparse outcome cells and/or too many dummy parameters for 19 DAY cases. Family coding is more parsimonious but still must respect the minority-outcome parameter budget and separation diagnostics."
+  },
+  "recommended_09C2_sequence": [
+    {
+      "model": "M0",
+      "description": "Intercept-only reference model"
+    },
+    {
+      "model": "M1",
+      "description": "NIGHT vs DAY ~ log1p(distance_to_coast_km)"
+    },
+    {
+      "model": "M2",
+      "description": "NIGHT vs DAY ~ elevation_m_per_100m"
+    },
+    {
+      "model": "M3_PRIMARY",
+      "description": "NIGHT vs DAY ~ log1p(distance_to_coast_km) + elevation_m_per_100m"
+    },
+    {
+      "model": "M4_SENSITIVITY",
+      "description": "Penalized/Firth-type logistic sensitivity adding K\u00f6ppen family, if implementation and diagnostics support it"
+    }
+  ],
+  "important_guardrails": [
+    "Do not interpret odds ratios causally.",
+    "Do not use all K\u00f6ppen subclasses as unrestricted dummy variables in the primary model.",
+    "Do not select predictors by automated stepwise p-value procedures.",
+    "Do not dichotomize coast distance/elevation for the primary regression.",
+    "Use log1p coast distance because the raw distance distribution is strongly right-skewed.",
+    "Assess influential observations and separation in 09C2.",
+    "Report uncertainty prominently because the DAY group contains only 19 cities.",
+    "Run sensitivity excluding audited K\u00f6ppen coastal assignments only in climate-adjusted models."
+  ]
+}

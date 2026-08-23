@@ -1,0 +1,3 @@
+city_id,city_name,country,regime,distance_to_coast_km,log1p_coast_km,elevation_m,elevation_100m,koppen_class,koppen_family,semantic_reason
+247,Lausanne,Switzerland,STRICT_NIGHT_DOMINANT,286.38474893065194,5.660821906581541,467.4217834472656,4.674217834472656,Cfb,C,Lake Geneva adjacency; ocean-coast metric intentionally excludes lake shoreline
+6881,Kaspiysk,Russia,STRICT_NIGHT_DOMINANT,492.26398447472945,6.201044496198197,-14.056280136108398,-0.14056280136108398,BSk,B,Caspian Sea adjacency; ocean-coast metric intentionally excludes Caspian shoreline

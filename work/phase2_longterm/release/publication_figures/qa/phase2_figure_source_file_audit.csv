@@ -1,0 +1,16 @@
+figure_id,short_name,source_file,exists
+Figure 1,study_design,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\analysis\trends\phase2_city_metric_trends_1991_2025.parquet,True
+Figure 1,study_design,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\analysis\trends\phase2_europe_annual_heat_metrics_1991_2025.parquet,True
+Figure 2,city_trend_maps,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\analysis\trends\phase2_city_metric_trends_1991_2025.parquet,True
+Figure 3,regional_heterogeneity,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\analysis\regional\phase2_subregion_metric_trend_summary.parquet,True
+Figure 4,rank_mobility,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\analysis\rank_mobility\phase2_city_metric_rank_mobility.parquet,True
+Figure 4,rank_mobility,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\visual_products\step54_55_city_results\robustness\phase2_window_rank_correlations.parquet,True
+Figure 4,rank_mobility,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\visual_products\step54_55_city_results\robustness\phase2_top20_window_overlap.parquet,True
+Figure 5,persistent_disagreement,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\analysis\divergence\phase2_divergence_europe_year_summary.parquet,True
+Figure 5,persistent_disagreement,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\analysis\divergence\phase2_city_disagreement_persistence.parquet,True
+Figure 6,trajectory_archetypes,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\analysis\typology\phase2_typology_city_features.parquet,True
+Figure 6,trajectory_archetypes,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\analysis\typology\phase2_city_typology_clusters.parquet,True
+Figure 7,robustness,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\visual_products\step54_55_city_results\robustness\phase2_window_rank_correlations.parquet,True
+Figure 7,robustness,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\visual_products\step54_55_city_results\robustness\phase2_top20_window_overlap.parquet,True
+Figure 7,robustness,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\visual_products\step54_55_city_results\robustness\phase2_selected_city_hostile_audit_summary.parquet,True
+Figure 7,robustness,C:\Users\Admin\Documents\HEAT Modeling\HEAT_Modeling_Research_Starter_v2\work\phase2_longterm\visual_products\step54_55_city_results\robustness\phase2_top20_spatial_concentration_audit.parquet,True

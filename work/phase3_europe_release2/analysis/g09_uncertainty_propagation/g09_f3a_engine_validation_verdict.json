@@ -1,0 +1,44 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2F3A",
+  "version": "CORRECTED_AUTHORITATIVE",
+  "created_utc": "2026-08-23T12:26:39.730840+00:00",
+  "status": "PASS",
+  "authoritative_ranking_definition": {
+    "grouping": "within year across all 1100 cities",
+    "tie_method": "average",
+    "pct": true,
+    "ascending": true,
+    "scale": "0-100"
+  },
+  "authoritative_strict_definition": {
+    "magnitude_threshold_pp": 30.0,
+    "persistent_share_threshold": 0.5,
+    "minimum_years_equivalent": 18,
+    "years_total": 35,
+    "longest_run_requirement": null
+  },
+  "baseline_reconstruction_exact": true,
+  "baseline_strict_city_count": 88,
+  "reconstructed_strict_city_count": 88,
+  "baseline_strict_set_jaccard": 1.0,
+  "baseline_missing_n": 0,
+  "baseline_extra_n": 0,
+  "common_mode_level": "CENTRAL",
+  "common_mode_offsets_degC": {
+    "UTCI": 2.5,
+    "T2M": 1.0,
+    "NIGHT": 1.0
+  },
+  "common_mode_negative_control_pass": true,
+  "common_mode_exact_rank_invariance": false,
+  "common_mode_numerical_tie_artifact_only": true,
+  "common_mode_one_rank_step_tolerance_pp": 0.09090909090909091,
+  "common_mode_changed_percentile_rows_total": 4,
+  "common_mode_max_percentile_shift_pp": 0.09090909090909349,
+  "common_mode_changed_strict_city_years": 0,
+  "common_mode_changed_strict_memberships": 0,
+  "propagation_engine_status": "VALIDATED_FOR_FULL_SCENARIO_ENSEMBLE",
+  "next_step": "09F2F3B_full_uncertainty_scenario_propagation",
+  "scientific_boundary": "This step validates exact baseline reconstruction and invariance mechanics only. It does not demonstrate G09 robustness."
+}

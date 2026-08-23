@@ -1,0 +1,28 @@
+{
+  "release": "Europe Release 2",
+  "step": "09C4B1",
+  "created_utc": "2026-08-23T02:52:51.669795+00:00",
+  "status": "PASS",
+  "source_semantic_correction": "Natural Earth 10m Coastline explicitly includes the Caspian Sea even though it is technically a lake. The Caspian shoreline was therefore added to the existing >=100 km2 lake/reservoir diagnostic.",
+  "caspian_domain": {
+    "west": 46.0,
+    "south": 36.0,
+    "east": 55.5,
+    "north": 48.0
+  },
+  "adjacency_definition": "shoreline distance <= 25.0 km",
+  "study_cities": 87,
+  "night": {
+    "n": 68,
+    "ocean_adjacent_25km": 66,
+    "major_inland_water_adjacent_25km": 3,
+    "adjacent_to_ocean_or_major_inland_water": 68
+  },
+  "day": {
+    "n": 19,
+    "ocean_adjacent_25km": 0,
+    "major_inland_water_adjacent_25km": 1,
+    "adjacent_to_ocean_or_major_inland_water": 1
+  },
+  "interpretation_guardrail": "This remains a geographic-semantic diagnostic. It does not prove that water-body proximity causes the NIGHT-dominant disagreement regime."
+}

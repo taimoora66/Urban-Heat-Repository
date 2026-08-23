@@ -1,0 +1,131 @@
+column,dtype,source_layer
+city_id,str,Phase-2 identity
+city_name,str,Phase-2 identity
+country,str,Phase-2 identity
+un_m49_subregion,str,Phase-2 identity
+population_2025,float64,Phase-2 identity
+scope_latitude,float64,Phase-2 identity
+scope_longitude,float64,Phase-2 identity
+n_years,int64,Step-05 disagreement persistence
+mean_metric_percentile_range_pp,float64,Step-05 disagreement persistence
+median_metric_percentile_range_pp,float64,Step-05 disagreement persistence
+p90_metric_percentile_range_pp,float64,Step-05 disagreement persistence
+maximum_metric_percentile_range_pp,float64,Step-05 disagreement persistence
+mean_metric_percentile_sd,float64,Step-05 disagreement persistence
+dominant_relative_heat_dimension,str,Step-05 disagreement persistence
+dominant_relative_heat_dimension_share,float64,Step-05 disagreement persistence
+highest_dimension_transition_count,int64,Step-05 disagreement persistence
+highest_dimension_entropy,float64,Step-05 disagreement persistence
+most_common_agreement_class,str,Step-05 disagreement persistence
+most_common_agreement_class_share,float64,Step-05 disagreement persistence
+disagreement_years_ge_20pp,int64,Step-05 disagreement persistence
+disagreement_share_ge_20pp,float64,Step-05 disagreement persistence
+longest_disagreement_run_ge_20pp,int64,Step-05 disagreement persistence
+disagreement_years_ge_30pp,int64,Step-05 disagreement persistence
+disagreement_share_ge_30pp,float64,Step-05 disagreement persistence
+longest_disagreement_run_ge_30pp,int64,Step-05 disagreement persistence
+cross_metric_disagreement_persistence_class,str,Step-05 disagreement persistence
+utci_slope_c_per_decade,float64,Phase-2 trend evidence
+utci_hac_ci_low_c_per_decade,float64,Phase-2 trend evidence
+utci_hac_ci_high_c_per_decade,float64,Phase-2 trend evidence
+utci_hac_p_value,float64,Phase-2 trend evidence
+utci_hac_q_value,float64,Phase-2 trend evidence
+utci_hac_fdr_significant_05,bool,Phase-2 trend evidence
+utci_theil_sen_c_per_decade,float64,Phase-2 trend evidence
+utci_mk_tau,float64,Phase-2 trend evidence
+utci_mk_p_value,float64,Phase-2 trend evidence
+utci_mk_q_value,float64,Phase-2 trend evidence
+utci_mk_fdr_significant_05,bool,Phase-2 trend evidence
+utci_robust_direction_agreement,bool,integrated
+t2m_slope_c_per_decade,float64,Phase-2 trend evidence
+t2m_hac_ci_low_c_per_decade,float64,Phase-2 trend evidence
+t2m_hac_ci_high_c_per_decade,float64,Phase-2 trend evidence
+t2m_hac_p_value,float64,Phase-2 trend evidence
+t2m_hac_q_value,float64,Phase-2 trend evidence
+t2m_hac_fdr_significant_05,bool,Phase-2 trend evidence
+t2m_theil_sen_c_per_decade,float64,Phase-2 trend evidence
+t2m_mk_tau,float64,Phase-2 trend evidence
+t2m_mk_p_value,float64,Phase-2 trend evidence
+t2m_mk_q_value,float64,Phase-2 trend evidence
+t2m_mk_fdr_significant_05,bool,Phase-2 trend evidence
+t2m_robust_direction_agreement,bool,integrated
+night_slope_c_per_decade,float64,Phase-2 trend evidence
+night_hac_ci_low_c_per_decade,float64,Phase-2 trend evidence
+night_hac_ci_high_c_per_decade,float64,Phase-2 trend evidence
+night_hac_p_value,float64,Phase-2 trend evidence
+night_hac_q_value,float64,Phase-2 trend evidence
+night_hac_fdr_significant_05,bool,Phase-2 trend evidence
+night_theil_sen_c_per_decade,float64,Phase-2 trend evidence
+night_mk_tau,float64,Phase-2 trend evidence
+night_mk_p_value,float64,Phase-2 trend evidence
+night_mk_q_value,float64,Phase-2 trend evidence
+night_mk_fdr_significant_05,bool,Phase-2 trend evidence
+night_robust_direction_agreement,bool,integrated
+utci_mean_rank,float64,Phase-2 rank mobility
+utci_median_rank,float64,integrated
+utci_rank_sd,float64,Phase-2 rank mobility
+utci_rank_range,float64,Phase-2 rank mobility
+utci_mean_annual_absolute_rank_change,float64,integrated
+utci_top_decile_years,int64,Phase-2 rank mobility
+utci_top_decile_percent,float64,Phase-2 rank mobility
+utci_longest_top_decile_run,int64,integrated
+utci_ever_top_decile,bool,integrated
+utci_always_top_decile,bool,integrated
+utci_mean_percentile,float64,integrated
+utci_percentile_sd,float64,Phase-2 rank mobility
+utci_percentile_range,float64,Phase-2 rank mobility
+t2m_mean_rank,float64,Phase-2 rank mobility
+t2m_median_rank,float64,integrated
+t2m_rank_sd,float64,Phase-2 rank mobility
+t2m_rank_range,float64,Phase-2 rank mobility
+t2m_mean_annual_absolute_rank_change,float64,integrated
+t2m_top_decile_years,int64,Phase-2 rank mobility
+t2m_top_decile_percent,float64,Phase-2 rank mobility
+t2m_longest_top_decile_run,int64,integrated
+t2m_ever_top_decile,bool,integrated
+t2m_always_top_decile,bool,integrated
+t2m_mean_percentile,float64,integrated
+t2m_percentile_sd,float64,Phase-2 rank mobility
+t2m_percentile_range,float64,Phase-2 rank mobility
+night_mean_rank,float64,Phase-2 rank mobility
+night_median_rank,float64,integrated
+night_rank_sd,float64,Phase-2 rank mobility
+night_rank_range,float64,Phase-2 rank mobility
+night_mean_annual_absolute_rank_change,float64,integrated
+night_top_decile_years,int64,Phase-2 rank mobility
+night_top_decile_percent,float64,Phase-2 rank mobility
+night_longest_top_decile_run,int64,integrated
+night_ever_top_decile,bool,integrated
+night_always_top_decile,bool,integrated
+night_mean_percentile,float64,integrated
+night_percentile_sd,float64,Phase-2 rank mobility
+night_percentile_range,float64,Phase-2 rank mobility
+cluster_id,int64,Phase-2 typology validation
+distance_to_centroid,float64,Phase-2 typology validation
+assignment_margin,float64,Phase-2 typology validation
+assignment_margin_percentile,float64,Phase-2 typology validation
+low_assignment_confidence,bool,Phase-2 typology validation
+city_name_sensitivity,str,integrated
+country_sensitivity,str,integrated
+un_m49_subregion_sensitivity,str,integrated
+n_years_sensitivity,int64,integrated
+mean_metric_sensitivity_pp,float64,Step-04B robustness
+mean_robust_context_sensitivity_pp,float64,Step-04B robustness
+median_robust_context_sensitivity_pp,float64,Step-04B robustness
+metric_sensitive_years_20,int64,Step-04B robustness
+context_sensitive_years_20,int64,Step-04B robustness
+both_sensitive_years_20,int64,Step-04B robustness
+metric_sensitive_share_20,float64,Step-04B robustness
+context_sensitive_share_20,float64,Step-04B robustness
+both_sensitive_share_20,float64,Step-04B robustness
+longest_both_sensitive_run_20,int64,Step-04B robustness
+city_year_both_count,int64,Step-04B robustness
+city_year_metric_only_count,int64,Step-04B robustness
+city_year_context_only_count,int64,Step-04B robustness
+city_year_neither_count,int64,Step-04B robustness
+persistent_class_20,str,Step-04B robustness
+n_metrics_hac_fdr_significant,int64,integrated
+n_metrics_positive_trend,int64,integrated
+all_three_metrics_positive_trend,bool,integrated
+all_three_metrics_hac_fdr_significant,bool,integrated
+longrun_mean_rank_crossmetric_range,float64,integrated

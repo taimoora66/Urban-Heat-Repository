@@ -1,0 +1,12 @@
+G07 — NOT SUPPORTED
+
+The K=5 partition changed substantially across several pre-specified and
+scientifically plausible feature alternatives.
+
+THESIS-SAFE WORDING
+-------------------
+"Trajectory clustering was strongly dependent on feature specification.
+Accordingly, the K=5 partition is treated as one exploratory representation
+rather than a robust city typology."
+
+Do not claim feature-specification robustness.

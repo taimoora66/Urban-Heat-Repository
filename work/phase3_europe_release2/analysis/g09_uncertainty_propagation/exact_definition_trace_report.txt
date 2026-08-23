@@ -1,0 +1,55 @@
+09F2F3A1 — EXACT STRICT-PERSISTENCE DEFINITION TRACE
+================================================================================
+Frozen strict file: work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet
+Unique strict cities: 88
+
+Direct definition-related columns in strict file:
+  - magnitude_threshold_pp
+  - persistent_share_threshold
+  - recurrent_share_threshold
+  - disagreement_years
+  - disagreement_share
+  - longest_run
+  - classification
+
+Exact writer scripts:
+  - scripts\phase3\europe_release2\06_disagreement_classification_robustness.py
+  - scripts\phase3\europe_release2\07_decompose_metric_disagreement.py
+  - scripts\phase3\europe_release2\08A_directionality_cluster3_audit.py
+  - scripts\phase3\europe_release2\08B_cluster3_discriminator_and_cluster_method_audit.py
+  - scripts\phase3\europe_release2\08C_two_regime_and_kmeans_source_audit.py
+  - scripts\phase3\europe_release2\09E_phase3_scientific_synthesis.py
+  - scripts\phase3\europe_release2\09F2A1_fix_pair_join_and_rank_aliases.py
+  - scripts\phase3\europe_release2\09F2A_shared_grid_support_and_ranking_sensitivity.py
+  - scripts\phase3\europe_release2\09F2D1_fix_persistence_input_discovery.py
+  - scripts\phase3\europe_release2\09F2D2A_trace_persistence_source_and_definition.py
+  - scripts\phase3\europe_release2\09F2D2B_authoritative_spatial_dependence_analysis.py
+  - scripts\phase3\europe_release2\09F2D_spatial_dependence_diagnostic.py
+  - scripts\phase3\europe_release2\09F2F3A1_trace_exact_strict_persistence_definition.py
+  - scripts\phase3\europe_release2\09F2F3A_g09_baseline_reconstruction_and_engine_validation.py
+
+Highest-scoring persistence/classification tables:
+  - work\phase3_europe_release2\foundation\city_crossmetric_evidence.parquet | rows=1100 | cities=1100.0 | relevant=persistent_disagreement_night_endpoint_rank_change | persistent_disagreement_t2m_endpoint_rank_change | persistent_disagreement_utci_endpoint_rank_change | persistent_disagreement_night_endpoint_absolute_rank_change | persistent_disagreement_t2m_endpoint_absolute_rank_change | persistent_disagreement_utci_endpoint_absolute_rank_change | persistent_disagreement_night_mean_rank | persistent_disagreement_t2m_mean_rank | persistent_disagreement_utci_mean_rank | persistent_disagreement_night_rank_sd | persistent_disagreement_t2m_rank_sd | persistent_disagreement_utci_rank_sd | persistent_disagreement_night_rank_range | persistent_disagreement_t2m_rank_range | persistent_disagreement_utci_rank_range | persistent_disagreement_night_mean_annual_absolute_rank_change | persistent_disagreement_t2m_mean_annual_absolute_rank_change | persistent_disagreement_utci_mean_annual_absolute_rank_change | persistent_disagreement_night_top_decile_years | persistent_disagreement_t2m_top_decile_years | persistent_disagreement_utci_top_decile_years | persistent_disagreement_night_longest_top_decile_run | persistent_disagreement_t2m_longest_top_decile_run | persistent_disagreement_utci_longest_top_decile_run | persistent_disagreement_night_mean_percentile | persistent_disagreement_t2m_mean_percentile | persistent_disagreement_utci_mean_percentile | persistent_disagreement_night_percentile_sd | persistent_disagreement_t2m_percentile_sd | persistent_disagreement_utci_percentile_sd | persistent_disagreement_night_percentile_range | persistent_disagreement_t2m_percentile_range | persistent_disagreement_utci_percentile_range | persistent_disagreement_endpoint_change_range_across_metrics | persistent_disagreement_rank_sd_range_across_metrics | persistent_disagreement_mean_rank_range_across_metrics | persistent_disagreement_top_decile_year_range_across_metrics | persistent_disagreement_figure_id
+  - work\phase3_europe_release2\analysis\city_evidence_profiles\city_evidence_profiles.parquet | rows=1100 | cities=1100.0 | relevant=disagreement_years_ge_20pp | disagreement_share_ge_20pp | longest_disagreement_run_ge_20pp | disagreement_years_ge_30pp | disagreement_share_ge_30pp | longest_disagreement_run_ge_30pp | cross_metric_disagreement_persistence_class | persistent_class_20
+  - work\phase3_europe_release2\analysis\city_evidence_profiles\city_disagreement_persistence.parquet | rows=1100 | cities=1100.0 | relevant=disagreement_years_ge_20pp | disagreement_share_ge_20pp | longest_disagreement_run_ge_20pp | disagreement_years_ge_30pp | disagreement_share_ge_30pp | longest_disagreement_run_ge_30pp | cross_metric_disagreement_persistence_class
+  - work\phase3_europe_release2\analysis\disagreement_classification_robustness\city_classification_stability.parquet | rows=1100 | cities=1100.0 | relevant=n_persistent_specs | persistent_in_all_specs | persistent_in_no_specs | persistent_in_at_least_half_specs
+  - work\phase3_europe_release2\analysis\contextual_rankings_robustness\persistent_contextual_reversals.parquet | rows=6600 | cities=1100.0 | relevant=persistent_5plus_years | persistent_10plus_years | persistent_half_of_years
+  - work\phase3_europe_release2\analysis\directionality_cluster3_audit\strict_vs_cluster3_crossclassification.parquet | rows=1100 | cities=1100.0 | relevant=strict_persistent_disagreement
+  - work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_city_persistence_source.csv | rows=1100 | cities=1100.0 | relevant=longest_high_disagreement_run | high_disagreement_percent
+  - work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_city_persistence_source.parquet | rows=1100 | cities=1100.0 | relevant=longest_high_disagreement_run | high_disagreement_percent
+  - work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_disagreement_persistence_source.csv | rows=1100 | cities=1100.0 | relevant=longest_high_disagreement_run | high_disagreement_percent
+  - work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_disagreement_persistence_source.parquet | rows=1100 | cities=1100.0 | relevant=longest_high_disagreement_run | high_disagreement_percent
+  - work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_frequency_persistence_relationship_source.csv | rows=1100 | cities=1100.0 | relevant=high_disagreement_percent | longest_high_disagreement_run
+  - work\phase2_longterm\release\publication_figures\rendered\figure05_persistent_disagreement\figure05_frequency_persistence_relationship_source.parquet | rows=1100 | cities=1100.0 | relevant=high_disagreement_percent | longest_high_disagreement_run
+  - work\phase2_longterm\analysis\divergence\phase2_city_disagreement_persistence.parquet | rows=1100 | cities=1100.0 | relevant=high_disagreement_percent | longest_high_disagreement_run
+  - work\phase3_europe_release2\analysis\disagreement_classification_robustness\strict_persistent_disagreement_cities.parquet | rows=88 | cities=88.0 | relevant=persistent_share_threshold
+  - work\phase3_europe_release2\analysis\disagreement_decomposition\strict_city_thermal_profiles.parquet | rows=88 | cities=88.0 | relevant=strict_persistent_disagreement
+  - work\phase3_europe_release2\analysis\disagreement_classification_robustness\city_classification_by_specification.parquet | rows=27500 | cities=1100.0 | relevant=persistent_share_threshold
+  - work\phase3_europe_release2\analysis\directionality_cluster3_audit\city_directionality_profiles.parquet | rows=1100 | cities=1100.0 | relevant=strict_persistent_disagreement
+  - work\phase3_europe_release2\analysis\disagreement_decomposition\city_pairwise_disagreement_profiles.parquet | rows=1100 | cities=1100.0 | relevant=strict_persistent_disagreement
+  - work\phase3_europe_release2\analysis\multi_axis_sensitivity_robustness\city_persistent_multi_axis_categories.parquet | rows=1100 | cities=1100.0 | relevant=persistent_class_20
+  - work\phase3_europe_release2\analysis\two_regime_audit\two_regime_city_profiles.parquet | rows=1100 | cities=1100.0 | relevant=strict_persistent_disagreement
+
+IMPORTANT:
+No classification threshold has been reverse-engineered from the count of 88.
+Use the source-code contexts in strict_definition_script_hits.csv and persistence_definition_script_hits.csv to recover the exact frozen rule.

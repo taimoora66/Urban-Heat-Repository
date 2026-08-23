@@ -1,0 +1,116 @@
+{
+  "release": "Europe Release 2",
+  "step": "09F2E",
+  "created_utc": "2026-08-23T10:42:27.009969+00:00",
+  "status": "PASS",
+  "g07_status": "NOT_SUPPORTED",
+  "classification": "TYPOLOGY_STRONGLY_FEATURE_SPECIFICATION_DEPENDENT",
+  "baseline_definition": {
+    "k": 5,
+    "features": [
+      "utci_trend",
+      "t2m_trend",
+      "night_trend",
+      "trend_crossmetric_range",
+      "high_disagreement_percent",
+      "mean_percentile_range",
+      "utci_mean_rank",
+      "night_mean_rank",
+      "utci_rank_sd",
+      "night_rank_sd",
+      "utci_top_decile_years",
+      "t2m_top_decile_years",
+      "night_top_decile_years"
+    ],
+    "representation": "StandardScaler standardized retained original features",
+    "authoritative_baseline_reproduction_ari": 1.0
+  },
+  "specification_count": 12,
+  "alternative_specification_count": 11,
+  "central_alternative_count": 9,
+  "median_ari_all_alternatives": 0.5851635159005423,
+  "minimum_ari_all_alternatives": 0.20997885926493823,
+  "median_ari_central_alternatives": 0.6355973749654223,
+  "minimum_ari_central_alternatives": 0.2537036917637539,
+  "central_specs_with_ari_below_0p50": 3,
+  "central_specs_with_ari_below_0p60": 4,
+  "median_city_central_membership_stability": 0.8888888888888888,
+  "share_cities_central_stability_below_0p50": 0.09090909090909091,
+  "weakest_central_specifications": [
+    {
+      "spec_id": "S02",
+      "spec_name": "TREND_ONLY_STANDARD",
+      "ari_vs_baseline": 0.2537036917637539,
+      "ami_vs_baseline": 0.3609296305433307,
+      "hungarian_exact_city_agreement": 0.5409090909090909
+    },
+    {
+      "spec_id": "S03",
+      "spec_name": "TREND_PLUS_DISAGREEMENT_STANDARD",
+      "ari_vs_baseline": 0.3594385773828615,
+      "ami_vs_baseline": 0.5066625827853585,
+      "hungarian_exact_city_agreement": 0.68
+    },
+    {
+      "spec_id": "S07",
+      "spec_name": "DROP_EXPLICIT_UTCI",
+      "ari_vs_baseline": 0.49259765035193565,
+      "ami_vs_baseline": 0.6853971986575709,
+      "hungarian_exact_city_agreement": 0.77
+    },
+    {
+      "spec_id": "S04",
+      "spec_name": "NO_DISAGREEMENT_SUMMARIES",
+      "ari_vs_baseline": 0.5851635159005423,
+      "ami_vs_baseline": 0.6738460887672915,
+      "hungarian_exact_city_agreement": 0.7863636363636364
+    },
+    {
+      "spec_id": "S06",
+      "spec_name": "NO_TOP_DECILE_FREQUENCY",
+      "ari_vs_baseline": 0.6355973749654223,
+      "ami_vs_baseline": 0.7532590175447096,
+      "hungarian_exact_city_agreement": 0.8418181818181818
+    }
+  ],
+  "strongest_central_specifications": [
+    {
+      "spec_id": "S11",
+      "spec_name": "BASELINE_13_PCA90",
+      "ari_vs_baseline": 0.9904305633362751,
+      "ami_vs_baseline": 0.9845500027487928,
+      "hungarian_exact_city_agreement": 0.9963636363636363
+    },
+    {
+      "spec_id": "S01",
+      "spec_name": "FULL_CANDIDATE_17_STANDARD",
+      "ari_vs_baseline": 0.9288783544457886,
+      "ami_vs_baseline": 0.9125189003848143,
+      "hungarian_exact_city_agreement": 0.9745454545454545
+    },
+    {
+      "spec_id": "S08",
+      "spec_name": "DROP_EXPLICIT_T2M",
+      "ari_vs_baseline": 0.904347612402381,
+      "ami_vs_baseline": 0.8858452007612375,
+      "hungarian_exact_city_agreement": 0.9618181818181818
+    },
+    {
+      "spec_id": "S09",
+      "spec_name": "DROP_EXPLICIT_NIGHT",
+      "ari_vs_baseline": 0.6469781129897149,
+      "ami_vs_baseline": 0.7191779133750226,
+      "hungarian_exact_city_agreement": 0.8418181818181818
+    },
+    {
+      "spec_id": "S06",
+      "spec_name": "NO_TOP_DECILE_FREQUENCY",
+      "ari_vs_baseline": 0.6355973749654223,
+      "ami_vs_baseline": 0.7532590175447096,
+      "hungarian_exact_city_agreement": 0.8418181818181818
+    }
+  ],
+  "scientific_interpretation": "The baseline K=5 partition changes substantially across several scientifically plausible feature specifications. Feature-specification robustness should not be claimed.",
+  "important_boundary": "Metric-specific leave-out variants remove explicit metric-specific features but retain cross-metric summary variables. They therefore test dependence on explicit feature channels, not complete removal of all information involving the metric.",
+  "relationship_to_step06": "Step 06 tested disagreement classification thresholds. 09F2E tests the feature construction of the Phase-2 K=5 typology. These are distinct robustness questions."
+}

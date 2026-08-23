@@ -1,0 +1,16 @@
+G09 — VALIDATION-INFORMED UNCERTAINTY SENSITIVITY
+
+The strict persistent-disagreement result remained substantially stable under
+central validation-informed uncertainty scenarios that represented persistent
+city/grid offsets, regional/shared variation and year-specific residual
+variation. Results were also evaluated under independent-metric and perfectly
+positively coupled perturbation structures.
+
+THESIS-SAFE WORDING
+-------------------
+"The principal relative classification and persistent-disagreement findings
+were substantially robust to the central validation-informed reanalysis and
+spatial-representativeness uncertainty scenarios examined. This robustness is
+conditional on the specified sensitivity envelopes and dependence structures
+and should not be interpreted as a direct estimate of the true observational
+error of ERA5/ERA5-HEAT."

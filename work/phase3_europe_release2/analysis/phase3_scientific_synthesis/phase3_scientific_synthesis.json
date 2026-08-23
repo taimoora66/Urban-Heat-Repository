@@ -1,0 +1,17 @@
+{
+  "release": "Europe Release 2",
+  "step": "09E",
+  "created_utc": "2026-08-23T08:30:25.261554+00:00",
+  "status": "PASS",
+  "new_model_fitted": false,
+  "research_question_answer": {
+    "when": "Cross-metric disagreement is not merely episodic for the strict persistent subset. 88 cities satisfy the strict persistent-disagreement definition, including 22 cities with disagreement in all 35 study years.",
+    "where": "Persistent disagreement is geographically clustered rather than evenly distributed. NIGHT-dominant cases are especially concentrated in Southern European/coastal settings, while DAY-dominant cases occur predominantly in inland/higher-elevation settings and in a smaller set of countries.",
+    "regime_difference": "The strict modeled subset contains 68 NIGHT-dominant and 19 DAY-dominant cities. NIGHT-dominant cases are overwhelmingly water-proximate: 68/68 are within 25 km of either the ocean or a predefined major inland water body, compared with 1/19 DAY-dominant cities.",
+    "context": "Ocean-coast distance is the most robust contextual correlate. In the primary Firth model its OR is 0.351 (95% CI 0.176-0.700); after simultaneous latitude and longitude adjustment it remains 0.375 (95% CI 0.161-0.874).",
+    "multi_axis": "No. At the European level their continuous association is weak (Spearman rho = 0.118). At the 20 percentage-point threshold, 22.9% of city-years are metric-sensitive versus 71.4% context-sensitive, with only 18.9% sensitive on both axes."
+  },
+  "main_scientific_conclusion": "Persistent cross-metric disagreement is structured rather than random. The strict NIGHT-dominant regime is strongly concentrated in maritime or major-water-proximate settings, and ocean-coast distance remains the most robust tested geographic correlate after extensive sensitivity analysis. DAY-dominant disagreement occupies a different geographic context, but the present analysis does not establish the physical process responsible for the contrast.",
+  "novelty_boundary": "The defensible contribution is the identification and robustness characterization of metric disagreement structure and its geographic context. The work does not claim causal identification of a maritime mechanism.",
+  "phase3_stop_rule": "Phase-3 explanatory modelling is complete. Additional covariates should be introduced only if a new pre-stated research question requires them."
+}

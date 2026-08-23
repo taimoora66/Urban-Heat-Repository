@@ -1,0 +1,29 @@
+{
+  "copernicus-era5-heat": {
+    "provider": "Copernicus Climate Data Store",
+    "role": "Global UTCI / thermal stress baseline",
+    "notes": "Preserve actual metadata/native grid."
+  },
+  "copernicus-era5-land": {
+    "provider": "Copernicus Climate Data Store",
+    "role": "Atmospheric background",
+    "notes": "Not independent neighbourhood validation."
+  },
+  "jrc-ghsl": {
+    "provider": "European Commission JRC",
+    "role": "Consistent urban-centre geometry"
+  },
+  "usgs-landsat-c2-st": {
+    "provider": "USGS",
+    "role": "Clear-sky land-surface temperature",
+    "notes": "LST is not air temperature."
+  },
+  "arpa-lombardia": {
+    "provider": "ARPA Lombardia",
+    "role": "Independent local meteorological observations"
+  },
+  "comune-milano": {
+    "provider": "Comune di Milano",
+    "role": "NIL population/boundaries and local adaptation infrastructure"
+  }
+}

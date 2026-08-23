@@ -1,0 +1,43 @@
+G09 — CORRECTED FEASIBILITY
+
+Previous generic audit:
+    PARTIAL_PROPAGATION_FEASIBLE
+
+Correction:
+    The previous result was a source-classification false negative.
+
+Authoritative annual ranking metrics:
+    UTCI  = utci_p95_c
+    T2M   = t2m_p95_c
+    NIGHT = night_tmean_p95_c
+
+Authoritative integrated panel:
+    work\phase2_longterm\processed\multimetric\phase2_full_multimetric_city_year_1991_2025.parquet
+
+Expected scope:
+    38,500 city-years
+    1,100 cities
+    35 years
+    1991–2025
+
+Current local data-chain status:
+    FULL_PHYSICAL_TO_TYPOLOGY_CHAIN_AVAILABLE
+
+Corrected feasibility:
+    SCENARIO_PROPAGATION_ONLY
+
+G09 evidence status:
+    NOT YET DEMONSTRATED
+
+Meaning:
+    We have the local data required to perform uncertainty propagation.
+    We still do not have the scientifically justified uncertainty distributions
+    and dependence model needed to run it defensibly.
+
+Next:
+    external validation evidence review
+    -> define uncertainty scenarios
+    -> propagate P95 metric uncertainty
+    -> recompute annual rankings
+    -> recompute disagreement/persistence
+    -> optionally propagate into the K=5 representation with the G07 caveats.

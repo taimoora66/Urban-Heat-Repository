@@ -1,0 +1,13 @@
+{
+  "project": "ORBIDENSE World Heat Observatory",
+  "region": "Europe",
+  "dataset": "ERA5-HEAT",
+  "variable": "utci",
+  "year": 2024,
+  "months": [6, 7, 8],
+  "native_resolution_deg": 0.25,
+  "urban_centres_file": "work/processed/world/ghsl_europe_urban_centres.gpkg",
+  "output_directory": "work/processed/world/europe_summer_2024",
+  "expected_hours": 2208,
+  "aggregation": "area_weighted_grid_overlap"
+}

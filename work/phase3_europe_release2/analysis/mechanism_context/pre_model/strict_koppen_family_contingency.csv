@@ -1,0 +1,4 @@
+koppen_family,day_cities,night_cities,total_cities,night_share,day_share,perfect_outcome_separation,sparse_total_lt5,sparse_either_outcome_lt2
+C,18.0,47.0,65,0.7230769230769231,0.27692307692307694,False,False,False
+B,0.0,20.0,20,1.0,0.0,True,False,True
+D,1.0,1.0,2,0.5,0.5,False,True,True
